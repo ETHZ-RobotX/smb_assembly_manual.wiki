@@ -3,7 +3,20 @@ Some of the parts and the materials used in building up the SMBs need to be pre-
 # Section 1- Aluminium Profiles (AL Profiles)
 In this section pre-processing of AL Profiles will be illustrated
 ## Bottom Profiles 
-These parts require slider placement. <span style=“color:green;”> Attention</span>: There the holes on top of the part are required to connect the payload to the SMB base. These holes consist of 2 levels, the bigger diameter holes near the surface should look **up**. Below you can find the animation to follow.
+These parts require slider placement. 
+
+<h2>
+
+```diff
+- red
++ green
+! orange
+# gray
+```
+
+</h2>
+
+ There the holes on top of the part are required to connect the payload to the SMB base. These holes consist of 2 levels, the bigger diameter holes near the surface should look **up**. Below you can find the animation to follow.
  
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/BottomProfilegifInf.gif" width="450" height="250">

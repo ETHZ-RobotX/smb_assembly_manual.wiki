@@ -1,13 +1,15 @@
-Sensor Simulation and Visualization part deal with Unity Assets such as Camera, 2D lidar, and 3D lidar deployment. The assets and their usage will be described. The overall structure consists of a Sensor Main Menu, Individual Sensor Option Menus, and the sensors.  
+Some of the parts and the materials used in building up the SMBs need to be pre-processed before starting to build the actual assembly. These pre-processes are consists of threading, slider placement, position alignment.
 
-# Section 1- Describing the overall Sensor Simulation Setup
-In our framework access to the sensors is easily done with a _Sensor Main Menu_ as in Fig 1. The _Sensor Main Menu_ can be accessed from sensor option menus from each sensor as well.
-
+# Section 1- Aluminium Profiles (AL Profiles)
+In this section pre-processing of AL Profiles will be illustrated
+## Bottom Profiles 
+These parts require slider placement. **Attention**: There the holes on top of the part are required to connect the payload to the SMB base. These holes consists of 2 levels, the bigger diameter holes near the surface should look **up**. Below you can find the animation to follow.
+ 
 <p align="center">
-<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/SensorMainMenu.PNG" width="450" height="250">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/BottomProfilegifInf.gif" width="450" height="250">
 </p>
 <p align="center">
-<b>Fig 1. Sensor Main Menu</b>
+<b>Fig 1. Bottom Profile Pre-Processing</b>
 </p>
 
 Under the _Sensor Main Menu_ options for sensors to deploy can be selected. This is shown in Fig 2. below. The dropdown menu can be extended.

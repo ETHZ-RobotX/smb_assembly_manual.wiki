@@ -5,18 +5,12 @@ In this section pre-processing of AL Profiles will be illustrated
 ## Bottom Profiles 
 These parts require slider placement. 
 
-<h2>
+```ruby
+Attention: The holes on top of the part of the profile are required to connect the payload to the SMB base. 
 
-```diff
-- red
-+ green
-! orange
-# gray
+These holes consist of 2 levels, the bigger diameter holes near the surface should look up.
 ```
-
-</h2>
-
- There the holes on top of the part are required to connect the payload to the SMB base. These holes consist of 2 levels, the bigger diameter holes near the surface should look **up**. Below you can find the animation to follow.
+ Below you can find the animation to follow.
  
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/BottomProfilegifInf.gif" width="450" height="250">

@@ -1,34 +1,85 @@
 Some of the parts and the materials used in building up the SMBs need to be pre-processed before starting to build the actual assembly. These pre-processes are consists of threading, slider placement, position alignment.
 
 # Section 1- Aluminium Profiles (AL Profiles)
-In this section pre-processing of AL Profiles will be illustrated
+In this section pre-processing of AL Profiles will be illustrated. The overall AL profile naming can be seen in the figure below.
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/AL_frame_annotated.PNG" width="550" height="350">
+</p>
+<p align="center">
+<b>Fig 1. AL Profiles</b>
+</p>
+
 ## Bottom Profiles 
-These parts require slider placement. 
+There are in total 2 bottom profile. These parts require slider placement. To the **outside** 3x M6 sliders, To the **inside** 4x M6 sliders and to the **top** 3x M8 sliders. The `inside` and `outside` does not differ. You can select either side.
 
 ```ruby
 Attention: The holes on top of the part of the profile are required to connect the payload to the SMB base. 
 
 These holes consist of 2 levels, the bigger diameter holes near the surface should look up.
 ```
- Below you can find the animation to follow.
+ Suggestion: Try to position the sliders approximately as the distance you see in the animation this would help with alignment. Below you can find the animation to follow.
  
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/BottomProfilegifInf.gif" width="450" height="250">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/BottomProfilegifInf.gif" width="450" height="250">
 </p>
 <p align="center">
 <b>Fig 1. Bottom Profile Pre-Processing</b>
 </p>
 
-Under the _Sensor Main Menu_ options for sensors to deploy can be selected. This is shown in Fig 2. below. The dropdown menu can be extended.
+
+## Back Vertical Profiles 
+There are in total 2 Back Vertical Profiles. These parts require slider and 3D part placement. In total, **Outside** 1x M6 slider, ** Front side** 2x M8 slider, **Inside** 2X M6 and [3D Positioner Long](bla). Below the animation can be found.  
 
 <p align="center">
-<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/SensorMainMenu_Selection.PNG" width="450" height="280">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/BackVerticalProfiles.gif" width="450" height="250">
 </p>
 <p align="center">
-<b>Fig 2. Sensor Main Menu Options</b>
+<b>Fig 1. Back Vertical Profiles Pre-Processing</b>
 </p>
 
-After the selection, the selected sensor will pop-up in a pre-defined coordinate in your visual environment and at (0,0,0) in runtime. There 3 sensor categories to mention.
+`Attention` : The 3D part only fits in one orientation. 
+
+## Middle Vertical Profiles 
+There are in total 2 Middle Vertical Profiles. These parts require slider and 3D part placement.  In total, **Outside** 1x M6 slider, **Backside** 1x M8 slider, ** Front side** 2x M8 slider, **Inside** 1X M6 and [3D Positioner Short](bla). Below the animation can be found.  
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/MiddleVerticalProfiles.gif" width="450" height="250">
+</p>
+<p align="center">
+<b>Fig 1. Middle Vertical Profiles Pre-Processing</b>
+</p>
+
+`Attention` : The 3D part only fits in one orientation. 
+
+
+## Front Vertical Profiles 
+There are in total 2 Front Vertical Profiles. These parts require slider placement.  In total, **Backside** 1x M8 slider and ** Front side** 1x M8 slider. Below the animation can be found.  
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/FrontVerticalProfiles.gif" width="450" height="250">
+</p>
+<p align="center">
+<b>Fig 1. Front Vertical Profiles Pre-Processing</b>
+</p>
+
+## Front Bottom Profile 
+There are in total 2 Back Vertical Profiles. These parts require slider placement. 
+
+## Front Top Profile 
+There are in total 2 Back Vertical Profiles. These parts require slider placement. 
+
+
+# Section 2- Aluminium Brackets(AL Brackets)
+In this section pre-processing of AL Brackets will be illustrated. The pre-process to apply to the brackets is only threading at for *M4* screws. The overall AL bracket naming and which holes to thread can be seen in the figure below.
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/C_Brackets.PNG" width="500" height="550">
+</p>
+<p align="center">
+<b>Fig 1. AL Brackets</b>
+</p>
+
 
 ## Camera
 

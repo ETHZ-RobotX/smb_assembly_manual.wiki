@@ -113,7 +113,17 @@ Additionally, the animation illustrating the procedure is provided below.
 <b>Fig 1. C Bracket Threading</b>
 </p>
 
-## Camera
+# Section 3- MDF Pre-Processing
+In this section the pre-processing steps for MDF parts going to be explained. The processes are countersunk hole creation. Within all MDF parts only the [Base Plate](blala).
+
+`Attention` : The drilling procedure has to be from _**UNDERNEATH **_ the baseplate. The screws will eventually go from underneath. Below the Picture and the illustrative animation can be found.
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/C_Bracket_Threading.gif" width="450" height="250">
+</p>
+<p align="center">
+<b>Fig 1. Base Plate Countersunk Holes</b>
+</p>
 
 Camera sensor allows for the simulation of the Field of View (FoV) of the camera to deploy. With such a simulation, selecting the correct camera model and lenses is a very intuitive task. The camera provides few options to configure according to your needs, these options can be seen in Fig 3. below.
 

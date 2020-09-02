@@ -95,7 +95,9 @@ There are in total 2 Top Side Profiles. These parts requires only slider placeme
 
 
 # Section 2- Aluminium Brackets(AL Brackets)
-In this section pre-processing of AL Brackets will be illustrated. The pre-process to apply to the brackets is only threading at for *M4* screws. The overall AL bracket naming and which holes to thread can be seen in the figure below.
+In this section pre-processing of AL Brackets will be illustrated. The pre-process to apply to the brackets is only threading at for *M4* screws.
+
+ The overall AL bracket naming and which holes to thread can be seen in the figure below.
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/C_Brackets.PNG" width="500" height="550">
@@ -114,196 +116,165 @@ Additionally, the animation illustrating the procedure is provided below.
 </p>
 
 # Section 3- MDF Pre-Processing
-In this section the pre-processing steps for MDF parts going to be explained. The processes are countersunk hole creation. Within all MDF parts only the [Base Plate](blala).
+In this section the pre-processing steps for MDF parts going to be explained. The processes are countersunk hole creation, M3 offset screwing and taping. Within all MDF parts only the [Base Plate](blala) is processed for countersunk hole creation and M3 offset screwing. The [Top MDF Plate](fw), [Middle MDF Plate](fw) and [Router MDF Plate](fw) are taped for electronics.
 
-`Attention` : The drilling procedure has to be from _**UNDERNEATH **_ the baseplate. The screws will eventually go from underneath. Below the Picture and the illustrative animation can be found.
+## Countersunk Holes 
+
+`Attention` : The drilling procedure has to be from _**UNDERNEATH**_ the baseplate. The screws will eventually go from underneath. Below the Picture and the illustrative animation can be found.
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/C_Bracket_Threading.gif" width="450" height="250">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/StaticCounterSunkHoles.PNG" width="450" height="250">
+</p>
+<p align="center">
+<b>Fig 1. Base Plate Countersunk Holes Static</b>
+</p>
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/BasePlateMDF_Small.gif" width="450" height="250">
 </p>
 <p align="center">
 <b>Fig 1. Base Plate Countersunk Holes</b>
 </p>
 
-Camera sensor allows for the simulation of the Field of View (FoV) of the camera to deploy. With such a simulation, selecting the correct camera model and lenses is a very intuitive task. The camera provides few options to configure according to your needs, these options can be seen in Fig 3. below.
+## M3 Offset Placement 
+| Part Name  | How Many |
+| :-------------: | :-------------: |
+| M3x6 Countersunk Screw  | 23  |
+| M3x10 hexagonal Offset  | 23  |
+
+`Attention` : The M3X10 offsets are going to be placed where you just opened the countersunk holes. The screws should go from underneath the plate.
 
 <p align="center">
-<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/CameraOptions.PNG" width="450" height="380">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/M3_Offset_Placement_BasePlate.PNG" width="400" height="400">
 </p>
 <p align="center">
-<b>Fig 3. Camera Options</b>
+<b>Fig 1. Placed offsets</b>
 </p>
 
-**Frustum**: Allows users to toggle a basic [Camera Frustum](https://docs.unity3d.com/Manual/UnderstandingFrustum.html) view originating from the camera.
+You might ask, there are 4 holes empty however from the previous step countersunk holes opened. Those holes are for back compatibility with the old battery controller. It is depreciated but we kept it.
 
-**Advanced Frustum**: Allows users to toggle more visual camera frustum view originating from the camera. If the camera frustum view is blocked by an asset the rays that interact will become red.
-
-**Field of View**: As it sounds, this slider option allows us to change the FoV of the camera. By default Vertical FoV axis is altered in unity and this option is preserved in our framework.
-
-**Near Plane**: This slider allows users to change the distance of the near clipping plane from the camera. This option allows to simulated cameras that have lenses that don't allow near un-blurred sight. (Distance, m)
-
-**Far Plane**: This slider allows users to change the distance of the far clipping plane from the camera. This option allows to simulated cameras that have lenses that don't allow far un-blurred sight.(Distance, m)
-
-**Physical Camera**: This option allows users to alter the Focal Length of the camera, if direct influence to FoV is not preferred or Focal Length of the lenses deployed is available this option can be used.
-
-## 2D-Lidar
-
-2D-Lidar sensor allows users to simulate Lidar rays on a horizontal plane. Such a sensor is applicable when laser-based applications are needed. The options provided for the 2D-Lidar are intuitive and these options can be seen in Fig 4. below.
+## Taping Plates 
+This process is needed so fix the electronics that are going to be placed on to the MDFs. This process definitely can be done later, but completing it in this step once and for all should be convenient.
 
 <p align="center">
-<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/2DLidarOptions.PNG" width="450" height="320">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/DoubleSidedTape.jpg" width="450" height="480">
 </p>
 <p align="center">
-<b>Fig 4. 2D Lidar Options</b>
-</p>
-
-**Vision Angle**: Horizontal visual arc that the sensor sees. Increased values resulting in wider view FoV for the sensor. (Angle, deg)  
-
-**Sight Depth**: This option refers to the depth of the lasers that originate from the lidar. The intersection with Unity assets depends on this parameter. (Distance, m)
-
-## 3D-Lidar
-3D-Lidar sensor is a sensor that is originating from the [bachelor thesis](http://publications.lib.chalmers.se/records/fulltext/251700/251700.pdf) which the work for the thesis is shared under [this reporisatory](https://github.com/ptibom/Lidar-Simulator) all their work is published under the MIT Licence. The user interface is arranged to suit our framework. With this sensor, there are different options to configure from rotation speed to angle offset between rays. The options can be seen in Fig. 5 below. It should be noted that the sensor is not optimized for onboard deployment due to the high computational cost.
-
-**Note**: All the scripts in `/Tooltips/Assets/ARRobotInteraction.Sensor/Scripts/3DLidarSensor/` are originating from [the original 3D Lidar Repository](https://github.com/ptibom/Lidar-Simulator)
-
-<p align="center">
-<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/3DLidarOptions.PNG" width="400" height="450">
+<b>Fig 3. Preparing the Tapes</b>
 </p>
 
 <p align="center">
-<b>Fig 5. 3D Lidar Options</b>
-</p>
-
-# Section 2- Explanation of Scripts
-
-In this section, the main purpose of the written and used scripts will be explained.
-
-`Change2DLidarProperties.cs`: Deals with the reading and assigning the properties for 2D Lidar. Coming from the option selection menu
-
-`VisionCone.cs`: Makes the interaction calculation as well as the mesh drawing visuals for the 2D Lidar. 
-
-`CameraFrustumInGame.cs`: Consists of the functionalities to calculate and draw the "Simple Camera Frustum" view.
-
-`CameraMesh.cs`: Deals with the functionalities to calculate and draw the "Advanced Camera Frustum" view.
-
-`CameraPropertiesChange.cs`: Camera option selection menu and how the menu operates are dealt with in this script.
-
-`DrawScript.cs`: This scrip's sole purpose is to draw lines of in-game view and real-time. This script is needed to handle the `linerenderer` game objects.
-
-`ActivateInactiveObject.cs`: As the name suggests, this script activates a given inactive object based on an event.
-
-`ActivationWithButton.cs`: As the name suggests, this script activates a given inactive object based on a button click-event.
-
-`ClosePanel.cs`: This script disables a panel based on an event. The activation and deactivation script were kept separate to enable easy debugging.
-
-`IsHoveringCheck.cs`: This script checks whether the user pointer is actually hovering one of the sensors. This script is crucial for the option selection menu pop-up system.
-
-`MainMenuOpener.cs` and `MMOpen.cs`: Finds and Toggles the Main Sensor Menu. Special attention required here, disabled objects cannot be found.
-
-`OpenPanel.cs`: Enables a disabled game object. 
-
-`OpenPanelWithTimer.cs`: Deals with enabling a game object based on a predefined timer. (e.g Pop-up sensor option menus after 3.5 seconds.) 
-
-`ParentingBoolController.cs`: Checks whether the active sensor has a parent or not. 
-
-`ParentingScript.cs`: Deals with parent-child transformation between the robot and the deployed sensor. (The parent object has to `Robot` tagged.)
-
-`ReadDropdown.cs`: This script reads and saves the DropDown menu selection. The menu is the main sensor selection menu.
-
-`SpecialTrigger.cs`: Part 1 of the connection correction script between the Basic Camera Frustum View and Advanced Camera Frustum View. 
-
-`SpecialTriggerAdvanced.cs`: Part 2 of the connection correction script. 
-
-`ToStop.cs`: Is a script that stops the rotation of the 3D lidar.
-
-`ISensorDataPublisher.cs`: Deals with the publication of the sensor data back to ROS side.
-
-`SensorManager.cs`: Deals with the connection with the Sensor Main Menu and sensor initialization.
-
-**For the remaining scripts related to 3D Lidar sensor please refer to the original project [github page](https://github.com/ptibom/Lidar-Simulator).**
-
-# Section 3- Demo Scene Explanation
-The demo scene `DemoScene.unity` located in `Tooltips/Assets/ARRobotInteraction.Sensor/Scenes/` allows the user to showcase the aforementioned features of the sensors and get used to the framework.
-## Main Menu Interaction
-Below visual illustrates how to operate the Sensor Main Menu initializing a camera sensor:
-
-<p align="center">
-<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/Main%20Selection%20Menu.gif">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/TapesOnMdf.PNG" width="450" height="480">
 </p>
 <p align="center">
-<b>Main Menu Demo</b>
+<b>Fig 3. Tape Placement on MDFs</b>
 </p>
 
-## Camera Sensor Capabilities
+Tape locations are not random, but not very strict either. Consider the counter tape that going to be applied underneath the electronic. 
 
-An illustration of how to access the camera options menu is shown in the visual below. The access to the option menus is a timer on the sensor itself.
-<p align="center">
-<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/CameraOptionsMenu.gif" width="600" height="425">
-</p>
-<p align="center">
-<b>Camera Options Menu</b>
-</p>
+# Section 4- Plexiglass Pre-Processing
+The plexiglass parts only require gluing as a pre-process. The glue is on [the drawer](drawer) and [the Lidar Box](LidarBox). 
 
-The _Basic Camera Frustum View_ feature and related options are shown below:
+`Attention` : [Plexiglass glue](glue) is different than standard glue. The glue we used is shown below:
 
 <p align="center">
-<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/BasicFrustumView.gif">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/PlexiGlass_Glue.jpg" width="450" height="480">
 </p>
 <p align="center">
-<b>Basic Camera Frustum View</b>
+<b>Fig 3. Plexiglass Glue</b>
 </p>
 
-The _Advanced Camera Frustum View_ feature and related options can be seen below:
+## Lidar Box
+
+This box consists of 6 parts [2xShort Wall](drawer), [2xLong Wall](drawer), [Base](drawer) and [Top](drawer).
+
+`Reminder` : Apply glue to the in contact inside corners as well. 
+
+`Attention` : This process is not straight forward, because this is an interlocking box all parts have to go together. Which is not possible without connecting short and long walls together. Thus, things could get messy.
+
+`Suggestion` : First apply a very small amount of glue to the short-long walls but without waiting for glue to dry of put all the parts together and then apply glue to all interlocking sections. 
+
+The parts are symmetrical here thus no concern of "wrong" side. The required parts are given below:
 
 <p align="center">
-<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/AdvancedFrustumView.gif">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/LidarBoxParts.jpg" width="450" height="480">
 </p>
 <p align="center">
-<b>Advanced Camera Frustum View</b>
+<b>Fig 3. Lidar Box parts</b>
 </p>
 
-
-
-## 2D Lidar Sensor Capabilities
-An illustration of how to access the 2D Lidar options menu is given as:
+Below the supplement animation can be found. 
 
 <p align="center">
-<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/2DLidarMenu.gif">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/LidarBox.gif" width="450" height="480">
 </p>
 <p align="center">
-<b>2D Lidar Menu Access</b>
+<b>Fig 3. Lidar Box</b>
 </p>
 
-Toggling the FoV of the 2D Lidar and related options are illustrated in the below visual:
+## Drawer
+Drawer is a all plexiglass small assembly of SMB. It consists 5 parts [2xSide Wall](drawer), [Front Wall](drawer), [Back Wall](drawer) and [Drawer Base](drawer)
+
+`Attention` : **VERY IMPORTANT** the front wall of the drawer **IS NOT** symmetrical. If you glue it the wrong way you have to re-laser cut it.
+
+Below you can see the correct orientation of the front wall.
 
 <p align="center">
-<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/2DLidarOptions.gif">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/DrawerFrontNotSymmetrical.PNG" width="450" height="480">
 </p>
 <p align="center">
-<b>2D Lidar Features</b>
+<b>Fig 3. Drawer Front Wall Correct Way</b>
 </p>
 
-## 3D Lidar Sensor Capabilities
+`Attention` : The Side walls can be inserted only in one configuration yet make sure that how you are going to insert it.
 
-How to access the 3D Lidar options menu is shown below:
+`Attention` : The Drawer base is not symmetrical. If you glue it the wrong way **Whole** drawer will be thrashed. Correct way can be seen from the picture below.
 
 <p align="center">
-<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/3DLidarOptionMenu.gif">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/DrawerBase_CorrectWay.PNG" width="450" height="480">
 </p>
 <p align="center">
-<b>3D Lidar Menu Access</b>
-</p>
+<b>Fig 3. Drawer Base Correct Way</b>
+</p> 
 
-The control interface of the 3D Lidar and the collected point cloud is illustrated in the visual:
+`Suggestion` :  This is a very hard assembly to glue due to being an interlocking box. Again suggestion is to apply a small amount of glue to the surfaces you think you won't be able to reach after you put the drawer together. Then, put the drawer together and afterward apply the glue truly. Don't peel off the gelatin on the front wall yet, you can use it to mark the correct side. Do all this gluing for the drawer at the desk where you can access do an edge so that aligning would be easier.
+
+Below you find the required parts for the drawer.
 
 <p align="center">
-<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/3DLidarFeatures.gif">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/RequiredParts_Drawer.jpg" width="450" height="480">
 </p>
 <p align="center">
-<b>3D Lidar Features</b>
+<b>Fig 3. Drawer Parts</b>
 </p>
 
-# Section 4- Known Issues
+and the supplementary animation is as follows:
 
-* In the sensor simulation framework, the option selection menu dropdown bar known to not working visually as intended.
-* Parent-Child connection of a sensor with an object sometimes renders sensor geometry briefly wrongfully.
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Drawer.gif" width="450" height="480">
+</p>
+<p align="center">
+<b>Fig 3. Drawer Animation</b>
+</p>
+
+# Section 5- 3D Part Pre-Processing
+
+The produced 3D parts need to be coated against water. Other than that, sealing need to be inserted to the [tracking camera system](bla) and [camera system](bla).
+
+The coating we used is shown below:
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Drawer.gif" width="450" height="480">
+</p>
+<p align="center">
+<b>Fig 3. Water Resistant Coating</b>
+</p>
+
+ Only the faces that will be in direct contact with the outside environment needs to be coated.
+
+The sealing used for the aforementioned systems is the [2.5mm diameter sealing](aff) 
+
+
+
+
+

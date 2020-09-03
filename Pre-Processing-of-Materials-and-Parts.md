@@ -259,22 +259,91 @@ and the supplementary animation is as follows:
 
 # Section 5- 3D Part Pre-Processing
 
-The produced 3D parts need to be coated against water. Other than that, sealing need to be inserted to the [tracking camera system](bla) and [camera system](bla).
+The produced 3D parts need to be coated against water. Other than that, sealing needs to be inserted to the [tracking camera system](bla) and [camera system](bla). Also, there is a threading process for the tracking camera.
 
+## Water Resisting Coating
 The coating we used is shown below:
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Drawer.gif" width="450" height="480">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/Spray.jpg" width="450" height="480">
 </p>
 <p align="center">
 <b>Fig 3. Water Resistant Coating</b>
 </p>
 
- Only the faces that will be in direct contact with the outside environment needs to be coated.
+Only the faces that will be in direct contact with the outside environment needs to be coated.
 
-The sealing used for the aforementioned systems is the [2.5mm diameter sealing](aff) 
+## Sealing Positioning
+There are 2 types of sealing we are going to place for different parts. The sealing used for the camera system and tracking camera system is the [2.5mm diameter sealing](aff) 
+
+The 2.5mm sealing, we used is shown below:
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/Sealing%20Itself.jpg" width="450" height="480">
+</p>
+<p align="center">
+<b>Fig 3. 2.5mm Sealing</b>
+</p>
+
+The sealing position is illustrated below:
+
+MAYBE
+
+MAYBE
+
+and the [6mm diameter sealing](Seal) is used for [Left Fan Cover](Seal), [Right Fan Cover](Seal), [Front Fan Cover](Seal) and the [Camera System](Seal).
+
+The 6mm sealing, we used is shown below:
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/Sealing%20Itself.jpg" width="450" height="480">
+</p>
+<p align="center">
+<b>Fig 3. 6mm Sealing</b>
+</p>
+
+The 6mm sealing positions are shown for different parts below.
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/LeftFanCover_SealingPosition.PNG" width="450" height="480">
+</p>
+<p align="center">
+<b>Fig 3. 6mm Sealing for Left Fan Cover</b>
+</p>
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/RightFanCover_SealingPosition.PNG" width="450" height="480">
+</p>
+<p align="center">
+<b>Fig 3. 6mm Sealing for Right Fan Cover</b>
+</p>
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/FrontFanCover_SealingPositioninng.PNG" width="450" height="480">
+</p>
+<p align="center">
+<b>Fig 3. 6mm Sealing for Front Fan Cover</b>
+</p>
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/CameraSystemCover_SealingSolution.PNG" width="450" height="480">
+</p>
+<p align="center">
+<b>Fig 3. 6mm Sealing for Camera System</b>
+</p>
 
 
+## Threading
+This process is needed for the tracking camera system. 
 
+`Attention` : The trick is, threading the cable hub and the 3D part hole together. Either wise there could be a compromise in the sealing at around pitch distance.
 
+The process is shown in the animation below:
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/TrackingCameraThreading.gif" width="450" height="480">
+</p>
+<p align="center">
+<b>Fig 3. Tracking Camera Threading</b>
+</p>
 

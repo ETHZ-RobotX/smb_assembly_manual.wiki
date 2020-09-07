@@ -399,7 +399,7 @@ The 6mm sealing positions are shown for different parts below.
 
 
 ## Threading
-This process is needed for the tracking camera system. 
+This process is needed for the tracking camera system and the back alignment parts. 
 
 `Attention` : The trick is, threading the cable hub and the 3D part hole together. Either wise there could be a compromise in the sealing at around pitch distance.
 
@@ -411,4 +411,24 @@ The process is shown in the animation below:
 <p align="center">
 <b>Fig 3. Tracking Camera Threading</b>
 </p>
+
+The process of threading (M4) the back alignment parts is shown in the animation below:
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/TrackingCameraThreading.gif" width="450" height="480">
+</p>
+<p align="center">
+<b>Fig 3. Tracking Camera Threading</b>
+</p>
+
+## Offset Placement by glue
+We need to do this to the camera system. These nuts are needed for the tracking board positioning on the camera system. Below the position of the Offsets are given.
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/TrackingCameraThreading.gif" width="450" height="480">
+</p>
+<p align="center">
+<b>Fig 3. Tracking Camera Threading</b>
+</p>
+
 

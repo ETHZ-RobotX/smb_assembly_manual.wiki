@@ -316,7 +316,7 @@ Although the sealing that is used the same, for better corner coverage some seal
 
 # Section 5- 3D Part Pre-Processing
 
-The produced 3D parts need to be coated against water. Other than that, sealing needs to be inserted to the [tracking camera system](bla) and [camera system](bla). Also, there is a threading process for the tracking camera.
+The produced 3D parts need different kind of pre-processing  such as Coating, seal placement, offset placement, nut placement and threading. Each process is described in it's own section.
 
 ## Water Resisting Coating
 The coating we used is shown below:
@@ -422,13 +422,23 @@ The process of threading (M4) the back alignment parts is shown in the animation
 </p>
 
 ## Offset Placement by glue
-We need to do this to the camera system. These nuts are needed for the tracking board positioning on the camera system. Below the position of the Offsets are given.
+We need to do this to the camera system. These nuts are needed for the tracking board positioning on the camera system. Below the position of the Offsets is given.
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/TrackingCameraThreading.gif" width="450" height="480">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/CameraSystem_TrackingBoard_Offset.jpg" width="450" height="480">
 </p>
 <p align="center">
-<b>Fig 3. Tracking Camera Threading</b>
+<b>Fig 3. Tracking Camera Ofset position</b>
 </p>
 
+The other 2 offset will be assembled via M3x8 sunk screws.
 
+## Nut Placement by glue
+We need to do this to the duct for the front fan. The bottom 2 screws for the duct are connected to the glued nuts for convenience (It's hard to reach). Below the glued nuts are shown
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/Duct_NutPlacement.jpg" width="450" height="480">
+</p>
+<p align="center">
+<b>Fig 3. Duct Nut placement</b>
+</p>

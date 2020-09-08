@@ -258,6 +258,15 @@ and the supplementary animation is as follows:
 <b>Fig 3. Drawer Animation</b>
 </p>
 
+Another step to follow for the drawer is the drawer lock assembly at this step. The orientation of the lock is very important to be functional. Below an image is added to show the orientation
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Drawer.gif" width="450" height="480">
+</p>
+<p align="center">
+<b>Fig 3. Drawer Lock Assembly</b>
+</p>
+
 ## Sealing
 The sealing that going to be applied here will be exposed to outside weather and mainly to outside plexiglass walls and drawer. The [Sealing Used](sla) is shown below:
 

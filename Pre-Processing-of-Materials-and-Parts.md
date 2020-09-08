@@ -261,10 +261,24 @@ and the supplementary animation is as follows:
 Another step to follow for the drawer is the drawer lock assembly at this step. The orientation of the lock is very important to be functional. Below an image is added to show the orientation
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Drawer.gif" width="450" height="480">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/LockOrientation.PNG" width="450" height="480">
 </p>
 <p align="center">
-<b>Fig 3. Drawer Lock Assembly</b>
+<b>Fig 3. Drawer Lock Orientation</b>
+</p>
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/DrawerLockParts.PNG" width="450" height="480">
+</p>
+<p align="center">
+<b>Fig 3. Drawer Lock Elements</b>
+</p>
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/LockOrientationOfHand.PNG" width="450" height="480">
+</p>
+<p align="center">
+<b>Fig 3. Drawer Lock Inside Assembly</b>
 </p>
 
 ## Sealing

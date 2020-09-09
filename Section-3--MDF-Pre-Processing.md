@@ -1,0 +1,56 @@
+# Section 3- MDF Pre-Processing
+In this section the pre-processing steps for MDF parts going to be explained. The processes are countersunk hole creation, M3 offset screwing and taping. Within all MDF parts only the [Base Plate](blala) is processed for countersunk hole creation and M3 offset screwing. The [Top MDF Plate](fw), [Middle MDF Plate](fw) and [Router MDF Plate](fw) are taped for electronics.
+
+## Countersunk Holes 
+
+`Attention` : The drilling procedure has to be from _**UNDERNEATH**_ the baseplate. The screws will eventually go from underneath. Below the Picture and the illustrative animation can be found.
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/StaticCounterSunkHoles.PNG" width="450" height="250">
+</p>
+<p align="center">
+<b>Fig 1. Base Plate Countersunk Holes Static</b>
+</p>
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/BasePlateMDF_Small.gif" width="450" height="250">
+</p>
+<p align="center">
+<b>Fig 1. Base Plate Countersunk Holes</b>
+</p>
+
+## M3 Offset Placement 
+| Part Name  | How Many |
+| :-------------: | :-------------: |
+| M3x6 Countersunk Screw  | 23  |
+| M3x10 hexagonal Offset  | 23  |
+
+`Attention` : The M3X10 offsets are going to be placed where you just opened the countersunk holes. The screws should go from underneath the plate.
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/M3_Offset_Placement_BasePlate.PNG" width="400" height="400">
+</p>
+<p align="center">
+<b>Fig 1. Placed offsets</b>
+</p>
+
+You might ask, there are 4 holes empty however from the previous step countersunk holes opened. Those holes are for back compatibility with the old battery controller. It is depreciated but we kept it.
+
+## Taping Plates 
+This process is needed so fix the electronics that are going to be placed on to the MDFs. This process definitely can be done later, but completing it in this step once and for all should be convenient.
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/DoubleSidedTape.jpg" width="450" height="480">
+</p>
+<p align="center">
+<b>Fig 3. Preparing the Tapes</b>
+</p>
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/TapesOnMdf.PNG" width="450" height="480">
+</p>
+<p align="center">
+<b>Fig 3. Tape Placement on MDFs</b>
+</p>
+
+Tape locations are not random, but not very strict either. Consider the counter tape that going to be applied underneath the electronic. 

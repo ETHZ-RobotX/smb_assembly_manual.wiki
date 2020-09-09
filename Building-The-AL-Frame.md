@@ -1,10 +1,100 @@
-**Step-1**
+# Step-1
 
 For this step you will need the following parts: 
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| Base Plate  | 1  |
-| Bottom C Bracket  | 4  |
-| Bottom C Bracket  | 4  |
-| Bottom C Bracket  | 4  |
+| [Base Plate](base)  | 1  |
+| [BottomProfiles](f)  | 2  |
+| [Bottom C Bracket](f)  | 4  |
+| [M4x8 Screw](f)  | 12  |
+| [M6x12](f)  | 8  |
+
+The step is shown below: 
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step1.gif" width="400" height="400">
+</p>
+<p align="center">
+<b>Fig 1. Step-1</b>
+</p>
+
+`Attention` : The relative position of bottom profiles and C brackets are important. And important distances are shown below
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/ImportantMeasuresBottomProfile.PNG" width="400" height="400">
+</p>
+<p align="center">
+<b>Fig 1. Important Distances</b>
+</p>
+
+# Step-2
+
+For this step you will need the following parts: 
+
+| Part Name  | How Many |
+| :-------------: | :-------------: |
+| [Back Vertical Profile](base)  | 2  |
+| [Middle Vertical Profile](base)  | 2  |
+| [Front Vertical Profile](base)  | 2  |
+| [Top Profiles](f)  | 2  |
+| [Front Top Profile](f)  | 1  |
+| [Front Bottom Profile](f)  | 1  |
+| [Bottom C Bracket](f)  | 4  |
+| [Corner Piece](f)  | 16  |
+| [M8x16 Screw](f)  | 32  |
+| [Square Washer](f)  | 32  |
+
+Before watching the step-2 a quick demonstration of how to put a corner piece together(You will need to do this 16 times) is shown below:
+
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/CornerPieceExample.gif" width="400" height="400">
+</p>
+<p align="center">
+<b>Fig 1. Corner Piece Example</b>
+</p>
+
+The step is shown below: 
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step2.gif" width="400" height="400">
+</p>
+<p align="center">
+<b>Fig 1. Step-2</b>
+</p>
+
+# Step-2 and a half
+
+For this step you will need the following parts: 
+
+| Part Name  | How Many |
+| :-------------: | :-------------: |
+| [Front Aligner](base)  | 2  |
+| [M6x14](base)  | 4  |
+
+The step is shown below: 
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step2_5.gif" width="400" height="400">
+</p>
+<p align="center">
+<b>Fig 1. Step-2.5</b>
+</p>
+
+# Step-3
+
+For this step you will need the following parts: 
+
+| Part Name  | How Many |
+| :-------------: | :-------------: |
+| [Drawer Back Bracket](base)  | 1  |
+| [Drawer Front Bottom Bracket](base)  | 1  |
+| [M6x12](base)  | 4  |
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step3.gif" width="400" height="400">
+</p>
+<p align="center">
+<b>Fig 1. Step-3</b>
+</p>

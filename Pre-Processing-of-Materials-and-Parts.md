@@ -3,7 +3,11 @@ Some of the parts and the materials used in building up the SMBs need to be pre-
 These processes are concentrated in 5-sections 
 
 1-) [AL Profiles](https://github.com/turcantuna/SMB_Assembly-Manual/wiki/Section-1--Aluminium-Profiles-(AL-Profiles)) 
+
 2-) [AL Brackets](https://github.com/turcantuna/SMB_Assembly-Manual/wiki/Section-2--Aluminium-Brackets(AL-Brackets))
+
 3-) [MDF](https://github.com/turcantuna/SMB_Assembly-Manual/wiki/Section-3--MDF-Pre-Processing) 
+
 4-) [Plexiglass](https://github.com/turcantuna/SMB_Assembly-Manual/wiki/Section-4--Plexiglass-Pre-Processing) 
+
 5-) [3D Parts](https://github.com/turcantuna/SMB_Assembly-Manual/wiki/Section-5--3D-Part-Pre-Processing)

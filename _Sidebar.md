@@ -3,7 +3,7 @@
 ### [Pre Processing of Materials and Parts](Pre-Processing-of-Materials-and-Parts)	
 - [Section 1- Aluminium Profiles (AL Profiles)](Section-1--Aluminium-Profiles-(AL-Profiles))
 - [Section 2- Aluminium Brackets(AL Brackets)](Section-2--Aluminium-Brackets(AL-Brackets))
-- [Section-3--MDF-Pre Processing](Section-3--MDF-Pre-Processing)
+- [Section 3- MDF Pre Processing](Section-3--MDF-Pre-Processing)
 - [Section 4- Plexiglass Pre Processing](Section-4--Plexiglass-Pre-Processing)
 - [Section 5- 3D Part Pre Processing](Section-5--3D-Part-Pre-Processing)
 

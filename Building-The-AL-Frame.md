@@ -47,12 +47,20 @@ For this step you will need the following parts:
 
 Before watching the step-2 a quick demonstration of how to put a corner piece together(You will need to do this 16 times) is shown below:
 
-
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/CornerPieceExample.gif" width="400" height="400">
 </p>
 <p align="center">
 <b>Fig 1. Corner Piece Example</b>
+</p>
+
+Also, care to the position of the [Front Top Profile](fwe) the position is shown in the figure below:
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/Front_Top_Profile_Position.PNG" width="400" height="400">
+</p>
+<p align="center">
+<b>Fig 1. Position of Front Top Profile</b>
 </p>
 
 The step is shown below: 

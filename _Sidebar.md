@@ -1,7 +1,7 @@
 # Overview
 ### [SMB Construction Manual](SMB-Construction-Manual)	 
 ### [Pre Processing of Materials and Parts](Pre-Processing-of-Materials-and-Parts)	
-- [Section 1- Aluminium Profiles (AL Profiles)](Section-1-Aluminium-Profiles-(AL Profiles))
+- [Section 1- Aluminium Profiles (AL Profiles)](Section-1-Aluminium-Profiles-(AL-Profiles))
 - [ARRobotInteraction.Data](Augmented-Reality-Plots)
 - [ARRobotInteraction.Sensor](Sensor-Simulation-and-Visualization)
 

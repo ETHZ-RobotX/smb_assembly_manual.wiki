@@ -7,10 +7,13 @@
 - [Section 4- Plexiglass Pre Processing](Section-4--Plexiglass-Pre-Processing)
 - [Section 5- 3D Part Pre Processing](Section-5--3D-Part-Pre-Processing)
 
-### [Off device components](Off-device-components)	 
-#### [AR-Manager](AR-Manager-Architecture)
-- [Container Overview](Container-Overview)
-
+### [Assembly](Assembly)	 
+- [Building The AL Frame](Building-The-AL-Frame)
+- [Building MDF Stack](Building-MDF-Stack)
+- [Adding Duct](Adding-Duct)
+- [Building Plexiglass Stack](Building-Plexiglass-Stack) 
+- [Building Camera System](Building-Camera-System)
+ 
 #### [Creating Applications](Creating-Applications)
 - [Creating new Containers](Creating-new-Containers)
 - [Registering new Containers](Registering-new-Containers)

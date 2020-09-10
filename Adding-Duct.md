@@ -19,3 +19,5 @@ The step is shown below:
 <p align="center">
 <b>Fig 1. Step-5</b>
 </p>
+
+Designers humbly acknowledge that there is a design flaw in this step. In order to put one of the M4x40 screws you have to unscrew a M3 10mm offset that is connected to the base MDF Plate. 

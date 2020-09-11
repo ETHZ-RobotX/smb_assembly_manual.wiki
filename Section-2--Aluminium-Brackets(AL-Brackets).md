@@ -37,7 +37,7 @@ For this step you will need the following parts:
 Additionally, the animation illustrating the procedure is provided below.
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/C_Bracket_Threading.gif" width="450" height="250">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/DrawerFrontTopBracket_3Dparts.gif" width="450" height="250">
 </p>
 <p align="center">
 <b>Fig 1. 3D Part Placement</b>

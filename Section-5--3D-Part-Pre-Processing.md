@@ -96,15 +96,6 @@ The process is shown in the animation below:
 <b>Fig 3. Tracking Camera Threading</b>
 </p>
 
-The process of threading (M4) the back alignment parts is shown in the animation below:
-
-<p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/TrackingCameraThreading.gif" width="450" height="480">
-</p>
-<p align="center">
-<b>Fig 3. Tracking Camera Threading</b>
-</p>
-
 ## Offset Placement by glue
 We need to do this to the camera system. These nuts are needed for the tracking board positioning on the camera system. Below the position of the Offsets is given.
 

@@ -1,4 +1,4 @@
-# Step-6
+## # Step-6
 ## Side Wall Stack
 
 There are in total 2 side wall stacks, here we are showing the parts only for 1 stack. For this step you will need the following parts: 
@@ -33,10 +33,10 @@ How to distinguish 3D Fan Covers
 The step is shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step5.gif" width="400" height="400">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step6.gif" width="400" height="400">
 </p>
 <p align="center">
-<b>Fig 1. Step-5</b>
+<b>Fig 1. Step-6</b>
 </p>
 
 ## Back Wall Stack

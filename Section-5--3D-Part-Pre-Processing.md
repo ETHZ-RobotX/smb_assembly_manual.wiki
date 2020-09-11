@@ -81,6 +81,14 @@ The 6mm sealing positions are shown for different parts below.
 <b>Fig 3. 6mm Sealing for Camera System</b>
 </p>
 
+Also it should be noted that the [Side Fan Covers](f) are the intake fans for the SMB and these fans require a [Fine Filter](a) each. A completely pre-processed side cover is shown below.
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/OptimalFilterPlacementFanCover.PNG" width="450" height="480">
+</p>
+<p align="center">
+<b>Fig 3. Completed Side Fan Cover</b>
+</p
 
 ## Threading
 This process is needed for the tracking camera system and the back alignment parts. 

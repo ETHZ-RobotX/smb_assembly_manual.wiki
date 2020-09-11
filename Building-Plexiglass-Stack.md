@@ -15,19 +15,19 @@ There are in total 2 side wall stacks, here we are showing the parts only for 1 
 How to distinguish Side Walls
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step5.gif" width="400" height="400">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/DifferenceBetweenSideWalls.PNG" width="400" height="400">
 </p>
 <p align="center">
-<b>Fig 1. Step-5</b>
+<b>Fig 1. Distinguish Side Walls</b>
 </p>
 
 How to distinguish 3D Fan Covers
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step5.gif" width="400" height="400">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/DistinguishFanCovers.PNG" width="400" height="400">
 </p>
 <p align="center">
-<b>Fig 1. Step-5</b>
+<b>Fig 1. Distinguish 3D Fan Covers</b>
 </p>
 
 The step is shown below: 

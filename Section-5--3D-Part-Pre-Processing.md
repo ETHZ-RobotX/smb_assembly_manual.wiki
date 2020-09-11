@@ -91,6 +91,7 @@ Also it should be noted that the [Side Fan Covers](f) are the intake fans for th
 </p
 
 ## Threading
+
 This process is needed for the tracking camera system and the back alignment parts. 
 
 `Attention` : The trick is, threading the cable hub and the 3D part hole together. Either wise there could be a compromise in the sealing at around pitch distance.

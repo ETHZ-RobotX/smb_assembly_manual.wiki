@@ -6,6 +6,7 @@
 - [Section 3- MDF Pre Processing](Section-3--MDF-Pre-Processing)
 - [Section 4- Plexiglass Pre Processing](Section-4--Plexiglass-Pre-Processing)
 - [Section 5- 3D Part Pre Processing](Section-5--3D-Part-Pre-Processing)
+- [Section 6- Groove Plate Stack](Section6--Groove-Plate-Stack)
 
 ### [Assembly](Assembly)	 
 - [Building The AL Frame](Building-The-AL-Frame)

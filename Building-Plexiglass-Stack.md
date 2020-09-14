@@ -5,7 +5,8 @@ There are in total 2 side wall stacks, here we are showing the parts only for 1 
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [Duct](base)  | 1  |
+| [Side Fan Cover](base)  | 1  |
+| [M6x25](f)  | 4  |
 | [M4x40](f)  | 4  |
 | [M4x20](f)  | 4  |
 | [M4 water tight washer](f)  | 4  |
@@ -13,6 +14,8 @@ There are in total 2 side wall stacks, here we are showing the parts only for 1 
 | [Fan](f)  | 1  |
 | [Fine Filter](f)  | 1  |
 | [Coarse Filter](f)  | 1  |
+
+`Attention` :  The M6x25 screw is for the lower screw hole of the cable hub.
 
 `Attention` :  The fun covers and the side walls are not identical. The difference and how to distinguish these cover is shown below.
 
@@ -49,28 +52,48 @@ There is only 1 back wall stack and it needs the following items:
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [Duct](base)  | 1  |
-| [M4x40](f)  | 4  |
-| [M4 Nut](f)  | 4  |
-| [Fan](f)  | 1  |
+| [USB3.1 Plug](base)  | 1  |
+| [USB2.0 Plug](f)  | 4  |
+| [HDMI Plug](f)  | 4  |
+| [Ethernet Plug](f)  | 1  |
+| [3D Power Plug](f)  | 1  |
+| [DC Switch](f)  | 1  |
+| [Emergency Stop Button](f)  | 1  |
 
-The step is shown below: 
+The final Back wall is shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step6.gif" width="400" height="400">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/BackWallStack.PNG" width="400" height="400">
 </p>
 <p align="center">
-<b>Fig 1. Step-6</b>
+<b>Fig 1. Step-6.5</b>
 </p>
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/BackWallStack.jpg" width="400" height="400">
+</p>
+<p align="center">
+<b>Fig 1. Step-6.5 Real</b>
+</p>
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/BackWallStack_inside.jpg" width="400" height="400">
+</p>
+<p align="center">
+<b>Fig 1. Step-6.5 Inside</b>
+</p>
+
 
 ## Drawer Stack
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [Duct](base)  | 1  |
-| [M4x40](f)  | 4  |
-| [M4 Nut](f)  | 4  |
-| [Fan](f)  | 1  |
+| [Drawer Rail Side Wall](base)  | 2  |
+| [Drawer Rail Bottom Wall](base)  | 2  |
+| [M6x12](f)  | 8  |
+| [M4x8](f)  | 2  |
+| [M6 Nut](f)  | 2  |
+| [Front Top Drawer Bracket](f)  | 1  |
 
 The step is shown below: 
 
@@ -95,10 +118,10 @@ The step is shown from a different angle below:
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [Duct](base)  | 1  |
-| [M4x40](f)  | 4  |
+| [Front Fan Cover](base)  | 1  |
+| [M4x20](f)  | 4  |
 | [M4 Nut](f)  | 4  |
-| [Fan](f)  | 1  |
+| [M4 Water Tight Washer](f)  | 4  |
 
 The step is shown below: 
 

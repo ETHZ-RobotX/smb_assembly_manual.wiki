@@ -7,8 +7,12 @@ There are in total 2 side wall stacks, here we are showing the parts only for 1 
 | :-------------: | :-------------: |
 | [Duct](base)  | 1  |
 | [M4x40](f)  | 4  |
-| [M4 Nut](f)  | 4  |
+| [M4x20](f)  | 4  |
+| [M4 water tight washer](f)  | 4  |
+| [M4 Nut](f)  | 8  |
 | [Fan](f)  | 1  |
+| [Fine Filter](f)  | 1  |
+| [Coarse Filter](f)  | 1  |
 
 `Attention` :  The fun covers and the side walls are not identical. The difference and how to distinguish these cover is shown below.
 

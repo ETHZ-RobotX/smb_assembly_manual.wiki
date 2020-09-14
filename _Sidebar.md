@@ -14,17 +14,8 @@
 - [Adding Duct](Adding-Duct)
 - [Building Plexiglass Stack](Building-Plexiglass-Stack) 
 - [Building Camera System](Building-Camera-System)
+- [Building Tracking Camera System](Building-Tracking-Camera-System)
 - [Building Groove Plate Stack](Building-Groove-Plate-Stack)
 - [Adding the periphrals](Adding-the-periphrals)
- 
-#### [Creating Applications](Creating-Applications)
-- [Creating new Containers](Creating-new-Containers)
-- [Registering new Containers](Registering-new-Containers)
-- [Launching your custom Application](Launching-your-custom-Application)
 
-### [Communication](Communication)	
-- [State Messages](State-Messages)
-- [AR Manager REST API](AR-Manger-REST-API)
-- [AR Manager ROS-Node](AR-Manger-ROS-Node)
-
-## [How to get started](How-to-get-started)
+## [TroubleShoot](TroubleShoot)	 

@@ -15,6 +15,7 @@
 - [Building Plexiglass Stack](Building-Plexiglass-Stack) 
 - [Building Camera System](Building-Camera-System)
 - [Building Groove Plate Stack](Building-Groove-Plate-Stack)
+- [Adding the periphrals](Adding-the-periphrals)
  
 #### [Creating Applications](Creating-Applications)
 - [Creating new Containers](Creating-new-Containers)

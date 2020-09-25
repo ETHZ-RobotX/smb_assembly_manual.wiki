@@ -14,4 +14,11 @@ The building process can be seen below:
 <b>Fig 1. Illustration</b>
 </p>
 
-The positions of the systems are arbitrary
+The positions of the systems are arbitrary. And for the camera system:
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/FrontPanel_and_CameraSystem.gif" width="400" height="400">
+</p>
+<p align="center">
+<b>Fig 1. Illustration</b>
+</p>

@@ -18,7 +18,7 @@ For this step you will need the following parts:
 
 The [Camera](f) and the [IMU](f) can be mounted on the [CameraSystem_AL_Plate](f) beforehand. The camera requires 2 M3x6 sunk screws for this, and the IMU requires 4 M2.5x12 screws.
 
-The trigger board
+The trigger board is connected to the M3xspacers(already placed on the camera system as pre-process) with the 6x M3x8 screws.
  
 The step is shown below: 
 

@@ -16,6 +16,6 @@
 - [Building Camera System](Building-Camera-System)
 - [Building Tracking Camera System](Building-Tracking-Camera-System)
 - [Building Groove Plate Stack](Building-Groove-Plate-Stack)
-- [Adding the periphrals](Adding-the-periphrals)
+- [Putting Everything Together](Putting-Everything-Together)
 
 ## [TroubleShoot](TroubleShoot)	 

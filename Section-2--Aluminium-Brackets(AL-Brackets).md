@@ -1,6 +1,8 @@
 # Section 2- Aluminium Brackets(AL Brackets)
 ## Threading
-In this section pre-processing of AL Brackets will be illustrated. The pre-process to apply to the brackets is only threading at for *M4* screws.
+In this section pre-processing of AL Brackets will be illustrated. The pre-process to apply to the brackets is only threading at for *M4* screws. 
+
+`(Exception: The far-side holes in the Drawer Back Bracket are *M6* threaded.)`
 
  The overall AL bracket naming and which holes to thread can be seen in the figure below.
 

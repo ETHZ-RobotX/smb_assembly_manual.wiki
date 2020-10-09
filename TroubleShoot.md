@@ -4,12 +4,12 @@
 
 # 3. How to add a new peripheral from the side wall?
 
-# 3.
+# 4. How to replace fine filters? 
 
-# 3.
+# 5. How to separate the base and the load?
 
-# 3.
+# 6.
 
-# 3.
+# 7.
 
-# 3.
+# 8.

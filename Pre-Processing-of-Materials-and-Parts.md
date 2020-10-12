@@ -1,4 +1,4 @@
-Some of the parts and the materials used in building up the SMBs need to be pre-processed before starting to build the actual assembly. Actually most of the work needs to be done for the construction of the SMBs is pre-processing. If done properly, the assembly is straight forward.
+Some of the parts and the materials used in building up the SMBs need to be pre-processed before starting to build the actual assembly. Actually, most of the work that needs to be done for the construction of the SMBs is pre-processing. If done properly, the assembly is straight forward.
 
 These processes are concentrated in 5-sections 
 
@@ -11,3 +11,5 @@ These processes are concentrated in 5-sections
 4-) [Plexiglass](https://github.com/turcantuna/SMB_Assembly-Manual/wiki/Section-4--Plexiglass-Pre-Processing) 
 
 5-) [3D Parts](https://github.com/turcantuna/SMB_Assembly-Manual/wiki/Section-5--3D-Part-Pre-Processing)
+
+6-) [Groove Plate Stack](https://github.com/turcantuna/SMB_Assembly-Manual/wiki/Section6--Groove-Plate-Stack)

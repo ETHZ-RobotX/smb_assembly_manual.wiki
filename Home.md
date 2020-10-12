@@ -1,1 +1,1 @@
-f
+This Wiki is part of the SMB project by ETHz RSL-ASL. The Assembly processes of SMBs are explained and some questions are answered.

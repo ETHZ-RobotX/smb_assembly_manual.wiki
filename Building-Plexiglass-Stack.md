@@ -73,7 +73,7 @@ The final Back wall is shown below:
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/BackWallStack.jpg" width="400" height="400">
 </p>
 <p align="center">
-<b>Fig 1. Step-6.5 Real</b>
+<b>Fig 1. Step-6.5 Rear</b>
 </p>
 
 <p align="center">

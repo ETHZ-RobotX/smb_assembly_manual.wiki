@@ -25,7 +25,7 @@ The positioning of each MDF part is written on the parts with its respective nam
 The example naming scheme shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/MDF_Naming.PNG" width="400" height="400">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/MDF_Naming.PNG" width="700" height="600">
 </p>
 <p align="center">
 <b>Fig 1. Naming of MDFs</b>
@@ -34,8 +34,8 @@ The example naming scheme shown below:
 The step is shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step4.gif" width="400" height="400">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step4.gif" width="700" height="600">
 </p>
 <p align="center">
-<b>Fig 1. Step-4</b>
+<b>Fig 2. How to Combine MDFs</b>
 </p>

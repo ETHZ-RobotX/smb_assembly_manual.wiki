@@ -20,7 +20,7 @@ Additionally, the animation illustrating the procedure is provided below.
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/C_Bracket_Threading.gif" width="850" height="650">
 </p>
 <p align="center">
-<b>Fig 1. C Bracket Threading</b>
+<b>Fig 2. C Bracket Threading</b>
 </p>
 
 ## 3D Part Placement
@@ -43,5 +43,5 @@ Additionally, the animation illustrating the procedure is provided below.
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/DrawerFrontTopBracket_3Dparts.gif" width="850" height="650">
 </p>
 <p align="center">
-<b>Fig 1. 3D Part Placement</b>
+<b>Fig 3. 3D Part Placement</b>
 </p>

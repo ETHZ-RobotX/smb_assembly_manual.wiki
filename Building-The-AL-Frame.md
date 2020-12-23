@@ -13,19 +13,19 @@ For this step you will need the following parts:
 The step is shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step1.gif" width="400" height="400">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step1.gif" width=650" height="650">
 </p>
 <p align="center">
 <b>Fig 1. Step-1</b>
 </p>
 
-`Attention` : The relative position of bottom profiles and C brackets are important. And important distances are shown below
+**`Attention`** : The relative position of bottom profiles and C brackets are important. And important distances are shown below
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/ImportantMeasuresBottomProfile.PNG" width="400" height="400">
 </p>
 <p align="center">
-<b>Fig 1. Important Distances</b>
+<b>Fig 2. Important Distances</b>
 </p>
 
 # Step-2
@@ -48,28 +48,28 @@ For this step you will need the following parts:
 Before watching the step-2 a quick demonstration of how to put a corner piece together(You will need to do this 16 times) is shown below:
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/CornerPieceExample.gif" width="400" height="400">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/CornerPieceExample.gif" width="600" height="600">
 </p>
 <p align="center">
-<b>Fig 1. Corner Piece Example</b>
+<b>Fig 3. Corner Piece Example</b>
 </p>
 
 Also, care to the position of the [Front Top Profile](fwe) the position is shown in the figure below:
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/Front_Top_Profile_Position.PNG" width="400" height="400">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/Front_Top_Profile_Position.PNG" width="600" height="600">
 </p>
 <p align="center">
-<b>Fig 1. Position of Front Top Profile</b>
+<b>Fig 4. Position of Front Top Profile</b>
 </p>
 
 The step is shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step2.gif" width="400" height="400">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step2.gif" width="600" height="600">
 </p>
 <p align="center">
-<b>Fig 1. Step-2</b>
+<b>Fig 5. Step-2</b>
 </p>
 
 # Step-2 and a half
@@ -84,10 +84,10 @@ For this step you will need the following parts:
 The step is shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step2_5.gif" width="400" height="400">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step2_5.gif" width="600" height="600">
 </p>
 <p align="center">
-<b>Fig 1. Step-2.5</b>
+<b>Fig 6. Step-2.5</b>
 </p>
 
 # Step-3
@@ -101,8 +101,8 @@ For this step you will need the following parts:
 | [M6x12](base)  | 4  |
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step3.gif" width="400" height="400">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step3.gif" width="600" height="600">
 </p>
 <p align="center">
-<b>Fig 1. Step-3</b>
+<b>Fig 7. Step-3</b>
 </p>

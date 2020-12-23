@@ -3,35 +3,37 @@ In this section the pre-processing steps for MDF parts going to be explained. Th
 
 ## Countersunk Holes 
 
-`Attention` : The drilling procedure has to be from _**UNDERNEATH**_ the baseplate. The screws will eventually go from underneath. Below the Picture and the illustrative animation can be found.
+
+**`Attention`** : The drilling procedure has to be from _**UNDERNEATH**_ the baseplate. The screws will eventually go from underneath. Below the Picture and the illustrative animation can be found.
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/StaticCounterSunkHoles.PNG" width="450" height="250">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/StaticCounterSunkHoles.PNG" width="850" height="650">
 </p>
 <p align="center">
 <b>Fig 1. Base Plate Countersunk Holes Static</b>
 </p>
-
+&nbsp;   
+&nbsp;
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/BasePlateMDF_Small.gif" width="450" height="250">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/BasePlateMDF_Small.gif" width="750" height="550">
 </p>
 <p align="center">
-<b>Fig 1. Base Plate Countersunk Holes</b>
+<b>Fig 2. Base Plate Countersunk Holes</b>
 </p>
 
 ## M3 Offset Placement 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| M3x6 Countersunk Screw  | 23  |
-| M3x10 hexagonal Offset  | 23  |
+| [M3x6 Countersunk Screw](base)  | 23  |
+| [M3x10 hexagonal Offset](base)  | 23  |
 
-`Attention` : The M3X10 offsets are going to be placed where you just opened the countersunk holes. The screws should go from underneath the plate.
+**`Attention`** : The M3X10 offsets are going to be placed where you just opened the countersunk holes. The screws should go from underneath the plate.
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/M3_Offset_Placement_BasePlate.PNG" width="400" height="400">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/M3_Offset_Placement_BasePlate.PNG" width="700" height="700">
 </p>
 <p align="center">
-<b>Fig 1. Placed offsets</b>
+<b>Fig 3. Placed offsets</b>
 </p>
 
 You might ask, there are 4 holes empty however from the previous step countersunk holes opened. Those holes are for back compatibility with the old battery controller. It is depreciated but we kept it.
@@ -43,14 +45,14 @@ This process is needed so fix the electronics that are going to be placed on to 
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/DoubleSidedTape.jpg" width="450" height="480">
 </p>
 <p align="center">
-<b>Fig 3. Preparing the Tapes</b>
+<b>Fig 4. Preparing the Tapes</b>
 </p>
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/TapesOnMdf.PNG" width="450" height="480">
 </p>
 <p align="center">
-<b>Fig 3. Tape Placement on MDFs</b>
+<b>Fig 5. Tape Placement on MDFs</b>
 </p>
 
 Tape locations are not random, but not very strict either. Consider the counter tape that going to be applied underneath the electronic. 

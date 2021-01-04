@@ -1,5 +1,5 @@
 # Section 1- Aluminium Profiles (AL Profiles)
-In this section pre-processing of AL Profiles will be illustrated. In this section, there will be `no screwing` thus all the sliders will be called by it's hole diameter e.g 1xM6 = only 1,  M6 profile slider. The overall AL profile naming can be seen in the figure below.
+In this section pre-processing of AL Profiles will be illustrated. In this section, there will be `no screwing` thus all the sliders will be called by it's hole diameter e.g **1xM6 = only 1,  M6 profile slider**. The overall AL profile naming can be seen in the figure below.
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/AL_frame_annotated.PNG" width="850" height="650">

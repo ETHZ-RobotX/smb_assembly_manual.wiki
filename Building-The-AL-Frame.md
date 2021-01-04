@@ -48,7 +48,7 @@ For this step you will need the following parts:
 Before watching the step-2 a quick demonstration of how to put a corner piece together(You will need to do this 16 times) is shown below:
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/CornerPieceExample.gif" width="600" height="600">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/CornerPieceExample.gif" width="800" height="600">
 </p>
 <p align="center">
 <b>Fig 3. Corner Piece Example</b>

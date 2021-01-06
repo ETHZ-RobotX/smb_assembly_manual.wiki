@@ -4,7 +4,7 @@ For this step you will need the following parts:
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [0-M1](./blob/master/STL/SMB%20-%20MDF_0_M1-3.STL)  | 1  |
+| [0-M1](../blob/master/STL/SMB%20-%20MDF_0_M1-3.STL)  | 1  |
 | [0-M2](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20MDF_0_M2-1.STL)  | 1  |
 | [0-M3](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20MDF_0_M3-6.STL)  | 1  |
 | [0-M4](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20MDF_0_M4-5.STL)  | 1  |

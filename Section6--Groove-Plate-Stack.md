@@ -2,17 +2,17 @@ The required parts for this step is given below:
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [Short Groove Plate](base)  | 1  |
-| [Long Groove Plate](f)  | 1  |
-| [Top AL Plate](f)  | 1  |
-| [M6x12](f) OR [M6x14](F2)  | 8  |
-| [M6 Water Tight Washer](f)  | 8  |
-| [M6 Slider](f)  | 8  |
+| [Short Groove Plate](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20AL_Short_Groove_Plate-1-1.STL)  | 1  |
+| [Long Groove Plate](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20AL_Long_Groove_Plate-1-1.STL)  | 1  |
+| [Top AL Plate](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20AL_Top_Plate-1-1.STL)  | 1  |
+| M6x12 OR [M6x14](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M6x14-14.STL)  | 8  |
+| [M6 Water Tight Washer](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M6_Washer-16.STL)  | 8  |
+| [M6 Slider](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M6_Slider-3.STL)  | 8  |
 
 The building process can be seen below
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/GroovePlatePreProcess.gif" width="600" height="650">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/GroovePlatePreProcess.gif" width="700" height="600">
 </p>
 <p align="center">
 <b>Fig 1. Illustration</b>

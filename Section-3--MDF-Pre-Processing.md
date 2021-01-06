@@ -1,5 +1,5 @@
 # Section 3- MDF Pre-Processing
-In this section the pre-processing steps for MDF parts going to be explained. The processes are countersunk hole creation, M3 offset screwing and taping. Within all MDF parts only the [Base Plate](blala) is processed for countersunk hole creation and M3 offset screwing. The [Top MDF Plate](fw), [Middle MDF Plate](fw) and [Router MDF Plate](fw) are taped for electronics.
+In this section the pre-processing steps for MDF parts going to be explained. The processes are countersunk hole creation, M3 offset screwing and taping. Within all MDF parts only the [Base Plate](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB2%20-%20MDF_BasePlate-3.STL) is processed for countersunk hole creation and M3 offset screwing. The [Top MDF Plate](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB2%20-%20MDF_TopPlate-1.STL), [Middle MDF Plate](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB2%20-%20MDF_MiddlePlate-1.STL) and [Router MDF Plate](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB2%20-%20MDF_RouterPlate-1.STL) are taped for electronics.
 
 ## Countersunk Holes 
 
@@ -24,8 +24,8 @@ In this section the pre-processing steps for MDF parts going to be explained. Th
 ## M3 Offset Placement 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [M3x6 Countersunk Screw](base)  | 23  |
-| [M3x10 hexagonal Offset](base)  | 23  |
+| [M3x8 Countersunk Screw](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M3x8-106.STL)  | 23  |
+| [M3x10 hexagonal Offset](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M3x10_Spacer.STL)  | 23  |
 
 **`Attention`** : The M3X10 offsets are going to be placed where you just opened the countersunk holes. The screws should go from underneath the plate.
 

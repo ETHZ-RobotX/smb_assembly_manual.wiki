@@ -6,7 +6,7 @@ The produced 3D parts need different kinds of pre-processing such as Coating, se
 The coating we used is shown below:
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/Spray.jpg" width="400" height="520">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/Spray.jpg" width="380" height="520">
 </p>
 <p align="center">
 <b>Fig 1. Water Resistant Coating</b>
@@ -15,22 +15,22 @@ The coating we used is shown below:
 Only the faces that will be in direct contact with the outside environment needs to be coated. The parts are shown in the figure below.
 
 
-**'Attention'** : [Tracking Camera System](s) Needs to be coated as well however it is not shown in the following figure.
+**'Attention'** : [Tracking Camera System](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB_trackingCameraSystem.STL) Needs to be coated as well however it is not shown in the following figure.
 
 For this step you will need the following parts: 
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [Left Fan Cover](base)  | 1  |
-| [Right Fan Cover](f)  | 1  |
-| [Front Fan Cover](f)  | 1  |
-| [3D Lock Offset](f)  | 1  |
-| [3D DC Output Plug](f)  | 1  |
-| [Camera System Cover](f)  | 1  |
-| [Tracking Camera System](f)  | 1  |
+| [Left Fan Cover](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Left_Fan_Cover-1.STL)  | 1  |
+| [Right Fan Cover](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Right_Fan_Cover-1.STL)  | 1  |
+| [Front Fan Cover](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Front_Fan_Cover-1.STL)  | 1  |
+| [3D Lock Offset](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Lock_Offset-1.STL)  | 1  |
+| [3D DC Output Plug](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20DC_Power_Plug_Assembly-1%20NewDC_PlugBody-1.STL)  | 1  |
+| [Camera System Cover](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20CameraSystemCover.STL)  | 1  |
+| [Tracking Camera System](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB_trackingCameraSystem.STL)  | 1  |
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/PartsToBeCoated.jpg" width="560" height="650">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/PartsToBeCoated.jpg" width="500" height="650">
 </p>
 <p align="center">
 <b>Fig 2. Parts to be coated</b>
@@ -67,7 +67,7 @@ and the O-Ring is shown below:
 <b>Fig 5. O-Ring</b>
 </p>
 
-The [6mm diameter sealing](Seal) is used for [Left Fan Cover](Seal), [Right Fan Cover](Seal), [Front Fan Cover](Seal), and the [Camera System](Seal).
+The [6mm diameter sealing](Seal) is used for [Left Fan Cover](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Left_Fan_Cover-1.STL), [Right Fan Cover](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Right_Fan_Cover-1.STL), [Front Fan Cover](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Front_Fan_Cover-1.STL), and the [Camera System](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB_CameraSystem.STL).
 
 The 6mm sealing, we used is shown below:
 
@@ -108,7 +108,7 @@ The 6mm sealing positions are shown for the different parts below.
 <b>Fig 10. 6mm Sealing for Camera System</b>
 </p>
 
-Also, it should be noted that the [Side Fans](f) are the intake fans for the SMB and these fans require a [Fine Filter](a) added to the standard [Mesh Filter](mesh) each. A completely pre-processed side cover is shown below.
+Also, it should be noted that the Side Fans are the intake fans for the SMB and these fans require a [Fine Filter](a) added to the standard [Mesh Filter](mesh) each. A completely pre-processed side cover is shown below.
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/OptimalFilterPlacementFanCover.PNG" width="450" height="480">
@@ -120,11 +120,11 @@ Also, it should be noted that the [Side Fans](f) are the intake fans for the SMB
 .
 
 ## Threading
-This process is needed for the tracking camera system and the back alignment parts. 
+This process is needed for the tracking camera system [M6x30 Screws](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M6x30.STL) that connects the cable hub and the tracking system.
 
 **`Attention`** : The trick is, threading the cable hub and the 3D part hole together. Either wise there could be a compromise in the sealing at around pitch distance.
 
-**`Attention`** : Also while not shown in the animation, there are 2 [M3x40](s) screws at the back side that connects the tracking cam and the 3D body.
+**`Attention`** : Also while not shown in the animation, there are 2 [M3x40](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M3x40.STL) screws at the back side that connects the tracking cam and the 3D body.
 
 
 The process is shown in the animation below:
@@ -137,7 +137,7 @@ The process is shown in the animation below:
 </p>
 
 ## Offset Placement by glue
-We need to do this to the camera system. These nuts are needed for the tracking board positioning on the camera system. Below the position of the Offsets is given.
+We need to do this to the camera system. These [M3x10 Spacers](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M3x10_Spacer.STL) are needed for the tracking board positioning on the camera system. Below the position of the offsets are given.
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/CameraSystem_TrackingBoard_Offset.jpg" width="450" height="480">
@@ -146,10 +146,10 @@ We need to do this to the camera system. These nuts are needed for the tracking 
 <b>Fig 13. Tracking Camera Ofset position</b>
 </p>
 
-The other 2 offsets will be assembled via [M3x8 sunk screws])(sunk).
+The other 2 offsets will be assembled via [M3x8 sunk screws](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M3x8-106.STL).
 
-## Nut Placement by glue
-We need to do this to the [duct](duct) for the front fan. The bottom 2 screws for the duct are connected to the glued nuts (M4) for convenience (It's hard to reach). Below the glued nuts are shown
+## M4 Nut Placement by glue
+We need to do this to the [duct](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20Duct.STL) for the front fan. The bottom 2 screws for the duct are connected to the glued [M4 nuts](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M4Nut.STL) for convenience (It's hard to reach). Below the glued nuts are shown
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/Duct_NutPlacement.jpg" width="450" height="480">

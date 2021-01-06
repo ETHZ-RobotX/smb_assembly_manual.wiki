@@ -1,7 +1,7 @@
 # Section 4- Plexiglass Pre-Processing
-Some of the plexiglass parts only require gluing as a pre-process and some require a sealing solution to be applied. The glue is on [the drawer](drawer) and [the Lidar Box](LidarBox). 
+Some of the plexiglass parts only require gluing as a pre-process and some require a sealing solution to be applied. The glue is on [the drawer](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB_drawer.STL) and [the Lidar Box](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB_lidarbox.STL). 
 
-**`Attention`** : [Plexiglass glue](glue) is different than standard glue. The glue we used is shown below:
+**`Attention`** : Plexiglass glue is different than standard glue. The glue we used is shown below:
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/PlexiGlass_Glue.jpg" width="580" height="400">
@@ -17,10 +17,10 @@ For this step you will need the following parts:
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [Short Wall](base)  | 2  |
-| [Long Wall](f)  | 2  |
-| [Drawer Bottom Piece](f)  | 1  |
-| [Drawer Top Piece](f)  | 1  |
+| [Short Wall](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20ShortSideWall-2.STL)  | 2  |
+| [Long Wall](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20LongSideWall-1.STL)  | 2  |
+| [LidarBox Bottom Piece](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20LidarBox_Bottom_Plate-1.STL)  | 1  |
+| [LidarBox Top Piece](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20LidarBox_Top_Plate-1.STL)  | 1  |
 
 **`Reminder`** : Apply glue to the in contact inside corners as well. 
 
@@ -48,22 +48,21 @@ Below the supplement animation can be found.
 
 ### Drawer
 
-Drawer is a all plexiglass small assembly of SMB. For this step you will need the following parts: 
+Drawer is an all plexiglass small assembly of SMB. For this step you will need the following parts: 
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [Side Wall](base)  | 2  |
-| [Front Wall](f)  | 1  |
-| [Back Wall](f)  | 1  |
-| [Bottom Wall](f)  | 1  |
-
+| [Side Wall](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20PlexiGlass_Drawer_InnerSideWall-4.STL)  | 2  |
+| [Front Wall](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20PlexiGlass_Drawer_FrontWall-1.STL)  | 1  |
+| [Back Wall](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20PlexiGlass_Drawer_BackWall-1.STL)  | 1  |
+| [Bottom Wall](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20PlexiGlass_Drawer_BottomWall-1.STL)  | 1  |
 
 **`Attention`** : **`VERY IMPORTANT`** the front wall of the drawer **`IS NOT`** symmetrical. If you glue it the wrong way you have to re-laser cut it.
 
 Below you can see the correct orientation of the front wall.
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/DrawerFrontNotSymmetrical.PNG" width="450" height="480">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/DrawerFrontNotSymmetrical.PNG" width="600" height="480">
 </p>
 <p align="center">
 <b>Fig 4. Drawer Front Wall Correct Way</b>
@@ -71,10 +70,10 @@ Below you can see the correct orientation of the front wall.
 
 **`Attention`** : The Side walls can be inserted only in one configuration yet make sure that how you are going to insert it.
 
-**`Attention`** : The Drawer base is not symmetrical. If you glue it the wrong way **Whole** drawer will be thrashed. Correct way can be seen from the picture below.
+**`Attention`** : The Drawer base is not symmetrical. If you glue it the wrong way **Whole** drawer will be thrashed. The correct way can be seen in the picture below.
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/DrawerBase_CorrectWay.PNG" width="450" height="480">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/DrawerBase_CorrectWay.PNG" width="600" height="480">
 </p>
 <p align="center">
 <b>Fig 5. Drawer Base Correct Way</b>
@@ -124,7 +123,7 @@ Another step to follow for the drawer is the drawer lock assembly at this step. 
 </p>
 
 ## Sealing
-The sealing that going to be applied here will be exposed to outside weather and mainly to outside plexiglass walls and drawer. The [Sealing Used](sla) is shown below:
+The sealing that going to be applied here will be exposed to outside weather and mainly to outside plexiglass walls and drawer. The Sealing Used is shown below:
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/OutsideSealing.jpg" width="450" height="480">
@@ -142,7 +141,7 @@ Although the sealing that is used the same, for better corner coverage some seal
 <b>Fig 12. Hard Part Cut Example</b>
 </p>
 
-[Front Plexiglass wall](front) sealing position and dimension is shown below:
+[Front Plexiglass wall](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20PlexiGlass_FrontPlate-1.STL) sealing position and dimension is shown below:
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/FrontWall.PNG" width="600" height="480">
@@ -151,7 +150,7 @@ Although the sealing that is used the same, for better corner coverage some seal
 <b>Fig 13. Front Plexiglass wall Sealing</b>
 </p>
 
-[Back Plexiglass wall](front) sealing position and dimension is shown below
+[Back Plexiglass wall](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20PlexiGlass_BackPlate-1.STL) sealing position and dimension is shown below
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/BackWall.PNG" width="600" height="480">
@@ -160,7 +159,7 @@ Although the sealing that is used the same, for better corner coverage some seal
 <b>Fig 14. Back Plexiglass wall Sealing</b>
 </p>
 
-[Side Plexiglass wall](front) sealing position and dimension is shown below. Remember that there are 2 side walls in total. The top sealings on these side walls are hard cut.
+[Left Side Plexiglass wall](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20PlexiGlass_LeftPlate-4.STL) and [Right Side Plexiglass wall](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20PlexiGlass_RightPlate-3.STL) sealing position and dimension is shown below. Remember that there are 2 side walls in total. The top sealings on these side walls are hard cut.
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/SideWalls.PNG" width="600" height="480">
@@ -169,7 +168,7 @@ Although the sealing that is used the same, for better corner coverage some seal
 <b>Fig 15. Side Plexiglass wall Sealing</b>
 </p>
 
-[Drawer front wall](front) sealing position and dimension is shown below. This part has a "sealing rectangle" and this rectangle consists of 2x long sealing and 2x short sealing dimensions are as shown. And the short parts are hard cut.
+[Drawer front wall](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20PlexiGlass_Drawer_FrontWall-1.STL) sealing position and dimension is shown below. This part has a "sealing rectangle" and this rectangle consists of 2x long sealing and 2x short sealing dimensions are as shown. And the short parts are hard cut.
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/Drawer.PNG" width="600" height="480">

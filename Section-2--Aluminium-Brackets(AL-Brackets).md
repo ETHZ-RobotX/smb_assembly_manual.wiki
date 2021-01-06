@@ -1,6 +1,14 @@
 # Section 2- Aluminium Brackets(AL Brackets)
 ## Threading
-In this section pre-processing of AL Brackets will be illustrated. The pre-process to apply to the brackets is only threading holes for *M4* screws. 
+In this section pre-processing of AL Brackets will be illustrated. The pre-process to apply to the brackets is only threading holes for *M4* screws. For this step you will need the following parts: 
+
+| Part Name  | How Many |
+| :-------------: | :-------------: |
+| [Bottom C Brackets](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20AL_BottomCBracket-1-1.STL)  | 4  |
+| [Drawer Front Top Bracket](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20AL_DrawerFrontTopBracket-1-1.STL)  | 1  |
+| [Drawer Back Bracket](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20AL_DrawerBackBracket-1-1.STL)  | 1  |
+| [Drawer Front Bottom C Bracket](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20AL_DrawerFrontBottomCBracket-1-1.STL)  |1|
+
 
 ```ruby
 Exception: The far-side holes in the Drawer Back Bracket are M6 threaded.
@@ -31,16 +39,16 @@ For this step you will need the following parts:
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [M4x20](base)  | 4  |
-| [M4x8 sunk](f)  | 3  |
-| [Back Positioner Right](f)  | 1  |
-| [Back Positioner Left](f)  | 1  |
-| [Stopper](f)  | 1  |
+| [M4x20](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M4x20-125.STL)  | 4  |
+| [M4x8 sunk](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M4x8-106.STL)  | 3  |
+| [Back Positioner Right](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Back_Positioner_Right-1.STL)  | 1  |
+| [Back Positioner Left](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Back_Positioner_Left-1.STL)  | 1  |
+| [Stopper](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Stopper-1.STL)  | 1  |
 
 Additionally, the animation illustrating the procedure is provided below.
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/DrawerFrontTopBracket_3Dparts.gif" width="850" height="650">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/DrawerFrontTopBracket_3Dparts.gif" width="950" height="650">
 </p>
 <p align="center">
 <b>Fig 3. 3D Part Placement</b>

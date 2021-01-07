@@ -1,3 +1,4 @@
+# Step-11
 The Groove Plate Stack is the roof of the SMB, carries external sensors and peripherals. For this step you will need the following parts: 
 
 | Part Name  | How Many |

@@ -13,7 +13,7 @@ For this step you will need the following parts:
 The step is shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step1.gif" width=650" height="650">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step1.gif" width=750" height="550">
 </p>
 <p align="center">
 <b>Fig 1. Step-1</b>
@@ -22,7 +22,7 @@ The step is shown below:
 **`Attention`** : The relative position of bottom profiles and C brackets are important. And important distances are shown below
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/ImportantMeasuresBottomProfile.PNG" width="400" height="400">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/ImportantMeasuresBottomProfile.PNG" width="550" height="400">
 </p>
 <p align="center">
 <b>Fig 2. Important Distances</b>
@@ -65,7 +65,7 @@ Also, care to the position of the [Front Top Profile](https://github.com/turcant
 The step is shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step2.gif" width="600" height="600">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step2.gif" width="800" height="550">
 </p>
 <p align="center">
 <b>Fig 5. Step-2</b>
@@ -83,7 +83,7 @@ For this step you will need the following parts:
 The step is shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step2_5.gif" width="600" height="600">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step2_5.gif" width="800" height="550">
 </p>
 <p align="center">
 <b>Fig 6. Step-2.5</b>
@@ -100,7 +100,7 @@ For this step you will need the following parts:
 | M6x12 or [M6x14](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M6x14-14.STL)  | 4  |
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step3.gif" width="600" height="600">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step3.gif" width="800" height="550">
 </p>
 <p align="center">
 <b>Fig 7. Step-3</b>

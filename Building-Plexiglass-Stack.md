@@ -131,7 +131,7 @@ The step is shown from a different angle below:
 The step is shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step8.gif" width="850" height="600">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step8.gif" width="850" height="500">
 </p>
 <p align="center">
 <b>Fig 9. How To Assembly Front Wall</b>

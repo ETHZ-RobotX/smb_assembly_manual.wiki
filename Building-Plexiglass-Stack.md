@@ -14,8 +14,8 @@ There are in total 2 side wall stacks, here we are showing the parts only for 1 
 | [M4 Nut](../blob/master/STL/SMB%20-%20M4Nut.STL)  | 8  |
 | [Fan](../blob/master/STL/Electric_Fan.STL)  | 1  |
 | [Cable Hub](../blob/master/STL/SMB%20-%20CableHub.STL)  | 1  |
-| [Fine Filter](f)  | 1  |
-| [Coarse Filter](f)  | 1  |
+| [Fine Filter](https://www.distrelec.ch/en/filter-mat-85-85mm-polyolefin-fibre-fandis-m08fpfk/p/15421400)  | 1  |
+| [Coarse Filter](https://www.amazon.com/Maxmoral-Filter-Dustproof-Computer-Cooler/dp/B07MSBDZKK)  | 1  |
 
 **`Attention`** :  The **M6x25 screw** is for the lower screw hole of the cable hub and the **M6x30 screw** is for the upper screw hole of the cable hub.  
 
@@ -67,7 +67,7 @@ There is only 1 back wall stack and it needs the following items:
 The final Back wall is shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/BackWallStack.PNG" width="850" height="600">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/BackWallStack.PNG" width="850" height="500">
 </p>
 <p align="center">
 <b>Fig 4. How To Assemby Backwall</b>
@@ -94,15 +94,16 @@ The final Back wall is shown below:
 | :-------------: | :-------------: |
 | [Drawer Rail Side Wall](../blob/master/STL/SMB%20-%20PlexiGlass_Drawer_OuterSideWall-1.STL)  | 2  |
 | [Drawer Rail Bottom Wall](../blob/master/STL/SMB%20-%20PlexiGlass_Drawer_BottomSupportWall-1.STL)  | 2  |
-| [M6x14](../blob/master/STL/SMB%20-%20M6x14-14.STL)  | 8  |
-| [M4x8](../blob/master/STL/SMB%20-%20M4x8-106.STL)  | 2  |
+| [M6x14](../blob/master/STL/SMB%20-%20M6x14-14.STL)  | 10  |
 | [M6 Nut](../blob/master/STL/SMB%20-%20M6_SelfLocking_Nut-3.STL)  | 2  |
 | [Front Top Drawer Bracket](../blob/master/STL/SMB%20-%20AL_DrawerFrontTopBracket-1-1.STL)  | 1  |
+
+**`Attention`** :  The M4x8 screws are changed with M6x14 screws in the latest design. The animation is not updated yet.
 
 The step is shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step7.gif" width="850" height="600">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step7.gif" width="850" height="500">
 </p>
 <p align="center">
 <b>Fig 7. How To Assembly the Drawer</b>
@@ -111,7 +112,7 @@ The step is shown below:
 The step is shown from a different angle below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step7_anotherAngle.gif" width="850" height="600">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step7_anotherAngle.gif" width="850" height="500">
 </p>
 <p align="center">
 <b>Fig 8. How To Assembly the Drawer Different Angle</b>

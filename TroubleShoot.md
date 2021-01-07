@@ -1,25 +1,4 @@
-# 1. How to remove the drawer?
+# 1. How to separate the base and the load?
 
-## * 
+## There are in total 4 Imperial screws that goes through side bottom profiles to the base. Those need to be unscrewed or screwed. 
 
-# 2. How to remove the camera System?
-
-## * 
-
-# 3. How to add a new peripheral from the side wall?
-
-## * 
-
-# 4. How to replace fine filters? 
-
-## * 
-
-# 5. How to separate the base and the load?
-
-## * 
-
-# 6.
-
-# 7.
-
-# 8.

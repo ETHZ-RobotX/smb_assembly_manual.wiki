@@ -1,3 +1,4 @@
+# Step-10
 For this step you will need the following parts: 
 
 | Part Name  | How Many |

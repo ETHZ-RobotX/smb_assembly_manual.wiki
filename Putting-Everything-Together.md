@@ -1,16 +1,17 @@
+# Step-12
 The Peripherals are the tracking camera system and the 3D-Lidar box. For this step you will need the following parts: 
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
 | [M6x16](../blob/master/STL/SMB%20-%20M6x16.STL)  | 10  |
-| [M6 Slider](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M6_Slider-3.STL)  | 6  |
+| [M6 Slider](../blob/master/STL/SMB%20-%20M6_Slider-3.STL)  | 6  |
 
 **`Attention`** : While the animation shows the old position of the tracking camera system the assembly process is completely same. (The new position is in the front now)
 
 The building process can be seen below:
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Periphrals.gif" width="750" height="600">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Periphrals.gif" width="900" height="450">
 </p>
 <p align="center">
 <b>Fig 1. Lidar Box and Tracking Camera</b>
@@ -20,7 +21,7 @@ The positions of the systems are arbitrary. And for the camera system:
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [M6x16](../blob/master/STL/SMB%20-%20M6x16.STL)  | 2|
+| [M6x16](../blob/master/STL/SMB%20-%20M6x16.STL)  | 1|
 | [M6x20](../blob/master/STL/SMB%20-%20M6x20.STL)  | 2|
 | [M6x35](../blob/master/STL/SMB%20-%20M6x35.STL)  | 1|
 | [M6 Washer](../blob/master/STL/SMB%20-%20M6_Washer-16.STL)  | 2|
@@ -28,7 +29,7 @@ The positions of the systems are arbitrary. And for the camera system:
 | [M8 Washer](../blob/master/STL/SMB%20-%20M8_Washer.STL)  | 4|
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/FrontPanel_and_CameraSystem.gif" width="750" height="600">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/FrontPanel_and_CameraSystem.gif" width="900">
 </p>
 <p align="center">
 <b>Fig 2. Camera System and Front Wall</b>

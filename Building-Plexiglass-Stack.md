@@ -137,4 +137,3 @@ The step is shown below:
 <b>Fig 9. How To Assembly Front Wall</b>
 </p>
 
-## Integration to Existing Frame

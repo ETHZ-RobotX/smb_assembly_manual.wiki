@@ -4,7 +4,7 @@ For this step you will need the following parts:
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [M4x40 screw](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M4x40.STL)  | 4  |
+| [M4x40 screw](../blob/master/STL/SMB%20-%20M4x40.STL)  | 4  |
 | [M4 Nut](../blob/master/STL/SMB%20-%20M4Nut.STL)  | 2  |
 | [Fan](../blob/master/STL/Electric_Fan.STL)  | 1  |
 | [3D Duct](../blob/master/STL/SMB%20-%20Duct.STL)  | 1  |
@@ -14,7 +14,7 @@ For this step you will need the following parts:
 The step is shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step5.gif" width="500" height="500">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step5.gif" width="800" height="550">
 </p>
 <p align="center">
 <b>Fig 1. How To Add Duct To Assembly</b>

@@ -2,11 +2,11 @@ For this step you will need the following parts:
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [CameraSystem_Base](../blob/master/STL/SMB%20-%20CameraSyst_Base.STL)  | 1  |
-| [CameraSystem_Cover](../blob/master/STL/SMB%20-%20CameraSystemCover.STL)  | 1  |
-| [CameraSystem_AL_Plate](../blob/master/STL/SMB%20-%20CameraSystemAl_Plate.STL)  | 1  |
-| [Realsense](../blob/master/STL/SMB%20-%20RealSense.STL)  | 1  |
-| [Camera](../blob/master/STL/SMB%20-%20CameraSTL.STL)  | 1  |
+| [Camera System Base 3D Part](../blob/master/STL/SMB%20-%20CameraSyst_Base.STL)  | 1  |
+| [Camera System_Cover](../blob/master/STL/SMB%20-%20CameraSystemCover.STL)  | 1  |
+| [Camera System AL Sensor Plate](../blob/master/STL/SMB%20-%20CameraSystemAl_Plate.STL)  | 1  |
+| [RealSense Depth Cam](../blob/master/STL/SMB%20-%20RealSense.STL)  | 1  |
+| [Flir Camera](../blob/master/STL/SMB%20-%20CameraSTL.STL)  | 1  |
 | [Trigger Board](../blob/master/STL/SMB%20-%20TriggerBoard.STL)  | 1  |
 | [M3x8 sunk](../blob/master/STL/SMB%20-%20M3x8-106.STL)  | 10  |
 | [M3 Nut](../blob/master/STL/SMB%20-%20M3_Nut.STL)  | 2  |

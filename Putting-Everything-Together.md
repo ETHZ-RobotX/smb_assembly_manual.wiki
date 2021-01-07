@@ -2,8 +2,8 @@ The Peripherals are the tracking camera system and the 3D-Lidar box. For this st
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [M6x16](f)  | 10  |
-| [M6 Slider](f)  | 6  |
+| [M6x16](../blob/master/STL/SMB%20-%20M6x16.STL)  | 10  |
+| [M6 Slider](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M6_Slider-3.STL)  | 6  |
 
 **`Attention`** : While the animation shows the old position of the tracking camera system the assembly process is completely same. (The new position is in the front now)
 
@@ -20,11 +20,12 @@ The positions of the systems are arbitrary. And for the camera system:
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [M6x16](f)  | 2|
-| [M6x20](f)  | 2|
-| [M6x35](f)  | 1|
-| [M8x16](f)  | 4|
-| [M8 Washer](f)  | 4|
+| [M6x16](../blob/master/STL/SMB%20-%20M6x16.STL)  | 2|
+| [M6x20](../blob/master/STL/SMB%20-%20M6x20.STL)  | 2|
+| [M6x35](../blob/master/STL/SMB%20-%20M6x35.STL)  | 1|
+| [M6 Washer](../blob/master/STL/SMB%20-%20M6_Washer-16.STL)  | 2|
+| [M8x16](../blob/master/STL/SMB%20-%20M8x16-75.STL)  | 4|
+| [M8 Washer](../blob/master/STL/SMB%20-%20M8_Washer.STL)  | 4|
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/FrontPanel_and_CameraSystem.gif" width="750" height="600">

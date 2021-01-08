@@ -1,12 +1,13 @@
-# Overview      
+# Overview       
 ## [SMB Construction Manual](SMB-Construction-Manual)
 
 ### [Ordering All The Parts](Getting-All-The-Parts)
 - [Section 1- Aluminium Profiles](Aluminium-Profiles)
 - [Section 2- Aluminium Brackets](Aluminium-Brackets)
-- [Section 3- MDFs](MDFs)
-- [Section 4- Plexiglass Parts](Plexiglass-Parts)
-- [Section 5- 3D Part Pre Processing](3D-Parts)
+- [Section 3- Aluminium Plates](Aluminium-Plates)    
+- [Section 4- MDFs](MDFs)
+- [Section 5- Plexiglass Parts](Plexiglass-Parts)
+- [Section 6- 3D Part Pre Processing](3D-Parts)
 
 	 
 ### [Pre Processing of Materials and Parts](Pre-Processing-of-Materials-and-Parts)	

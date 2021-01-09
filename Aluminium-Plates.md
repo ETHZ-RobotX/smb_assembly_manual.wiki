@@ -1,4 +1,4 @@
-Aluminum Plates are [Camera System Plate]() , [Top Alu Plate](../blob/master/STL/SMB%20-%20AL_Top_Plate-1-1.STL), [Small Groove Plate](../blob/master/STL/SMB%20-%20AL_Short_Groove_Plate-1-1.STL) and [Big Grove PLate](../blob/master/STL/SMB%20-%20AL_Long_Groove_Plate-1-1.STL). These should be processed in the workshop.
+Aluminum Plates are [Camera System Plate]() , [Top Alu Plate](../blob/master/STL/SMB%20-%20AL_Top_Plate-1-1.STL), [Small Groove Plate](../blob/master/STL/SMB%20-%20AL_Short_Groove_Plate-1-1.STL) and [Big Grove PLate](../blob/master/STL/SMB%20-%20AL_Long_Groove_Plate-1-1.STL). These should be processed in the workshop. The workshop will require the drawings as well as the .STEP files located [here](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Descriptions/SMB_files_for_Workshop.zip).
 
 | Part Name  | How Many | Drawing |
 | :-------------: | :-------------: | :-------------: |

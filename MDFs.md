@@ -1,3 +1,3 @@
-The MDFs are laser cut in the main building. You will need to reserve time before going for laser cutting. The laser cutting guidelines are [here](). The laser cutting PDFs requires Siemens NX-12. 
+The MDFs are laser cut in the main building. You will need to reserve time before going for laser cutting. The laser cutting guidelines are [here](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Descriptions/IP17_PDZ_LasercuttingManual_EN.pdf). The laser cutting PDFs requires Siemens NX-12. 
 
-The PDFs are here [PDF-1]() , [PDF-2]().
+The PDFs are here [PDF-1](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Descriptions/PDF_1_MDF.pdf) , [PDF-2](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Descriptions/PDF_2_MDF.pdf).

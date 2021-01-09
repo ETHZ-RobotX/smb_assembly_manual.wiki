@@ -7,7 +7,7 @@
 - [Section 3- Aluminium Plates](Aluminium-Plates)    
 - [Section 4- MDFs](MDFs)
 - [Section 5- Plexiglass Parts](Plexiglass-Parts)
-- [Section 6- 3D Part Pre Processing](3D-Parts)
+- [Section 6- 3D Parts](3D-Parts)
 
 	 
 ### [Pre Processing of Materials and Parts](Pre-Processing-of-Materials-and-Parts)	

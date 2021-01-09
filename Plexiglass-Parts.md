@@ -1,1 +1,1 @@
-.
+The plexiglass parts are also laser cut. The raw material is ordered from [mecacryl](https://mecacryl.ch/acrylglas-farbpalette/#close) and the contact is [Sandy Diebold](mailto:s.diebold@mecacryl.ch). The laser cutting PDFs are [PDF-1](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Descriptions/PLEXI_FullPlate.pdf) , [PDF-2](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Descriptions/PLEXI_FullPlate2.pdf) and [PDF-3](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Descriptions/PLEXI_FullPlate3.pdf).

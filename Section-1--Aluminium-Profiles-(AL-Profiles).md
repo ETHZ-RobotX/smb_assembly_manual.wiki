@@ -1,4 +1,3 @@
-# Section 1- Aluminium Profiles (AL Profiles)
 In this section pre-processing of AL Profiles will be illustrated. For this step you will need the following parts: 
 
 | Part Name  | How Many |

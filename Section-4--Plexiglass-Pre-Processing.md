@@ -12,10 +12,11 @@ Some of the plexiglass parts only require gluing as a pre-process and some requi
 
 ## Glueing
 ### Lidar Box
+<details><summary><b>Instructions</b></summary>
 
 For this step you will need the following parts: 
 
-| Part Name  | How Many |
+| **Part Name**  | **How Many** |
 | :-------------: | :-------------: |
 | [Short Wall](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20ShortSideWall-2.STL)  | 2  |
 | [Long Wall](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20LongSideWall-1.STL)  | 2  |
@@ -45,9 +46,10 @@ Below the supplement animation can be found.
 <p align="center">
 <b>Fig 3. Lidar Box</b>
 </p>
+</details>
 
 ### Drawer
-
+<details><summary><b>Instructions</b></summary>
 Drawer is an all plexiglass small assembly of SMB. For this step you will need the following parts: 
 
 | Part Name  | How Many |
@@ -121,8 +123,12 @@ Another step to follow for the drawer is the drawer lock assembly at this step. 
 <p align="center">
 <b>Fig 10. Drawer Lock Inside Assembly</b>
 </p>
+</details>
+
+---
 
 ## Sealing
+<details><summary><b>Instructions</b></summary>
 The sealing that going to be applied here will be exposed to outside weather and mainly to outside plexiglass walls and drawer. The Sealing Used is shown below:
 
 <p align="center">
@@ -178,3 +184,4 @@ Although the sealing that is used the same, for better corner coverage some seal
 <p align="center">
 <b>Fig 16. Drawer Front wall Sealing</b>
 </p>
+</details>

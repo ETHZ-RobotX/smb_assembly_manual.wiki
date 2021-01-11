@@ -32,7 +32,7 @@ These holes consist of 2 levels, the bigger diameter holes near the surface shou
  Suggestion: Try to position the sliders approximately as the distance you see in the animation this would help with alignment. Below you can find the animation to follow.
  
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/BottomProfile.gif" width="850" height="650">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/BottomProfile.gif" width="850" height="550">
 </p>
 <p align="center">
 <b>Fig 2. Bottom Profile Pre-Processing</b>

@@ -57,6 +57,7 @@ There are in total 2 Back Vertical Profiles. These parts require slider and 3D p
 
 ## Middle Vertical Profiles 
 <details><summary><b>Instuctions</b></summary>
+
 There are in total 2 Middle Vertical Profiles. These parts require slider and 3D part placement.  In total **Backside** 1x M8 slider, **Front side** 2x M8 slider, **Inside** 2X M6 slider and 3D Positioner Short There are [**Right**](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Middle_Level_Support_Right-1.STL) and [**Left**](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Middle_Level_Support_Left-1.STL) versions of the same part. Below the animation can be found.  
 
 <p align="center">

@@ -1,8 +1,9 @@
-# Section 5- 3D Part Pre-Processing
-
 The produced 3D parts need different kinds of pre-processing such as Coating, seal placement, offset placement, nut placement and threading. Each process is described in it's own section.
+</details>
 
 ## Water Resisting Coating
+<details><summary><b>Instructions</b></summary>
+
 The coating we used is shown below:
 
 <p align="center">
@@ -35,9 +36,11 @@ For this step you will need the following parts:
 <p align="center">
 <b>Fig 2. Parts to be coated</b>
 </p>
-
+</details>
 
 ## Sealing Positioning
+<details><summary><b>Instructions</b></summary>
+
 There are 3 types of sealing we are going to place for different parts. The sealing used for the tracking camera system is the [2.5mm diameter sealing](https://product.item24.ch/de/produktdetails/products/visuelle-kommunikation-1001042885/dichtschnur-d25-klar-48588/). The sealing used for Camera System depth camera is [Moosegummi 3mm sealing](https://shop.maagtechnic.ch/de/moosgummi-rundschnur-3mm-grau-16181102/) and the [27mm-3mm O-Ring](https://shop.kubo.ch/de-de/Product/Group/ProductModule_200095?filterKey=6663946f-ab32-4052-990d-db6907b088d3) is used for the camera. 
 
 The 2.5mm sealing, we used is shown below:
@@ -118,8 +121,11 @@ Also, it should be noted that the Side Fans are the intake fans for the SMB and 
 </p
 
 .
+</details>
 
 ## Threading
+<details><summary><b>Instructions</b></summary>
+
 This process is needed for the tracking camera system [M6x30 Screws](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M6x30.STL) that connects the cable hub and the tracking system.
 
 **`Attention`** : The trick is, threading the cable hub and the 3D part hole together. Either wise there could be a compromise in the sealing at around pitch distance.
@@ -135,8 +141,11 @@ The process is shown in the animation below:
 <p align="center">
 <b>Fig 12. Tracking Camera Threading</b>
 </p>
+</details>
 
 ## Offset Placement by glue
+<details><summary><b>Instructions</b></summary>
+
 We need to do this to the camera system. These [M3x10 Spacers](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M3x10_Spacer.STL) are needed for the tracking board positioning on the camera system. Below the position of the offsets are given.
 
 <p align="center">
@@ -147,9 +156,12 @@ We need to do this to the camera system. These [M3x10 Spacers](https://github.co
 </p>
 
 The other 2 offsets will be assembled via [M3x8 sunk screws](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M3x8-106.STL).
+</details>
 
 ## M4 Nut Placement by glue
-We need to do this to the [duct](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20Duct.STL) for the front fan. The bottom 2 screws for the duct are connected to the glued [M4 nuts](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M4Nut.STL) for convenience (It's hard to reach). Below the glued nuts are shown
+<details><summary><b>Instructions</b></summary>
+
+We need to do this to the [duct](../blob/master/STL/SMB%20-%20Duct.STL) for the front fan. The bottom 2 screws for the duct are connected to the glued [M4 nuts](../blob/master/STL/SMB%20-%20M4Nut.STL) for convenience (It's hard to reach). Below the glued nuts are shown
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/Duct_NutPlacement.jpg" width="450" height="480">

@@ -12,6 +12,10 @@ The [40x40 Aluminium Profiles](https://product.item24.ch/de/produktdetails/produ
 
 The end threads have to be processed either with a hand drill or in the workshop. The workshop will require the drawings as well as the .STEP files located [here](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Descriptions/SMB_files_for_Workshop.zip).
 
->**Additionally** : Because the payload has to be connected to the base the [Bottom Side Profiles](../blob/master/STL/SMB%20-%20AL_BottomProfile-1.STL) needs extra holes. These holes are described in the [Drawing PDF](../blob/master/Descriptions/Bottom_Side_Profile.PDF)
+<details><summary><b>Important Notes</b></summary>
 
->**Remainder** : The [Front Top Profiles](../blob/master/STL/SMB%20-%20AL_Front_Top_Profile-4.STL) need to be M8 threaded from both ends just like side profiles.
+* **Important note -1** : Because the payload has to be connected to the base the [Bottom Side Profiles](../blob/master/STL/SMB%20-%20AL_BottomProfile-1.STL) needs extra holes. These holes are described in the [Drawing PDF](../blob/master/Descriptions/Bottom_Side_Profile.PDF) 
+
+* **Important note -2** : The [Front Top Profiles](../blob/master/STL/SMB%20-%20AL_Front_Top_Profile-4.STL) need to be M8 threaded from both ends just like side profiles.
+
+</details>

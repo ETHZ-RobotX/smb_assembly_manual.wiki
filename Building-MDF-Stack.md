@@ -1,4 +1,5 @@
 # Step-4
+<details><summary><b>Instructions</b></summary>
 
 For this step you will need the following parts: 
 
@@ -43,3 +44,4 @@ The step is shown below:
 <p align="center">
 <b>Fig 2. How to Combine MDFs</b>
 </p>
+</details>

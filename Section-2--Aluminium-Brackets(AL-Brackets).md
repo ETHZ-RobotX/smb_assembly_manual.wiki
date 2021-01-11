@@ -1,18 +1,18 @@
 # Section 2- Aluminium Brackets(AL Brackets)
-## Threading
-In this section pre-processing of AL Brackets will be illustrated. The pre-process to apply to the brackets is only threading holes for *M4* screws. For this step you will need the following parts: 
+The pre-processing of the brackets ordered from blexon are explained here.
 
-| Part Name  | How Many |
+## Threading
+<details><summary><b>Instructions</b></summary>
+
+In this section pre-processing of AL Brackets will be illustrated. The pre-process to apply to the brackets is only threading holes for **M4 screws except for the far-side holes in the Drawer Back Bracket which are M6 threaded.** For this step you will need the following parts: 
+
+| **Part Name**  | **How Many** |
 | :-------------: | :-------------: |
 | [Bottom C Brackets](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20AL_BottomCBracket-1-1.STL)  | 4  |
 | [Drawer Front Top Bracket](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20AL_DrawerFrontTopBracket-1-1.STL)  | 1  |
 | [Drawer Back Bracket](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20AL_DrawerBackBracket-1-1.STL)  | 1  |
 | [Drawer Front Bottom C Bracket](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20AL_DrawerFrontBottomCBracket-1-1.STL)  |1|
 
-
-```ruby
-Exception: The far-side holes in the Drawer Back Bracket are M6 threaded.
-```
  The overall AL bracket naming and which holes to thread can be seen in the figure below.
 
 <p align="center">
@@ -30,10 +30,13 @@ Additionally, the animation illustrating the procedure is provided below.
 <p align="center">
 <b>Fig 2. C Bracket Threading</b>
 </p>
+</details>
 
 ## 3D Part Placement
+<details><summary><b>Instructions</b></summary>
 
-The front top C bracket is hosting 3 3D parts. These can be assembled in this step.
+The front top C bracket is hosting 3 3D parts. These can be assembled in this step. While the step is shown on a pre-built AL frame, this step does not require an AL Frame.
+
 
 For this step you will need the following parts: 
 
@@ -53,3 +56,6 @@ Additionally, the animation illustrating the procedure is provided below.
 <p align="center">
 <b>Fig 3. 3D Part Placement</b>
 </p>
+</details>
+
+---

@@ -1,6 +1,6 @@
 The required parts for this step is given below:
 
-| Part Name  | How Many |
+| **Part Name**  | **How Many** |
 | :-------------: | :-------------: |
 | [Short Groove Plate](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20AL_Short_Groove_Plate-1-1.STL)  | 1  |
 | [Long Groove Plate](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20AL_Long_Groove_Plate-1-1.STL)  | 1  |
@@ -12,7 +12,7 @@ The required parts for this step is given below:
 The building process can be seen below
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/GroovePlatePreProcess.gif" width="700" height="600">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/GroovePlatePreProcess.gif" width="800" height="600">
 </p>
 <p align="center">
 <b>Fig 1. Illustration</b>

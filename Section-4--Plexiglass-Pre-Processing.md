@@ -141,6 +141,8 @@ Although the sealing that is used the same, for better corner coverage some seal
 <b>Fig 12. Hard Part Cut Example</b>
 </p>
 
+`**Very Important**`: To enhance the sealing effect inside this sealing, [a round EPDM 5mm sealing](https://shop.mk-dichtungen.ch/de/catalog/product/view/id/2343/s/102494-moosgummi-rundschnur-d5mm/) should be inserted for the sides where the top aluminum plate is in contact with.
+ 
 [Front Plexiglass wall](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20PlexiGlass_FrontPlate-1.STL) sealing position and dimension is shown below:
 
 <p align="center">

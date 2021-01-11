@@ -2,13 +2,13 @@ The [40x40 Aluminium Profiles](https://product.item24.ch/de/produktdetails/produ
 
 | Part Name  | How Many | Length to Order(mm) |  Are ends threaded(M8) ? | Drawing |
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
-| [Top Side Profiles](../blob/master/STL/SMB%20-%20AL_Top_Side_Profile-1.STL)  | 2  | 600 | YES | [Link](../blob/master/Descriptions/TopProfileSide.PDF) |
-| [Bottom Side Profiles](../blob/master/STL/SMB%20-%20AL_BottomProfile-1.STL)  | 2  | 600 | YES | [Link](../blob/master/Descriptions/Bottom_Side_Profile.PDF) |
-| [Front Top Profile](../blob/master/STL/SMB%20-%20AL_Front_Top_Profile-4.STL)  | 1  | 347.3 | YES | [Link](../blob/master/Descriptions/TopFrontProfile.PDF) |
-| [Front Bottom Profile](../blob/master/STL/SMB%20-%20AL_Front_Bottom_Profile-3.STL)  | 1  | 347.3 | NO | [Link](../blob/master/Descriptions/BottomFront_Profile.PDF) |
-| [Front Vertical Profiles](../blob/master/STL/SMB%20-%20AL_Front_Vertical_Profile-1.STL)  | 2  | 130 |  NO | [Link](../blob/master/Descriptions/VerticalProfile.PDF) |
-| [Middle Vertical Profiles](../blob/master/STL/SMB%20-%20AL_Middle_Vertical_Profile-1.STL)  | 2  | 130 |  NO | [Link](../blob/master/Descriptions/VerticalProfile.PDF) |
-| [Back Vertical Profiles](../blob/master/STL/SMB%20-%20AL_Back_Vertical_Profile-1.STL)  | 2  | 130 |  NO | [Link](../blob/master/Descriptions/VerticalProfile.PDF) |
+| [Top Side Profiles](../blob/master/STL/SMB%20-%20AL_Top_Side_Profile-1.STL)  | 2  | 600 | :heavy_check_mark: | [Link](../blob/master/Descriptions/TopProfileSide.PDF) |
+| [Bottom Side Profiles](../blob/master/STL/SMB%20-%20AL_BottomProfile-1.STL)  | 2  | 600 | :heavy_check_mark: | [Link](../blob/master/Descriptions/Bottom_Side_Profile.PDF) |
+| [Front Top Profile](../blob/master/STL/SMB%20-%20AL_Front_Top_Profile-4.STL)  | 1  | 347.3 | :heavy_check_mark: | [Link](../blob/master/Descriptions/TopFrontProfile.PDF) |
+| [Front Bottom Profile](../blob/master/STL/SMB%20-%20AL_Front_Bottom_Profile-3.STL)  | 1  | 347.3 | :x: | [Link](../blob/master/Descriptions/BottomFront_Profile.PDF) |
+| [Front Vertical Profiles](../blob/master/STL/SMB%20-%20AL_Front_Vertical_Profile-1.STL)  | 2  | 130 |  :x: | [Link](../blob/master/Descriptions/VerticalProfile.PDF) |
+| [Middle Vertical Profiles](../blob/master/STL/SMB%20-%20AL_Middle_Vertical_Profile-1.STL)  | 2  | 130 |  :x: | [Link](../blob/master/Descriptions/VerticalProfile.PDF) |
+| [Back Vertical Profiles](../blob/master/STL/SMB%20-%20AL_Back_Vertical_Profile-1.STL)  | 2  | 130 |  :x: | [Link](../blob/master/Descriptions/VerticalProfile.PDF) |
 
 The end threads have to be processed either with a hand drill or in the workshop. The workshop will require the drawings as well as the .STEP files located [here](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Descriptions/SMB_files_for_Workshop.zip).
 

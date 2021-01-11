@@ -1,4 +1,5 @@
 # Step-5
+<details><summary><b>Instructions</b></summary>
 
 For this step you will need the following parts: 
 
@@ -21,3 +22,4 @@ The step is shown below:
 </p>
 
 Designers humbly acknowledge that there is a design flaw in this step. In order to put the bottom right M4x40 screw, you have to unscrew a M3x10mm offset that is connected to the base MDF Plate. 
+</details>

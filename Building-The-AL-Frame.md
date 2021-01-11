@@ -1,4 +1,5 @@
 # Step-1
+<details><summary><b>Instructions</b></summary>
 
 For this step you will need the following parts: 
 
@@ -27,8 +28,10 @@ The step is shown below:
 <p align="center">
 <b>Fig 2. Important Distances</b>
 </p>
+</details>
 
 # Step-2
+<details><summary><b>Instructions</b></summary>
 
 For this step you will need the following parts: 
 
@@ -70,8 +73,10 @@ The step is shown below:
 <p align="center">
 <b>Fig 5. Step-2</b>
 </p>
+</details>
 
 # Step-2 and a half
+<details><summary><b>Instructions</b></summary>
 
 For this step you will need the following parts: 
 
@@ -88,8 +93,10 @@ The step is shown below:
 <p align="center">
 <b>Fig 6. Step-2.5</b>
 </p>
+</details>
 
 # Step-3
+<details><summary><b>Instructions</b></summary>
 
 For this step you will need the following parts: 
 
@@ -105,3 +112,4 @@ For this step you will need the following parts:
 <p align="center">
 <b>Fig 7. Step-3</b>
 </p>
+</details>

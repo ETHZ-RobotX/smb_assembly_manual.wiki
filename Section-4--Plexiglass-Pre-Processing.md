@@ -1,4 +1,3 @@
-# Section 4- Plexiglass Pre-Processing
 Some of the plexiglass parts only require gluing as a pre-process and some require a sealing solution to be applied. The glue is on [the drawer](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB_drawer.STL) and [the Lidar Box](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB_lidarbox.STL). 
 
 **`Attention`** : Plexiglass glue is different than standard glue. The glue we used is shown below:

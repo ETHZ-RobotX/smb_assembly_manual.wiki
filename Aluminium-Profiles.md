@@ -19,3 +19,5 @@ The end threads have to be processed either with a hand drill or in the workshop
 * **Important note -2** : The [Front Top Profiles](../blob/master/STL/SMB%20-%20AL_Front_Top_Profile-4.STL) need to be M8 threaded from both ends just like side profiles.
 
 </details>
+
+---

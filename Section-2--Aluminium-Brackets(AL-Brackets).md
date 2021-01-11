@@ -1,4 +1,3 @@
-# Section 2- Aluminium Brackets(AL Brackets)
 The pre-processing of the brackets ordered from blexon are explained here.
 
 ## Threading

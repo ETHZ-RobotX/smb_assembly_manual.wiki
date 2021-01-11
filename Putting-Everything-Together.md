@@ -5,6 +5,7 @@ The Peripherals are the tracking camera system and the 3D-Lidar box. For this st
 | :-------------: | :-------------: |
 | [M6x16](../blob/master/STL/SMB%20-%20M6x16.STL)  | 10  |
 | [M6 Slider](../blob/master/STL/SMB%20-%20M6_Slider-3.STL)  | 6  |
+| [Lidar Cover](../blob/master/3D-Parts/RobotX_1x_LidarCover.STL)  | 1  |
 
 **`Attention`** : While the animation shows the old position of the tracking camera system the assembly process is completely same. (The new position is in the front now)
 

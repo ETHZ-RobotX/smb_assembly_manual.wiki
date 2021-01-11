@@ -1,6 +1,6 @@
 Aluminum Plates are [Camera System Plate]() , [Top Alu Plate](../blob/master/STL/SMB%20-%20AL_Top_Plate-1-1.STL), [Small Groove Plate](../blob/master/STL/SMB%20-%20AL_Short_Groove_Plate-1-1.STL) and [Big Grove PLate](../blob/master/STL/SMB%20-%20AL_Long_Groove_Plate-1-1.STL). These should be processed in the workshop. The workshop will require the drawings as well as the .STEP files located [here](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Descriptions/SMB_files_for_Workshop.zip).
 
-| Part Name  | How Many | Drawing |
+| **Part Name**  | **How Many** | **Drawing** |
 | :-------------: | :-------------: | :-------------: |
 | [Top Alu Plate](../blob/master/STL/SMB%20-%20AL_Top_Plate-1-1.STL)  | 1 | [Link](../blob/master/Descriptions/Top_Alu_Plate.PDF) |
 | [Camera System Plate](../blob/master/STL/SMB%20-%20CameraSystemAl_Plate.STL)  | 1 | [Link](../blob/master/Descriptions/CameraSystemAl_Plate.PDF) |
@@ -9,4 +9,10 @@ Aluminum Plates are [Camera System Plate]() , [Top Alu Plate](../blob/master/STL
 
 The groove plates have been bought from ITEM [this is the link](https://product.item24.ch/de/produktdetails/products/neuheiten-2017ii-herbst-1001413045/groove-plate-profile-8-400x14-natural-67802/). The length to order is **440mm**. In total, you will order 2. For the other plates, the raw materials are ordered from the workshop.
 
->Regarding the **Camera System Plate**: Additional processing is needed : to allow the screws that connects the camera and the plate to be hidden, those holes needs to be countersunk. So the head of the M6x6 sunk screws won't interfere. This can either be added to the workshop order, or can be done in the lab.
+<details><summary><b>Important Notes</b></summary>
+
+* **Important note -1** : Regarding the **[Camera System Plate](../blob/master/STL/SMB%20-%20CameraSystemAl_Plate.STL)**: Additional processing is needed : to allow the screws that connects the camera and the plate to be hidden, those holes need to be countersunk. So the head of the M6x6 sunk screws won't interfere. This can either be added to the workshop order, or can be done in the lab.
+
+</details>
+
+---

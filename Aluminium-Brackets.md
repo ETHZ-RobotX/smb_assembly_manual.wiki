@@ -6,6 +6,8 @@ The Aluminium Brackets used in SMBs are ordered from [Blexon](https://blexon.com
 | [Bracket Type B](../blob/master/STL/SMB%20-%20AL_DrawerFrontBottomCBracket-1-1.STL)  | 1  | [Link](../blob/master/1x_Bracket_B.STEP)  | [Link](..blob/master/Descriptions/AL_DrawerFrontTopBracket.PDF) |
 | [Bracket Type C](../blob/master/STL/SMB%20-%20AL_DrawerBackBracket-1-1.STL)  | 1  | [Link](../blob/master/1x_Bracket_C.STEP)  | [Link](..blob/master/Descriptions/AL_DrawerBackBracket.PDF) |
 
+Some of the bent brackets require threading Blexon can be asked about this, or this process can be done via workshop / by hand.
+
 <details><summary><b>Important Notes</b></summary>
 
 * **Important note -1** : The prototype Kinova Gen 3 Arm Mount is a bent piece and ordered from Blexon as well. The STEP file can be found within the CAD files inside the drive.

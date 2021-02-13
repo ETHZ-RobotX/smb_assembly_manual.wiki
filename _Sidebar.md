@@ -1,5 +1,5 @@
 # Overview       
-## [SMB Construction Manual](SMB-Construction-Manual)
+
 
 ### [Ordering All The Parts](Getting-All-The-Parts)
 - [Section 1- Aluminium Profiles](Aluminium-Profiles)
@@ -18,7 +18,7 @@
 - [Section 5- 3D Part Pre Processing](Section-5--3D-Part-Pre-Processing)
 - [Section 6- Groove Plate Stack](Section6--Groove-Plate-Stack)
 
-### [Assembly](Assembly)	 
+### [Actual Assembly](Assembly)	 
 - [Building The AL Frame](Building-The-AL-Frame)
 - [Building MDF Stack](Building-MDF-Stack)
 - [Adding Duct](Adding-Duct)

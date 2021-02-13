@@ -26,10 +26,10 @@ In this section, the pre-processing steps for MDF parts going to be explained. T
 
 | **Part Name**  | **How Many** |
 | :-------------: | :-------------: |
-| [M3x8 Countersunk Screw](../blob/master/STL/SMB%20-%20M3x8-106.STL)  | 23  |
+| [M3x8 Countersunk Screw](https://www.schraubenking.ch/M3-x-8mm-Senkschrauben-DIN7991-Edelstahl-A2-P000332)  | 23  |
 | [M3x10 hexagonal Offset](../blob/master/STL/SMB%20-%20M3x10_Spacer.STL)  | 23  |
 
-**`Attention`** : The [M3x10mm spacers](./blob/master/STL/SMB%20-%20M3x10_Spacer.STL) offsets are going to be placed where you just opened the countersunk holes. The screws should go from underneath the plate.
+**`Attention`** : The [M3x10mm spacers](../blob/master/STL/SMB%20-%20M3x10_Spacer.STL) offsets are going to be placed where you just opened the countersunk holes. The screws should go from underneath the plate.
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/M3_Offset_Placement_BasePlate.PNG" width="700" height="700">
@@ -44,7 +44,7 @@ You might ask, there are 4 holes empty however from the previous step countersun
 ## Taping Plates 
 <details><summary><b>Instructions</b></summary>
 
-This process is needed so fix the electronics that are going to be placed on to the MDFs. This process definitely can be done later, but completing it in this step once and for all should be convenient.
+This process is needed to fix the electronics that are going to be placed on the MDFs. This process definitely can be done later, but completing it in this step once and for all should be convenient.
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/DoubleSidedTape.jpg" width="450" height="480">

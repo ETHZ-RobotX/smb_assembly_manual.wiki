@@ -5,7 +5,7 @@ For this step you will need the following parts:
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [M4x40 screw](../blob/master/STL/SMB%20-%20M4x40.STL)  | 4  |
+| [M4x40 screw](https://www.schraubenking.ch/M4-x-40mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P000342)  | 4  |
 | [M4 Nut](../blob/master/STL/SMB%20-%20M4Nut.STL)  | 2  |
 | [Fan](../blob/master/STL/Electric_Fan.STL)  | 1  |
 | [3D Duct](../blob/master/STL/SMB%20-%20Duct.STL)  | 1  |
@@ -21,5 +21,5 @@ The step is shown below:
 <b>Fig 1. How To Add Duct To Assembly</b>
 </p>
 
-Designers humbly acknowledge that there is a design flaw in this step. In order to put the bottom right M4x40 screw, you have to unscrew a M3x10mm offset that is connected to the base MDF Plate. 
+Designers humbly acknowledge that there is a design flaw in this step. In order to put the bottom right M4x40 screw, you have to unscrew an M3x10mm offset that is connected to the base MDF Plate. 
 </details>

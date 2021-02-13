@@ -4,8 +4,8 @@ The [40x40 Aluminium Profiles](https://product.item24.ch/de/produktdetails/produ
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
 | [Top Side Profiles](../blob/master/STL/SMB%20-%20AL_Top_Side_Profile-1.STL)  | 2  | 600 | :heavy_check_mark: | [Link](../blob/master/Descriptions/TopProfileSide.PDF) |
 | [Bottom Side Profiles](../blob/master/STL/SMB%20-%20AL_BottomProfile-1.STL)  | 2  | 600 | :heavy_check_mark: | [Link](../blob/master/Descriptions/Bottom_Side_Profile.PDF) |
-| [Front Top Profile](../blob/master/STL/SMB%20-%20AL_Front_Top_Profile-4.STL)  | 1  | 347.3 | :heavy_check_mark: | [Link](../blob/master/Descriptions/TopFrontProfile.PDF) |
-| [Front Bottom Profile](../blob/master/STL/SMB%20-%20AL_Front_Bottom_Profile-3.STL)  | 1  | 347.3 | :x: | [Link](../blob/master/Descriptions/BottomFront_Profile.PDF) |
+| [Front Top Profile](../blob/master/STL/SMB%20-%20AL_Front_Top_Profile-4.STL)  | 1  | 347.3 | :x: | [Link](../blob/master/Descriptions/TopFrontProfile.PDF) |
+| [Front Bottom Profile](../blob/master/STL/SMB%20-%20AL_Front_Bottom_Profile-3.STL)  | 1  | 347.3 | :heavy_check_mark: | [Link](../blob/master/Descriptions/BottomFront_Profile.PDF) |
 | [Front Vertical Profiles](../blob/master/STL/SMB%20-%20AL_Front_Vertical_Profile-1.STL)  | 2  | 130 |  :x: | [Link](../blob/master/Descriptions/VerticalProfile.PDF) |
 | [Middle Vertical Profiles](../blob/master/STL/SMB%20-%20AL_Middle_Vertical_Profile-1.STL)  | 2  | 130 |  :x: | [Link](../blob/master/Descriptions/VerticalProfile.PDF) |
 | [Back Vertical Profiles](../blob/master/STL/SMB%20-%20AL_Back_Vertical_Profile-1.STL)  | 2  | 130 |  :x: | [Link](../blob/master/Descriptions/VerticalProfile.PDF) |
@@ -17,6 +17,8 @@ The end threads have to be processed either with a hand drill or in the workshop
 * **Important note -1** : Because the payload has to be connected to the base the [Bottom Side Profiles](../blob/master/STL/SMB%20-%20AL_BottomProfile-1.STL) needs extra holes. These holes are described in the [Drawing PDF](../blob/master/Descriptions/Bottom_Side_Profile.PDF) 
 
 * **Important note -2** : The [Front Top Profiles](../blob/master/STL/SMB%20-%20AL_Front_Top_Profile-4.STL) need to be M8 threaded from both ends just like side profiles.
+
+* **Important note -3** : The drawing of vertical profiles are the same for front middle and back. Thus, in the drawings it says **6x** but in fact it just 2x from each and in total 6 identical vertical profile.
 
 </details>
 

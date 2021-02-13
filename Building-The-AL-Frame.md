@@ -65,13 +65,36 @@ Also, care to the position of the [Front Top Profile](https://github.com/turcant
 <b>Fig 4. Position of Front Top Profile</b>
 </p>
 
-The step is shown below: 
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/15vs21mmProblemAnnotated.PNG" width="800" height="600">
+</p>
+<p align="center">
+<b>Fig 4.1 Rule for Position of Front Top Profile</b>
+</p>
+
+Also, the position of vertical profiles matters:
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/PositionOfBackMiddleVerticalProfiles.PNG" width="800" height="550">
+</p>
+<p align="center">
+<b>Fig 5. Step-2</b>
+</p>
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/Warning.PNG" width="800" height="550">
+</p>
+<p align="center">
+<b>Fig 5.1 Step-2</b>
+</p>
+
+The whole step is shown below: 
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step2.gif" width="800" height="550">
 </p>
 <p align="center">
-<b>Fig 5. Step-2</b>
+<b>Fig 6. Step-1</b>
 </p>
 </details>
 
@@ -91,7 +114,7 @@ The step is shown below:
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step2_5.gif" width="800" height="550">
 </p>
 <p align="center">
-<b>Fig 6. Step-2.5</b>
+<b>Fig 6. Step-2</b>
 </p>
 </details>
 

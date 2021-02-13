@@ -1,6 +1,4 @@
 This Wiki is part of the SMB project by ETHz RSL-ASL. The Assembly processes of SMBs are explained and some questions are answered.
- 
-## [SMB Construction Manual](SMB-Construction-Manual)
 
 ### [Ordering All The Parts](Getting-All-The-Parts)
 - [Section 1- Aluminium Profiles](Aluminium-Profiles)

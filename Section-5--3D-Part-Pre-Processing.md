@@ -70,7 +70,7 @@ and the O-Ring is shown below:
 <b>Fig 5. O-Ring</b>
 </p>
 
-The [6mm diameter sealing](https://product.item24.ch/de/produktdetails/products/warenbereitstellung-1001042883/retaining-cord-d6-grey-62212/) is used for [Left Fan Cover](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Left_Fan_Cover-1.STL), [Right Fan Cover](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Right_Fan_Cover-1.STL), [Front Fan Cover](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Front_Fan_Cover-1.STL), and the [Camera System](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB_CameraSystem.STL).
+The [6mm diameter sealing](https://product.item24.ch/de/produktdetails/products/warenbereitstellung-1001042883/retaining-cord-d6-grey-62212/) is used for [Left Fan Cover](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Left_Fan_Cover-1.STL), [Right Fan Cover](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Right_Fan_Cover-1.STL), [Front Fan Cover](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Front_Fan_Cover-1.STL), and the [Camera System](../blob/master/STL/SMB%20-%20CameraSystemCover.STL).
 
 The 6mm sealing, we used is shown below:
 
@@ -126,11 +126,11 @@ Also, it should be noted that the Side Fans are the intake fans for the SMB and 
 ## Threading
 <details><summary><b>Instructions</b></summary>
 
-This process is needed for the tracking camera system [M6x30 Screws](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M6x30.STL) that connects the cable hub and the tracking system.
+This process is needed for the tracking camera system [M6x30 Screws](https://www.schraubenking.ch/M6-x-30mm-Zylinderschraube-DIN7984-Stahl-verzinkt-88-P005950) that connects the cable hub and the tracking system.
 
 **`Attention`** : The trick is, threading the cable hub and the 3D part hole together. Either wise there could be a compromise in the sealing at around pitch distance.
 
-**`Attention`** : Also while not shown in the animation, there are 2 [M3x40](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M3x40.STL) screws at the back side that connects the tracking cam and the 3D body.
+**`Attention`** : Also while not shown in the animation, there are 2 [M3x40](https://www.schraubenking.ch/M3-x-40mm-Zylinderschrauben-DIN912-Stahl-verzinkt-FKL-88-P005519) screws at the back side that connects the tracking cam and the 3D body.
 
 
 The process is shown in the animation below:
@@ -155,7 +155,7 @@ We need to do this to the camera system. These [M3x10 Spacers](https://github.co
 <b>Fig 13. Tracking Camera Ofset position</b>
 </p>
 
-The other 2 offsets will be assembled via [M3x8 sunk screws](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M3x8-106.STL).
+The other 2 offsets will be assembled via [M3x8 sunk screws](https://www.schraubenking.ch/M3-x-8mm-Senkschrauben-DIN7991-Edelstahl-A2-P000332).
 </details>
 
 ## M4 Nut Placement by glue

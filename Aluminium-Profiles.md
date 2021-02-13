@@ -1,4 +1,4 @@
-The [40x40 Aluminium Profiles](https://product.item24.ch/de/produktdetails/products/konstruktionsprofile-8-1001042794/profil-8-40x40-leicht-natur-2633/) are ordered from ITEM. 
+The [40x40 Aluminium Profiles](https://product.item24.ch/de/produktdetails/products/konstruktionsprofile-8-1001042794/profil-8-40x40-leicht-natur-45280/) are ordered from ITEM. (Profil-8-40x40-leicht-natur)
 
 | Part Name  | How Many | Length to Order(mm) |  Are ends threaded(M8) ? | Drawing |
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |

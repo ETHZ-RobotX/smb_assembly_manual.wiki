@@ -1,5 +1,7 @@
 This Wiki is part of the SMB project by ETHz RSL-ASL. The Assembly processes of SMBs are explained and some questions are answered.
 
+### [Bill of Materials](Bill-of-Materials)
+
 ### [Ordering All The Parts](Getting-All-The-Parts)
 - [Section 1- Aluminium Profiles](Aluminium-Profiles)
 - [Section 2- Aluminium Brackets](Aluminium-Brackets)

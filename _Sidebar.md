@@ -1,5 +1,6 @@
 # Overview       
 
+### [Bill of Materials](Bill-of-Materials)
 
 ### [Ordering All The Parts](Getting-All-The-Parts)
 - [Section 1- Aluminium Profiles](Aluminium-Profiles)

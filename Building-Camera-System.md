@@ -1,4 +1,5 @@
-# Step-9
+# Step-10
+<details><summary><b>Instructions</b></summary>
 For this step you will need the following parts: 
 
 | Part Name  | How Many |
@@ -9,16 +10,16 @@ For this step you will need the following parts:
 | [RealSense Depth Cam](../blob/master/STL/SMB%20-%20RealSense.STL)  | 1  |
 | [Flir Camera](../blob/master/STL/SMB%20-%20CameraSTL.STL)  | 1  |
 | [Trigger Board](../blob/master/STL/SMB%20-%20TriggerBoard.STL)  | 1  |
-| [M3x8 sunk](../blob/master/STL/SMB%20-%20M3x8-106.STL)  | 10  |
+| [M3x8](https://www.schraubenking.ch/M3-x-8mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P002607)  | 10  |
 | [M3 Nut](../blob/master/STL/SMB%20-%20M3_Nut.STL)  | 2  |
-| [M3x6 sunk](../blob/master/STL/SMB%20-%20M3x6_Sunk.STL)  | 2  |
-| [M2.5x12](../blob/master/STL/SMB%20-%20M2_5x12.STL)  | 5  |
+| [M3x6 sunk](https://www.schraubenking.ch/M3-x-6mm-Senkschrauben-DIN7991-Stahl-verzinkt-FKL-88-P002954)  | 2  |
+| [M2.5x12](https://www.schraubenking.ch/M25-x-12mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P004728)  | 5  |
 | [IMU](../blob/master/STL/SMB%20-%20IMU.STL)  | 1  |
 | [IMU spacer](../blob/master/STL/SMB%20-%20IMU_spacer.STL)  | 4  |
 
-The [Camera](../blob/master/STL/SMB%20-%20CameraSTL.STL) and the [IMU](../blob/master/STL/SMB%20-%20IMU.STL) can be mounted on the [CameraSystem_AL_Plate](../blob/master/STL/SMB%20-%20CameraSystemAl_Plate.STL) beforehand. The camera requires 2 M3x6 sunk screws for this, and the IMU requires 4 M2.5x12 screws or M2.5x16 depending on the custom IMU spacers.
+The [Camera](../blob/master/STL/SMB%20-%20CameraSTL.STL) and the [IMU](../blob/master/STL/SMB%20-%20IMU.STL) can be mounted on the [CameraSystem_AL_Plate](../blob/master/STL/SMB%20-%20CameraSystemAl_Plate.STL) beforehand. The camera requires 2 M3x6 sunk screws for this, and the IMU requires 4 M2.5x12 screws or [M2.5x16](https://www.schraubenking.ch/M25-x-16mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P004729) depending on the custom IMU spacers.
 
-The trigger board is connected to the [M3x10mm spacers](../blob/master/STL/SMB%20-%20M3x10_Spacer.STL) (already placed on the camera system as pre-process) with the **6x [M3x8 screws](../blob/master/STL/SMB%20-%20M3x8-106.STL).**
+The trigger board is connected to the [M3x10mm spacers](../blob/master/STL/SMB%20-%20M3x10_Spacer.STL) (already placed on the camera system as pre-process) with the **6x [M3x8 screws](https://www.schraubenking.ch/M3-x-8mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P002607).**
  
 The step is shown below: 
 
@@ -41,3 +42,4 @@ The step is shown below:
 
 **`Attention`** : In total there are only **3** screws (**2x M3x8 and 1x M2.5x12 or M2.5x16**) that actually hold the AL plate and the camera system base together. Those are the screws that are shown in the animation.
 
+**`Attention`** : **For which screw to use please refer to the table and bill of materials.**

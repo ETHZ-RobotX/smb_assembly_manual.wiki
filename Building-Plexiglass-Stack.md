@@ -1,4 +1,6 @@
 # Step-6
+<details><summary><b>Instructions</b></summary>
+
 ## Side Wall Stack
 
 There are in total 2 side wall stacks, here we are showing the parts only for 1 stack. For this step you will need the following parts: 
@@ -6,10 +8,10 @@ There are in total 2 side wall stacks, here we are showing the parts only for 1 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
 | [Side Fan Cover](../blob/master/STL/SMB%20-%203D_Left_Fan_Cover-1.STL)  | 1  |
-| [M6x25](../blob/master/STL/SMB%20-%20M6x25-49.STL)  | 2  |
-| [M6x30](../blob/master/STL/SMB%20-%20M6x30.STL)  | 2  |
-| [M4x40](../blob/master/STL/SMB%20-%20M4x40.STL)  | 4  |
-| [M4x20](../blob/master/STL/SMB%20-%20M4x20-125.STL)  | 4  |
+| [M6x25](https://www.schraubenking.ch/M6-x-25mm-Zylinderschraube-DIN7984-Stahl-verzinkt-88-P001989)  | 2  |
+| [M6x30](https://www.schraubenking.ch/M6-x-30mm-Zylinderschraube-DIN7984-Stahl-verzinkt-88-P005950)  | 2  |
+| [M4x40](https://www.schraubenking.ch/M4-x-40mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P000342)  | 4  |
+| [M4x20](https://www.schraubenking.ch/M4-x-20mm-Zylinderschraube-DIN6912-Stahl-verzinkt-FKL-88-P006095)  | 4  |
 | [M4 water tight washer](../blob/master/STL/SMB%20-%20M4_Washer-7.STL)  | 4  |
 | [M4 Nut](../blob/master/STL/SMB%20-%20M4Nut.STL)  | 8  |
 | [Fan](../blob/master/STL/Electric_Fan.STL)  | 1  |
@@ -50,6 +52,10 @@ The step is shown below:
 <b>Fig 3. How To Assembly Side Walls</b>
 </p>
 
+</details>
+
+# Step-7
+<details><summary><b>Instructions</b></summary>
 ## Back Wall Stack
 
 There is only 1 back wall stack and it needs the following items:
@@ -87,14 +93,17 @@ The final Back wall is shown below:
 <b>Fig 6. How To Assemby Backwall-3</b>
 </p>
 
+</details>
 
+# Step-8
+<details><summary><b>Instructions</b></summary>
 ## Drawer Stack
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
 | [Drawer Rail Side Wall](../blob/master/STL/SMB%20-%20PlexiGlass_Drawer_OuterSideWall-1.STL)  | 2  |
 | [Drawer Rail Bottom Wall](../blob/master/STL/SMB%20-%20PlexiGlass_Drawer_BottomSupportWall-1.STL)  | 2  |
-| [M6x14](../blob/master/STL/SMB%20-%20M6x14-14.STL)  | 10  |
+| [M6x14](https://www.schraubenking.ch/M6-x-14mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P002580)  | 10  |
 | [M6 Nut](../blob/master/STL/SMB%20-%20M6_SelfLocking_Nut-3.STL)  | 2  |
 | [Front Top Drawer Bracket](../blob/master/STL/SMB%20-%20AL_DrawerFrontTopBracket-1-1.STL)  | 1  |
 
@@ -118,15 +127,18 @@ The step is shown from a different angle below:
 <b>Fig 8. How To Assembly the Drawer Different Angle</b>
 </p>
 
+</details>
 
-## Step-8 Front Wall Stack
+# Step-9
+<details><summary><b>Instructions</b></summary>
+## Front Wall Stack
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [Front Fan Cover](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Front_Fan_Cover-1.STL)  | 1  |
-| [M4x20](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M4x20-125.STL)  | 4  |
-| [M4 Nut](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M4Nut.STL)  | 4  |
-| [M4 Water Tight Washer](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20M4_Washer-7.STL)  | 4  |
+| [Front Fan Cover](../blob/master/STL/SMB%20-%203D_Front_Fan_Cover-1.STL)  | 1  |
+| [M4x20](https://www.schraubenking.ch/M4-x-20mm-Zylinderschraube-DIN6912-Stahl-verzinkt-FKL-88-P006095)  | 4  |
+| [M4 Nut](../blob/master/STL/SMB%20-%20M4Nut.STL)  | 4  |
+| [M4 Water Tight Washer](../blob/master/STL/SMB%20-%20M4_Washer-7.STL)  | 4  |
 
 The step is shown below: 
 
@@ -137,3 +149,4 @@ The step is shown below:
 <b>Fig 9. How To Assembly Front Wall</b>
 </p>
 
+</details>

@@ -1,9 +1,11 @@
 # Step-11
+<details><summary><b>Instructions</b></summary>
+
 The Groove Plate Stack is the roof of the SMB, carries external sensors and peripherals. For this step you will need the following parts: 
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| M6x12 or [M6x14](../blob/master/STL/SMB%20-%20M6x14-14.STL)  | 8  |
+| M6x12 or [M6x14](https://www.schraubenking.ch/M6-x-14mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P002580)  | 8  |
 | [M6 Water Tight Washer](../blob/master/STL/SMB%20-%20M6_Washer-16.STL)  | 8  |
 | [M6 Slider](../blob/master/STL/SMB%20-%20M6_Slider-3.STL)  | 8  |
 
@@ -27,4 +29,6 @@ Pay attention that the front and back aligners are there to ensure that the groo
 
 We are strongly suggesting unscrewing and taking out the 8 screws completely each time you disassemble the groove plate stack. This is because moving the plate without taking the screws entirely will change the position of sliders. 
 
-> A logical move would be marking the true positions of the sliders inside the top side profiles before screwing the top plate on.
+> A logical move would be marking the true positions of the sliders inside the top side profiles before screwing the top plate on. Because if you move the top plate before you unscrew the top screws completely you will move the sliders slighlty.
+
+</details>

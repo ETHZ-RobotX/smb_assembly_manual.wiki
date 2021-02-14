@@ -7,7 +7,7 @@ There are in total 2 side wall stacks, here we are showing the parts only for 1 
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [Side Fan Cover](../blob/master/STL/SMB%20-%203D_Left_Fan_Cover-1.STL)  | 1  |
+| [Left Side Fan Cover](../blob/master/STL/SMB%20-%203D_Left_Fan_Cover-1.STL) or [Right Side Fan Cover](../blob/master/STL/SMB%20-%203D_Right_Fan_Cover-1.STL)  | 1  |
 | [M6x25](https://www.schraubenking.ch/M6-x-25mm-Zylinderschraube-DIN7984-Stahl-verzinkt-88-P001989)  | 2  |
 | [M6x30](https://www.schraubenking.ch/M6-x-30mm-Zylinderschraube-DIN7984-Stahl-verzinkt-88-P005950)  | 2  |
 | [M4x40](https://www.schraubenking.ch/M4-x-40mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P000342)  | 4  |
@@ -23,7 +23,7 @@ There are in total 2 side wall stacks, here we are showing the parts only for 1 
 
 **`Attention`** :  The cable hub has its own sealing that needs to be stuck to the sidewalls before screwing anything. If you forget, the sealing of the cable hub would not be valid. 
 
-**`Attention`** :  The fun covers and the side walls are not identical. The difference and how to distinguish these cover is shown below.
+**`Attention`** :  The fun covers and the side walls are **not identical**. The difference and how to distinguish these cover is shown below.
 
 How to distinguish Side Walls
 

@@ -1,13 +1,15 @@
-# Step-12
+# Step-13
+<details><summary><b>Instructions</b></summary>
+
 The Peripherals are the tracking camera system and the 3D-Lidar box. For this step you will need the following parts: 
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [M6x16](../blob/master/STL/SMB%20-%20M6x16.STL)  | 10  |
+| [M6x16](https://www.schraubenking.ch/M6-x-16mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P002587)  | 10  |
 | [M6 Slider](../blob/master/STL/SMB%20-%20M6_Slider-3.STL)  | 6  |
 | [Lidar Cover](../blob/master/3D-Parts/RobotX_1x_LidarCover.STL)  | 1  |
 
-**`Attention`** : While the animation shows the old position of the tracking camera system the assembly process is completely same. (The new position is in the front now)
+**`Attention`** : While the animation shows the old position of the tracking camera system the assembly process is completely the same. (The new position is in the front now)
 
 The building process can be seen below:
 
@@ -17,6 +19,11 @@ The building process can be seen below:
 <p align="center">
 <b>Fig 1. Lidar Box and Tracking Camera</b>
 </p>
+
+</details>
+
+# Step-14
+<details><summary><b>Instructions</b></summary>
 
 The positions of the systems are arbitrary. And for the camera system:
 
@@ -35,3 +42,19 @@ The positions of the systems are arbitrary. And for the camera system:
 <p align="center">
 <b>Fig 2. Camera System and Front Wall</b>
 </p>
+
+</details>
+
+# Step-15
+<details><summary><b>Instructions</b></summary>
+
+Regarding putting the Sidewalls to the AL frame
+
+</details>
+
+# Step-16
+<details><summary><b>Instructions</b></summary>
+
+Regarding putting the backwall to the AL frame
+
+</details>

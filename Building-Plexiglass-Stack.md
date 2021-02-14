@@ -56,6 +56,7 @@ The step is shown below:
 
 # Step-7
 <details><summary><b>Instructions</b></summary>
+
 ## Back Wall Stack
 
 There is only 1 back wall stack and it needs the following items:
@@ -97,6 +98,7 @@ The final Back wall is shown below:
 
 # Step-8
 <details><summary><b>Instructions</b></summary>
+
 ## Drawer Stack
 
 | Part Name  | How Many |
@@ -131,6 +133,7 @@ The step is shown from a different angle below:
 
 # Step-9
 <details><summary><b>Instructions</b></summary>
+
 ## Front Wall Stack
 
 | Part Name  | How Many |

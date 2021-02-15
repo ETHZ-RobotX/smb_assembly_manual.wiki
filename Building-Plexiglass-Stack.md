@@ -19,7 +19,7 @@ There are in total 2 side wall stacks, here we are showing the parts only for 1 
 | [Fine Filter](https://www.distrelec.ch/en/filter-mat-85-85mm-polyolefin-fibre-fandis-m08fpfk/p/15421400)  | 1  |
 | [Coarse Filter](https://www.amazon.com/Maxmoral-Filter-Dustproof-Computer-Cooler/dp/B07MSBDZKK)  | 1  |
 
-**`Attention`** :  The **M6x25 screw** is for the lower screw hole of the cable hub and the **M6x30 screw** is for the upper screw hole of the cable hub.  
+**`Attention`** :  The **M6x25 screw** is for the lower screw hole of the cable hub and the **M6x30 screw** is for the upper screw hole of the cable hub. **(This is now shown in Step-15)**  
 
 **`Attention`** :  The cable hub has its own sealing that needs to be stuck to the sidewalls before screwing anything. If you forget, the sealing of the cable hub would not be valid. 
 

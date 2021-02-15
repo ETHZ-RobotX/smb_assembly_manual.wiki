@@ -124,8 +124,6 @@ Another step to follow for the drawer is the drawer lock assembly at this step. 
 </p>
 </details>
 
----
-
 ## Sealing
 <details><summary><b>Instructions</b></summary>
 The sealing that going to be applied here will be exposed to outside weather and mainly to outside plexiglass walls and drawer. The Sealing Used is shown below:
@@ -184,3 +182,5 @@ Although the sealing that is used the same, for better corner coverage some seal
 <b>Fig 16. Drawer Front wall Sealing</b>
 </p>
 </details>
+
+---

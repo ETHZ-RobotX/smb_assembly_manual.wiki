@@ -1,4 +1,4 @@
-# Step-11
+# Step-11 (Putting the Tracking Camera Together)
 <details><summary><b>Instructions</b></summary>
 
 For this step you will need the following parts: 

@@ -1,4 +1,4 @@
-# Step-5
+# Step-5 (Adding the Front Fan Duct)
 <details><summary><b>Instructions</b></summary>
 
 For this step you will need the following parts: 

@@ -48,13 +48,27 @@ The positions of the systems are arbitrary. And for the camera system:
 # Step-15
 <details><summary><b>Instructions</b></summary>
 
-Regarding putting the Sidewalls to the AL frame
+Regarding putting the Sidewalls to the AL frame. Because we did the plexiglass pre-processing we only need to assembly it to the AL frame. Only one of the walls is shown here. The other wall is symmetrical. Here is the helper animation: 
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Sidewalls.gif" width="900">
+</p>
+<p align="center">
+<b>Fig 3. Sidewall Assembly</b>
+</p>
 
 </details>
 
 # Step-16
 <details><summary><b>Instructions</b></summary>
 
-Regarding putting the backwall to the AL frame
+Regarding putting the backwall to the AL frame only corner screws are necessary. Show below:
+
+<p align="center">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Backwall_assembly.gif" width="900">
+</p>
+<p align="center">
+<b>Fig 4. Backwall Assembly</b>
+</p>
 
 </details>

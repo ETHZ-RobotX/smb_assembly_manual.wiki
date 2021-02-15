@@ -1,4 +1,4 @@
-# Step-6
+# Step-6 (Putting a Sidewall Together)
 <details><summary><b>Instructions</b></summary>
 
 ## Side Wall Stack
@@ -34,6 +34,8 @@ How to distinguish Side Walls
 <b>Fig 1. Distinguish Side Walls</b>
 </p>
 
+**This hole is used for emergency stop antenna placement.**
+
 How to distinguish 3D Fan Covers
 
 <p align="center">
@@ -54,7 +56,7 @@ The step is shown below:
 
 </details>
 
-# Step-7
+# Step-7 (Putting Backwall together)
 <details><summary><b>Instructions</b></summary>
 
 ## Back Wall Stack
@@ -63,13 +65,13 @@ There is only 1 back wall stack and it needs the following items:
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [USB3.1 Plug](base)  | 1  |
-| [USB2.0 Plug](f)  | 4  |
-| [HDMI Plug](f)  | 4  |
-| [Ethernet Plug](f)  | 1  |
-| [3D Power Plug](f)  | 1  |
-| [DC Switch](f)  | 1  |
-| [Emergency Stop Button](f)  | 1  |
+| [USB3.1 Plug](https://www.digikey.ch/products/en?keywords=DCP-US3AT-US3C)  | 1  |
+| [USB2.0 Plug](https://www.digikey.ch/product-detail/en/DCP-USBAB-USBB/SC1584-ND/3719864/?itemSeq=309463762)  | 4  |
+| [HDMI Plug](https://www.digikey.ch/product-detail/en/DCP-HDMIT-F/SC2109-ND/5213107/?itemSeq=309463768)  | 4  |
+| [Ethernet Plug](https://www.digikey.ch/product-detail/en/DCP-RJ6ST-F/SC1952-ND/3909464/?itemSeq=309463763)  | 1  |
+| [3D Power Plug](../blob/master/STL/SMB%20-%203D_Plug.STL)  | 1  |
+| [DC Switch](https://www.digikey.ch/product-detail/de/GTB-2B12/CW202-ND/3190599/?itemSeq=312469597)  | 1  |
+| [Emergency Stop Button(Ask about link)](https://ch.rs-online.com/web/p/not-aus-schalter/1682546/?cm_mmc=CH-PLA-DS3A-_-google-_-CSS_CH_DE_Schalter_Whoop-_-(CH:Whoop%21)+Not-Aus-Schalter-_-1682546&matchtype=&pla-326554327331&gclid=Cj0KCQiA1KiBBhCcARIsAPWqoSqnjHZHpC8nEc815vvLaoMXB0lmhk-vHxwK8RXDoMyxpGR-Egc2QswaAih2EALw_wcB&gclsrc=aw.ds)  | 1  |
 
 The final Back wall is shown below: 
 
@@ -96,7 +98,7 @@ The final Back wall is shown below:
 
 </details>
 
-# Step-8
+# Step-8 (Putting the Drawer Together)
 <details><summary><b>Instructions</b></summary>
 
 ## Drawer Stack
@@ -131,7 +133,7 @@ The step is shown from a different angle below:
 
 </details>
 
-# Step-9
+# Step-9 (Putting Frontwall Together)
 <details><summary><b>Instructions</b></summary>
 
 ## Front Wall Stack

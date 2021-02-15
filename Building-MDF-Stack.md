@@ -1,4 +1,4 @@
-# Step-4
+# Step-4 (Putting MDFs Together)
 <details><summary><b>Instructions</b></summary>
 
 For this step you will need the following parts: 

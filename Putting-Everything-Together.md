@@ -1,4 +1,4 @@
-# Step-13
+# Step-13 (Putting the Top Sensors onto the Groove Plate)
 <details><summary><b>Instructions</b></summary>
 
 The Peripherals are the tracking camera system and the 3D-Lidar box. For this step you will need the following parts: 
@@ -22,7 +22,7 @@ The building process can be seen below:
 
 </details>
 
-# Step-14
+# Step-14 (Putting the Front wall into the SMB)
 <details><summary><b>Instructions</b></summary>
 
 The positions of the systems are arbitrary. And for the camera system:
@@ -45,10 +45,19 @@ The positions of the systems are arbitrary. And for the camera system:
 
 </details>
 
-# Step-15
+# Step-15 (Putting the Side wall into the SMB)
 <details><summary><b>Instructions</b></summary>
 
-Regarding putting the Sidewalls to the AL frame. Because we did the plexiglass pre-processing we only need to assembly it to the AL frame. Only one of the walls is shown here. The other wall is symmetrical. Here is the helper animation: 
+Regarding putting the Sidewalls to the AL frame. Because we did the plexiglass pre-processing we only need to assembly it to the AL frame. Only one of the walls is shown here. The other wall is symmetrical. 
+
+| Part Name  | How Many |
+| :-------------: | :-------------: |
+| [M6x16](../blob/master/STL/SMB%20-%20M6x16.STL)  | 8|
+| [M6x30](../blob/master/STL/SMB%20-%20M6x16.STL)  | 1|
+| [M6 Washer](../blob/master/STL/SMB%20-%20M6_Washer-16.STL)  | 8|
+
+
+Here is the helper animation: 
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Sidewalls.gif" width="900">
@@ -59,10 +68,17 @@ Regarding putting the Sidewalls to the AL frame. Because we did the plexiglass p
 
 </details>
 
-# Step-16
+# Step-16 (Putting the Back wall into the SMB)
 <details><summary><b>Instructions</b></summary>
 
-Regarding putting the backwall to the AL frame only corner screws are necessary. Show below:
+Regarding putting the backwall to the AL frame only corner screws are necessary.
+
+| Part Name  | How Many |
+| :-------------: | :-------------: |
+| [M8x16](../blob/master/STL/SMB%20-%20M6x16.STL)  | 4|
+| [M8 Washer](../blob/master/STL/SMB%20-%20M6_Washer-16.STL)  | 4|
+
+ Show below:
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Backwall_assembly.gif" width="900">

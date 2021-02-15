@@ -1,4 +1,4 @@
-# Step-0
+# Step-0 (Adding Bottom Brackets)
 <details><summary><b>Instructions</b></summary>
 
 For this step you will need the following parts: 
@@ -30,7 +30,7 @@ The step is shown below:
 </p>
 </details>
 
-# Step-1
+# Step-1(Putting AL frame together)
 <details><summary><b>Instructions</b></summary>
 
 For this step you will need the following parts: 
@@ -98,7 +98,7 @@ The whole step is shown below:
 </p>
 </details>
 
-# Step-2
+# Step-2(Adding Front Stoppers)
 <details><summary><b>Instructions</b></summary>
 
 For this step you will need the following parts: 
@@ -118,7 +118,7 @@ The step is shown below:
 </p>
 </details>
 
-# Step-3
+# Step-3(Adding Drawer Bottom Brackets)
 <details><summary><b>Instructions</b></summary>
 
 For this step you will need the following parts: 

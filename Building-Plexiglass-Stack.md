@@ -109,7 +109,7 @@ The final Back wall is shown below:
 | [M6 Nut](../blob/master/STL/SMB%20-%20M6_SelfLocking_Nut-3.STL)  | 2  |
 | [Front Top Drawer Bracket](../blob/master/STL/SMB%20-%20AL_DrawerFrontTopBracket-1-1.STL)  | 1  |
 
-**`Attention`** :  The M4x8 screws are changed with M6x14 screws in the latest design. The animation is not updated yet.
+****`Attention`** :  The M4x8 screws are changed with M6x14 screws in the latest design. The animation is not updated.**
 
 The step is shown below: 
 

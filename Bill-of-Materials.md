@@ -46,6 +46,7 @@ The page contains the bill of materials for a single SMB 2.0.
 | Battery Switch Cover | 1 | [Link](https://www.digikey.ch/product-detail/de/GT-4R/CWI312-ND/3587645/?itemSeq=312469596)  | GT-4R |  DigiKey|
 | Battery Switch O-Ring | 1 | [Link](https://www.digikey.ch/product-detail/de/AT401P/360-1719-ND/671489/?itemSeq=312470902)  | AT401P |  DigiKey|
 | O-Ring for Lock | 2 | [Link](https://www.digikey.ch/products/de?keywords=AT075-ND%E2%80%8E)  | AT075-ND‎ |  DigiKey|
+| Emergency Stop Button | 1 | [Link](https://www.digikey.ch/product-detail/en/apem-inc/A02ESI3B102IX0/679-3758-ND/6007577)  | A02ESI3B102IX0 |  DigiKey|
 
 
 
@@ -57,6 +58,8 @@ The page contains the bill of materials for a single SMB 2.0.
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
 | [Bracket Type C](../blob/master/STL/SMB%20-%20AL_DrawerBackBracket-1-1.STL)  | 1  | [Link](../blob/master/1x_Bracket_C.STEP)  | [Link](../blob/master/Descriptions/AL_DrawerBackBracket.PDF) |  ITEM |
 
+---
+
 | **Sealings** | **How Many** | **Buy Link** | **Part Number** | **Supplier** | 
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
 | Sealing Rod D6 | 1  | [Link](https://product.item24.ch/de/produktdetails/products/warenbereitstellung-1001042883/retaining-cord-d6-grey-62212/)  | Dichtschnur D6, grau (2500mm) |  ITEM |
@@ -65,13 +68,24 @@ The page contains the bill of materials for a single SMB 2.0.
 | M8 watertight Washer | 8  | [Link](http://shop.kubo.ch/de-de/Product/Group/ProductModule_2867600100?path=RootCategory%2FFlachdichtungen%20und%20Dichtungsplatten&page=0)  | 3298-073401 |  Kubo|
 | M6 watertight Washer | 36  | [Link](http://shop.kubo.ch/de-de/Product/Group/ProductModule_2867600100?path=RootCategory%2FFlachdichtungen%20und%20Dichtungsplatten&page=0)  | 3298-073400 |  Kubo|
 | M4 watertight Washer | 14  | [Link](http://shop.kubo.ch/de-de/Product/Group/ProductModule_2867600100?path=RootCategory%2FFlachdichtungen%20und%20Dichtungsplatten&page=0)  | 3298-073391|  Kubo|
-| PRÄZISIONS-O-RINGE NITRIL (NBR) 70 SHORE O Ring 27 -3  | 1  | [Link](https://shop.kubo.ch/de-de/Category/Index/Table_200095?path=ProductModule_200095)  | 0101-001355 |  Kubo|
+| O-RINGE (NBR) 70 SHORE(27 -3)  | 1  | [Link](https://shop.kubo.ch/de-de/Category/Index/Table_200095?path=ProductModule_200095)  | 0101-001355 |  Kubo|
 | Gummidichtung mit Kleber | 2  | [Link](https://shop.mk-dichtungen.ch/de/catalog/product/view/id/2232/s/106691-duschkabinen-dichtung-2500mm/)  | DD0128TR - 2500mm |  mk dichtungs AG|
 | EPDM Moosgummi Rundschnur D5mm  | 2  | [Link](https://shop.mk-dichtungen.ch/de/catalog/product/view/id/2343/s/102494-moosgummi-rundschnur-d5mm/)  | MOB D05G |  mk dichtungs AG|
 
 
 ---
 
-
-
-
+| **Misc** | **How Many** | **Buy Link** | **Part Number** | **Supplier** | 
+| :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
+| Cable Sealing Hub  | 2 | [Link](https://www.icotek.com/ch/produktkatalog/kabeleinfuehrung/kel-er-e5/)  | KEL-ER-E5 |  Icotek |
+| Cable Sealing Hub(Small)  | 1 | [Link](https://www.icotek.com/ch/produktkatalog/kabeleinfuehrung/kel-er-e2/)  | KEL-ER-E2 |  Icotek |
+| Sponge 4-5mm Cable  | 5 | [Link](https://www.icotek.com/ch/produktkatalog/kabeleinfuehrung/kabeltuellen/kt-klein-gy/)  | KT 4 gy (41204) |  Icotek |
+| Sponge 5-6mm cable  | 5 | [Link](https://www.icotek.com/ch/produktkatalog/kabeleinfuehrung/kabeltuellen/kt-klein-gy/)  | KT 5 gy (41205) |  Icotek |
+| Sponge 6-7mm cable  | 5 | [Link](https://www.icotek.com/ch/produktkatalog/kabeleinfuehrung/kabeltuellen/kt-klein-gy/)  | KT 6 gy (41206) |  Icotek |
+| Sponge 7-8mm cable  | 5 | [Link](https://www.icotek.com/ch/produktkatalog/kabeleinfuehrung/kabeltuellen/kt-klein-gy/)  | KT 7 gy (41207) |  Icotek |
+| Fine Filter  | 2 | [Link](https://www.distrelec.ch/en/filter-mat-85-85mm-polyolefin-fibre-fandis-m08fpfk/p/15421400)  | M08FPFK |  Distelec |
+| Coating Spray  | 1 | [Link](https://www.galaxus.ch/de/s4/product/edding-acrylspray-lichtgrau-200ml-spraydose-5904373?gclid=CjwKCAjw_sn8BRBrEiwAnUGJDm7EqRfsZuwrct3mFDSiA_x825jFZy5SJzwcxSJAWiKFXkM8OgBRQBoCzEsQAvD_BwE&gclsrc=aw.ds)  | Edding Acrylspray |  Digitec |
+| Plexiglass Glue  | 1 | [Link](https://www.bauundhobby.ch/bauen-renovieren/kleben-dichten/klebstoffe-reparatur-fluessigkeiten/forbo-acrylglas-kleber-transparent-42g/p/3432619)  | Geistlich Transparent Acrylglas-Kleber |  -|
+| MDF Glue  | 1 | [Link](https://www.bauundhobby.ch/bauen-renovieren/kleben-dichten/klebstoffe-reparatur-fluessigkeiten/forbo-kontaktkleber-120-g/p/3227635)  | Geistlich Universal Kontaktkleber|  -|
+| Drawer Lock  | 1 | [Link](https://shop.kvt-fastening.ch/de/)  | E3-121-015(Soutcho) |  KVT-Fastening |
+| Dust Filter Coarse  | 3 | [Link](https://www.aliexpress.com/item/32873172611.html?spm=a2g0o.productlist.0.0.13735ab6Gprq4P&algo_pvid=67cd244f-2750-4f56-99cd-2a31d677127b&algo_expid=67cd244f-2750-4f56-99cd-2a31d677127b-0&btsid=834bdac0-f364-4c2f-9e95-befac7ff8348&ws_ab_test=searchweb0_0,searchweb201602_3,searchweb201603_52)  | - |  Aliexpress |

@@ -17,15 +17,15 @@ The page contains the tables for a different type of items that in total makes t
 | Bottom & Top Alu Profile  |  4  | [Link](https://product.item24.ch/de/produktdetails/products/konstruktionsprofile-8-1001042794/profil-8-40x40-leicht-natur-2633/)  | Profil 8 40x40 leicht (600mm) | ITEM |
 | Vertical Profiles  | 6  | [Link](https://product.item24.ch/de/produktdetails/products/konstruktionsprofile-8-1001042794/profil-8-40x40-leicht-natur-2633/) |  Profil 8 40x40 leicht (130mm)  | ITEM  |
 | Front Profiles | 2 | [Link](https://product.item24.ch/de/produktdetails/products/konstruktionsprofile-8-1001042794/profil-8-40x40-leicht-natur-2633/)| Profil 8 40x40 leicht (347.3mm) | ITEM |
-| Corner Pieces | 16 | [Link](https://product.item24.ch/de/produktdetails/products/winkel-zn-1001046547/winkel-8-40x40-zn-weissaluminium-aehnlich-ral-9006-41124/) | Winkel 8 40x40 Zn | ITEM |
+| [Corner Pieces](../blob/master/STL/SMB%20-%20ProfileBrackets.stp-19.STL) | 16 | [Link](https://product.item24.ch/de/produktdetails/products/winkel-zn-1001046547/winkel-8-40x40-zn-weissaluminium-aehnlich-ral-9006-41124/) | Winkel 8 40x40 Zn | ITEM |
 | Square Washer | 32 | [Link](https://product.item24.ch/de/produktdetails/products/winkel-zn-1001046547/scheibe-139x139x2-verzinkt-49445/) | Scheibe 13,9x13,9x2  | ITEM |
 | M6 Sliders | 70 | [Link](https://product.item24.ch/de/produktdetails/products/nutensteine-st-1001042830/nutenstein-v-8-st-m6-verzinkt-48050/) | Nutenstein V 8 St M6, verzinkt   | ITEM |
 | M8 Sliders | 32 | [Link](https://product.item24.ch/de/produktdetails/products/nutensteine-st-1001042830/nutenstein-v-8-st-m8-verzinkt-48048/) | Nutenstein V 8 St M8, verzinkt   | ITEM |
 | 90 Degree Connector | 2 | [Link](https://product.item24.ch/de/produktdetails/products/direkt-verbindungssatz-90-1001012023/direkt-verbindungssatz-8-90-rostfrei-38867/) | Direkt-Verbindungssatz 8 90°  | ITEM |
-| C Bracket type A | 5 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|
-| C Bracket type B | 1 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|
-| C Bracket type C | 1 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|
-| Kinova Arm Mount | 1 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL(was steel)  | Blexon|
+| [C Bracket type A](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/5x_Bracket_A.STEP) | 5 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|
+| [C Bracket type B](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/1x_Bracket_B.STEP) | 1 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|
+| [C Bracket type C](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/1x_Bracket_C.STEP) | 1 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|
+| [Kinova Arm Mount](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Steel_KinovaGen3_Mount.STEP) | 1 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL(was steel)  | Blexon|
 
 
 ---
@@ -46,11 +46,11 @@ The page contains the tables for a different type of items that in total makes t
 | 40 mm M3 Spacer | 7  | [Link](https://www.digikey.ch/product-detail/de/971400327/732-13163-ND/9488867/?itemSeq=310598464)  | 971400327 |  DigiKey|
 | 10 mm M3 Spacer | 27  | [Link](https://www.digikey.ch/product-detail/de/970100327/732-13133-ND/9488837/?itemSeq=310598461)  | 970100327 |  DigiKey|
 | 20 mm M3 Spacer | 4 | [Link](https://www.digikey.ch/product-detail/de/971200366/732-12817-ND/9488521/?itemSeq=310598463)  | 971200366 |  DigiKey|
-| 12 mm through Spacer | 4 | [Link](https://www.digikey.ch/product-detail/de/raf-electronic-hardware/M0541-3-AL/1772-1142-ND/7680553)  | M0541-3-AL|  DigiKey|
+| 12 mm Through Spacer | 4 | [Link](https://www.digikey.ch/product-detail/de/raf-electronic-hardware/M0541-3-AL/1772-1142-ND/7680553)  | M0541-3-AL|  DigiKey|
 | Battery Switch | 1 | [Link](https://www.digikey.ch/product-detail/de/GTB-2B12/CW202-ND/3190599/?itemSeq=312469597)  | GTB-2B12 |  DigiKey|
 | Battery Switch Cover | 1 | [Link](https://www.digikey.ch/product-detail/de/GT-4R/CWI312-ND/3587645/?itemSeq=312469596)  | GT-4R |  DigiKey|
 | Battery Switch O-Ring | 1 | [Link](https://www.digikey.ch/product-detail/de/AT401P/360-1719-ND/671489/?itemSeq=312470902)  | AT401P |  DigiKey|
-| O-Ring for Lock | 2 | [Link](https://www.digikey.ch/products/de?keywords=AT075-ND%E2%80%8E)  | AT075-ND‎ |  DigiKey|
+| O-Ring for Lock | 6 | [Link](https://www.digikey.ch/products/de?keywords=AT075-ND%E2%80%8E)  | AT075-ND‎ |  DigiKey|
 | Emergency Stop Button | 1 | [Link](https://www.digikey.ch/product-detail/en/apem-inc/A02ESI3B102IX0/679-3758-ND/6007577)  | A02ESI3B102IX0 |  DigiKey|
 
 --

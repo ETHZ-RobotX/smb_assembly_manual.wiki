@@ -30,7 +30,7 @@ The positioning of each MDF part is written on the parts with its respective nam
 The example naming scheme shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/MDF_Naming.PNG" width="800" height="500">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/MDF_Naming.PNG" width="800" height="450">
 </p>
 <p align="center">
 <b>Fig 1. Naming of MDFs</b>

@@ -42,3 +42,5 @@ The step is shown below:
 **`Attention`** : Taking the cover out or putting it on requires equal force from each side. If you cant get it out on the first try, push the cover back to the original position and try again by bending from both of the sides.
 
 **`Attention`** : In total there are only **3** screws (**2x M3x8 and 1x M2.5x12 or M2.5x16**) that actually hold the AL plate and the camera system base together. Those are the screws that are shown in the animation.
+
+**`Attention`** : M3x8 countersunk screws are used to stabilize the AL plate to the camera system. Their head should be hidden for the camera cover to connect. Thus, countersunk. The rest of the M3x8 screws should be hex head.

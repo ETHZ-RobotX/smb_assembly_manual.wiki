@@ -1,15 +1,18 @@
-The page contains the bill of materials for a single SMB 2.0.
+The page contains the tables for a different type of items that in total makes the bill of materials for a single SMB 2.0.
 
-| **_Raw Materials_** | **How Many** | **Buy Link** | **Part Number** | **Supplier** | 
+## Raw Materials
+
+| **Name** | **How Many** | **Buy Link** | **Part Number** | **Supplier** | 
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
 | Groove Plate | 2 | [Link](https://product.item24.ch/de/produktdetails/products/neuheiten-2017ii-herbst-1001413045/groove-plate-profile-8-400x14-natural-67802/) | Nutplattenprofil 8 400x14 (440mm)  | ITEM |
 | MDF Plate | 3 | Free of charge | 720x430x5  | From ETH Workshop|
 | Plexiglass Plate | 3 | [Link](https://mecacryl.ch/acrylglas-farbpalette/#close) | WH10 DC (720x430) | Mecacryl GmbH|
-
-
+| AL Plate | 2 | From LEE workshop(Dimensions are on drawings) | - | ETH|
 ---
 
-| **_Mechanics_**  | **How Many** | **Buy Link** | **Description** | **Supplier** |
+## Mechanical Items
+
+| **Name**  | **How Many** | **Buy Link** | **Description** | **Supplier** |
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
 | Bottom & Top Alu Profile  |  4  | [Link](https://product.item24.ch/de/produktdetails/products/konstruktionsprofile-8-1001042794/profil-8-40x40-leicht-natur-2633/)  | Profil 8 40x40 leicht (600mm) | ITEM |
 | Vertical Profiles  | 6  | [Link](https://product.item24.ch/de/produktdetails/products/konstruktionsprofile-8-1001042794/profil-8-40x40-leicht-natur-2633/) |  Profil 8 40x40 leicht (130mm)  | ITEM  |
@@ -27,7 +30,9 @@ The page contains the bill of materials for a single SMB 2.0.
 
 ---
 
-| **_Electronics_** | **How Many** | **Buy Link** | **Part Number** | **Supplier** | 
+## Electronic Items
+
+| **Name** | **How Many** | **Buy Link** | **Part Number** | **Supplier** | 
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
 | HDMI Plug‎  | 1  | [Link](https://www.digikey.ch/product-detail/en/DCP-HDMIT-F/SC2109-ND/5213107/?itemSeq=309463768)  | SC2109-ND‎ |  DigiKey|
 | LAN Plug‎  | 1  | [Link](https://www.digikey.ch/product-detail/en/DCP-RJ6ST-F/SC1952-ND/3909464/?itemSeq=309463763)  | DCP-RJ6ST-F |  DigiKey|
@@ -48,17 +53,36 @@ The page contains the bill of materials for a single SMB 2.0.
 | O-Ring for Lock | 2 | [Link](https://www.digikey.ch/products/de?keywords=AT075-ND%E2%80%8E)  | AT075-ND‎ |  DigiKey|
 | Emergency Stop Button | 1 | [Link](https://www.digikey.ch/product-detail/en/apem-inc/A02ESI3B102IX0/679-3758-ND/6007577)  | A02ESI3B102IX0 |  DigiKey|
 
-
-
-
-
 --
 
-| **Screws** | **How Many** | **Buy Link** | **Part Number** | **Supplier** | 
+## Assembly Items
+
+| **Name** | **How Many** | **Buy Link** | **Part Number** | **Supplier** | 
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
-| [Bracket Type C](../blob/master/STL/SMB%20-%20AL_DrawerBackBracket-1-1.STL)  | 1  | [Link](../blob/master/1x_Bracket_C.STEP)  | [Link](../blob/master/Descriptions/AL_DrawerBackBracket.PDF) |  ITEM |
+| M8x16 | 40  | [Link](https://www.schraubenking.ch/M8-x-16mm-Zylinderschraube-DIN7984-Stahl-verzinkt-88-P001988)  | Hex Head |  Schraubenking|
+| M6x12 Stud | 2| [Link](https://www.schraubenking.ch/M6-x-10mm-Gewindestift-mit-Spitze-ISK-Edelstahl-A2-P000045)  | Stud |  Schraubenking|
+| M6x14 | 32  | [Link](https://www.schraubenking.ch/M6-x-14mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P002580)  | Hex Head |  Schraubenking|
+| M6x16 | 36  | [Link](https://www.schraubenking.ch/M6-x-16mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P002587)  | Hex Head |  Schraubenking|
+| M6x20 | 2  | [Link](https://www.schraubenking.ch/M6-x-20mm-Zylinderschraube-DIN-7984-Edelstahl-A2-P006119)  | Hex Head |  Schraubenking|
+| M6x25 | 2  | [Link](https://www.schraubenking.ch/M6-x-25mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P002562)  | Hex Head |  Schraubenking|
+| M6x30 | 2  | [Link](https://www.schraubenking.ch/M6-x-30mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P000343)  | Hex Head |  Schraubenking|
+| M6x35 | 1  | [Link](../blob/master/1x_Bracket_C.STEP)  | Hex Head |  Schraubenking|
+| M4x8 | 23  | [Link](https://www.schraubenking.ch/M4-x-8mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P003953)  | Hex Head |  Schraubenking|
+| M4x20 | 14 | [Link](https://www.schraubenking.ch/M4-x-20mm-Zylinderschraube-DIN-7984-Edelstahl-A2-P006298)  | Hex Head |  Schraubenking|
+| M4x40 | 12 | [Link](https://www.schraubenking.ch/M4-x-40mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P000342)  | Hex Head |  Schraubenking|
+| M3x8 | 35| [Link](https://www.schraubenking.ch/M3-x-8mm-Senkschrauben-DIN7991-Edelstahl-A2-P000332)  | **Sunk** Head |  Schraubenking|
+| M3x8 | 27| [Link](https://www.schraubenking.ch/M3-x-8mm-Zylinderschraube-DIN-7984-Edelstahl-A2-P006286)  | Hex  Head |  Schraubenking|
+| M3x30 | 4| [Link](https://www.schraubenking.ch/M4-x-40mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P000342)  | Hex Head |  Schraubenking|
+| M3x30 | 12 | [Link](https://www.schraubenking.ch/M3-x-30mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P000573)  | Hex Head |  Schraubenking|
+| M3x40 | 2 | [Link](https://www.schraubenking.ch/M4-x-40mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P000342)  | Hex Head |  Schraubenking|
+| M2.5x12 | 4 | [Link](https://www.schraubenking.ch/M25-x-12mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P004728)  | Hex Head |  Schraubenking|
+| M2.5x16 | 4 | [Link](https://www.schraubenking.ch/M25-x-16mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P004729)  | Hex Head |  Schraubenking|
+| M6 Selflocking Nut | 8 | [Link](https://www.schraubenking.ch/M6-Sicherungsmuttern-DIN-985-Edelstahl-A2-P000457)  | If needed regular can be used |  Schraubenking|
+| M4 Selflocking Nut | 26 | [Link](https://www.schraubenking.ch/M4-Sicherungsmuttern-DIN-985-verzinkt-P000462)  | | If needed regular can be used |  Schraubenking|
 
 ---
+
+## Sealing Items
 
 | **Sealings** | **How Many** | **Buy Link** | **Part Number** | **Supplier** | 
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
@@ -75,7 +99,9 @@ The page contains the bill of materials for a single SMB 2.0.
 
 ---
 
-| **Misc** | **How Many** | **Buy Link** | **Part Number** | **Supplier** | 
+## Mixed Items
+
+| **Name** | **How Many** | **Buy Link** | **Part Number** | **Supplier** | 
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
 | Cable Sealing Hub  | 2 | [Link](https://www.icotek.com/ch/produktkatalog/kabeleinfuehrung/kel-er-e5/)  | KEL-ER-E5 |  Icotek |
 | Cable Sealing Hub(Small)  | 1 | [Link](https://www.icotek.com/ch/produktkatalog/kabeleinfuehrung/kel-er-e2/)  | KEL-ER-E2 |  Icotek |

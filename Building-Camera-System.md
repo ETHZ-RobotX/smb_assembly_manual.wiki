@@ -10,7 +10,8 @@ For this step you will need the following parts:
 | [RealSense Depth Cam](../blob/master/STL/SMB%20-%20RealSense.STL)  | 1  |
 | [Flir Camera](../blob/master/STL/SMB%20-%20CameraSTL.STL)  | 1  |
 | [Trigger Board](../blob/master/STL/SMB%20-%20TriggerBoard.STL)  | 1  |
-| [M3x8](https://www.schraubenking.ch/M3-x-8mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P002607)  | 10  |
+| [M3x8](https://www.schraubenking.ch/M3-x-8mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P002607)  | 8|
+| [M3x8 Sunk](https://www.schraubenking.ch/M3-x-8mm-Senkschrauben-DIN7991-Edelstahl-A2-P000332)  | 2|
 | [M3 Nut](../blob/master/STL/SMB%20-%20M3_Nut.STL)  | 2  |
 | [M3x6 sunk](https://www.schraubenking.ch/M3-x-6mm-Senkschrauben-DIN7991-Stahl-verzinkt-FKL-88-P002954)  | 2  |
 | [M2.5x12](https://www.schraubenking.ch/M25-x-12mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P004728)  | 5  |

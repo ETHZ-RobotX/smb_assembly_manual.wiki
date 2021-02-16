@@ -70,6 +70,7 @@ The page contains the tables for a different type of items that in total makes t
 | M4x8 | 23  | [Link](https://www.schraubenking.ch/M4-x-8mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P003953)  | Hex Head |  Schraubenking|
 | M4x20 | 14 | [Link](https://www.schraubenking.ch/M4-x-20mm-Zylinderschraube-DIN-7984-Edelstahl-A2-P006298)  | Hex Head |  Schraubenking|
 | M4x40 | 12 | [Link](https://www.schraubenking.ch/M4-x-40mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P000342)  | Hex Head |  Schraubenking|
+| M3x6 | 4| [Link](https://www.schraubenking.ch/M3-x-6mm-Senkschrauben-DIN7991-Stahl-verzinkt-FKL-88-P002954)  | **Sunk** Head |  Schraubenking|
 | M3x8 | 35| [Link](https://www.schraubenking.ch/M3-x-8mm-Senkschrauben-DIN7991-Edelstahl-A2-P000332)  | **Sunk** Head |  Schraubenking|
 | M3x8 | 27| [Link](https://www.schraubenking.ch/M3-x-8mm-Zylinderschraube-DIN-7984-Edelstahl-A2-P006286)  | Hex  Head |  Schraubenking|
 | M3x30 | 4| [Link](https://www.schraubenking.ch/M4-x-40mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P000342)  | Hex Head |  Schraubenking|

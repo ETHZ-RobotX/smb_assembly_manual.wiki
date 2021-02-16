@@ -78,7 +78,7 @@ The page contains the tables for a different type of items that in total makes t
 | M2.5x12 | 4 | [Link](https://www.schraubenking.ch/M25-x-12mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P004728)  | Hex Head |  Schraubenking|
 | M2.5x16 | 4 | [Link](https://www.schraubenking.ch/M25-x-16mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P004729)  | Hex Head |  Schraubenking|
 | M6 Selflocking Nut | 8 | [Link](https://www.schraubenking.ch/M6-Sicherungsmuttern-DIN-985-Edelstahl-A2-P000457)  | If needed regular can be used |  Schraubenking|
-| M4 Selflocking Nut | 26 | [Link](https://www.schraubenking.ch/M4-Sicherungsmuttern-DIN-985-verzinkt-P000462)  | | If needed regular can be used |  Schraubenking|
+| M4 Selflocking Nut | 26 | [Link](https://www.schraubenking.ch/M4-Sicherungsmuttern-DIN-985-verzinkt-P000462)  |If needed regular can be used  |  Schraubenking|
 
 ---
 

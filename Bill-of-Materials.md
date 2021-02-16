@@ -7,7 +7,7 @@ The page contains the tables for a different type of items that in total makes t
 | Groove Plate | 2 | [Link](https://product.item24.ch/de/produktdetails/products/neuheiten-2017ii-herbst-1001413045/groove-plate-profile-8-400x14-natural-67802/) | Nutplattenprofil 8 400x14 (440mm)  | ITEM |
 | MDF Plate | 3 | Free of charge | 720x430x5  | From ETH Workshop|
 | Plexiglass Plate | 3 | [Link](https://mecacryl.ch/acrylglas-farbpalette/#close) | WH10 DC (720x430) | Mecacryl GmbH|
-| AL Plate | 2 | From LEE workshop(Dimensions are on drawings) | - | ETH|
+| AL Plate | 2 | From LEE workshop<br>(Dimensions are on drawings) | - | ETH|
 ---
 
 ## Mechanical Items

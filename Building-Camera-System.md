@@ -42,5 +42,3 @@ The step is shown below:
 **`Attention`** : Taking the cover out or putting it on requires equal force from each side. If you cant get it out on the first try, push the cover back to the original position and try again by bending from both of the sides.
 
 **`Attention`** : In total there are only **3** screws (**2x M3x8 and 1x M2.5x12 or M2.5x16**) that actually hold the AL plate and the camera system base together. Those are the screws that are shown in the animation.
-
-**`Attention`** : **For which screw to use please refer to the table and bill of materials. (Not the size but the type)**

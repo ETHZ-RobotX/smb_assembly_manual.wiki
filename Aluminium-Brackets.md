@@ -10,5 +10,5 @@ Some of the bent brackets require threading Blexon can be asked about this, or t
 
 <details><summary><b>Important Notes</b></summary>
 
-* **Important note -1** : The prototype Kinova Gen 3 Arm Mount is a bent piece and ordered from Blexon as well. The STEP file can be found within the CAD files inside the drive.
+* **Important note -1** : The prototype [Kinova Gen 3 Arm Mount](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Steel_KinovaGen3_Mount.STEP) is a bent piece and ordered from Blexon as well.
 </details>

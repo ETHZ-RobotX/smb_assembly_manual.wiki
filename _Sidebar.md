@@ -2,7 +2,7 @@
 
 ### [Bill of Materials](Bill-of-Materials)
 
-### [Ordering All The Parts](Getting-All-The-Parts)
+### [Ordering All The Parts](Ordering-All-The-Parts)
 - [Section 1- Aluminium Profiles](Aluminium-Profiles)
 - [Section 2- Aluminium Brackets](Aluminium-Brackets)
 - [Section 3- Aluminium Plates](Aluminium-Plates)    

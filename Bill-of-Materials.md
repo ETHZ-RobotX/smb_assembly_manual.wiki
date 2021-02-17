@@ -21,7 +21,7 @@ The page contains the tables for a different type of items that in total makes t
 | Square Washer | 32 | [Link](https://product.item24.ch/de/produktdetails/products/winkel-zn-1001046547/scheibe-139x139x2-verzinkt-49445/) | Scheibe 13,9x13,9x2  | ITEM |
 | M6 Sliders | 70 | [Link](https://product.item24.ch/de/produktdetails/products/nutensteine-st-1001042830/nutenstein-v-8-st-m6-verzinkt-48050/) | Nutenstein V 8 St M6, verzinkt   | ITEM |
 | M8 Sliders | 32 | [Link](https://product.item24.ch/de/produktdetails/products/nutensteine-st-1001042830/nutenstein-v-8-st-m8-verzinkt-48048/) | Nutenstein V 8 St M8, verzinkt   | ITEM |
-| 90 Degree Connector | 2 | [Link](https://product.item24.ch/de/produktdetails/products/direkt-verbindungssatz-90-1001012023/direkt-verbindungssatz-8-90-rostfrei-38867/) | Direkt-Verbindungssatz 8 90°  | ITEM |
+| 90 Degree Connector | 2 | [Link](https://product.item24.de/produkte/produktkatalog/produktdetails/products/direkt-verbindungssatz-90-1001012023/direkt-verbindungssatz-8-90-rostfrei-38867/) | Direkt-Verbindungssatz 8 90°  | ITEM |
 | [C Bracket type A](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/5x_Bracket_A.STEP) | 5 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|
 | [C Bracket type B](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/1x_Bracket_B.STEP) | 1 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|
 | [C Bracket type C](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/1x_Bracket_C.STEP) | 1 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|

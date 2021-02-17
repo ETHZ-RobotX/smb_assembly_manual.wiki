@@ -13,6 +13,8 @@ The groove plates have been bought from ITEM [this is the link](https://product.
 
 * **Important note -1** : Regarding the **[Camera System Plate](../blob/master/STL/SMB%20-%20CameraSystemAl_Plate.STL)**: Additional processing is needed : to allow the screws that connects the camera and the plate to be hidden, those holes need to be countersunk. So the head of the M3x6 sunk screws won't interfere. This can either be added to the workshop order or can be done in the lab.
 
+* **Important note -2** : The Chamfer process needed that mentioned in note-1 can be seen [here](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/CameraSystemAl_Plate_Champher.STL) also the drawing is [here](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Descriptions/CameraSystemAl_Plate_Chamfer.PDF).
+
 </details>
 
 ---

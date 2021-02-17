@@ -1,4 +1,4 @@
-This Wiki is part of the SMB project by ETHz RSL-ASL. The Assembly processes of SMBs are explained and some questions are answered.
+This Wiki is part of the SMB 2.0 project by ETHz RSL-ASL. The project drive folder is [here](https://drive.google.com/drive/folders/1jxdnEGQj8H7AXBu7MDWWvCyw7z0ae3Mv). The Assembly processes of SMBs are explained and some questions are answered.
 
 ### [Bill of Materials](Bill-of-Materials)
 

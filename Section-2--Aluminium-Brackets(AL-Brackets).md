@@ -46,6 +46,7 @@ For this step you will need the following parts:
 | [Back Positioner Right](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Back_Positioner_Right-1.STL)  | 1  |
 | [Back Positioner Left](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Back_Positioner_Left-1.STL)  | 1  |
 | [Stopper](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Stopper-1.STL)  | 1  |
+| [Drawer Front Top Bracket](../blob/master/STL/SMB%20-%20AL_DrawerFrontTopBracket-1-1.STL)  | 1  |
 
 Additionally, the animation illustrating the procedure is provided below.
 

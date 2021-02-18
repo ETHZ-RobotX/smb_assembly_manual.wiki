@@ -26,6 +26,6 @@ The step is shown below:
 
 The sealing around tracking camera T-265 should be placed with some force, which is logical because it has its own socket on the 3D part.
 
-**`Important`** : The insertion of the depth camera should not be easy. Some force is required. Besides this, please check whether the M3x40mm screws can go through the designated holes smoothly enough. It is known that the 3D printer is not very successful for those holes so you might have to clean them.
+**`Important`** : The insertion of the depth camera should not be easy. Some force is required. Besides this, please check whether the M3x40mm screws can go through the designated holes smoothly enough.
 
 </details>

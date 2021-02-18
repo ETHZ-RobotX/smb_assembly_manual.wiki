@@ -1,10 +1,14 @@
 The page contains the tables for a different type of items that in total makes the bill of materials for a single SMB 2.0.
 
+`**Important:**` For cabling information refer to the [SMB 2.0 drive sheet](https://docs.google.com/spreadsheets/d/1ce8KYK9gGPMjpCK6niB6ATMR5qBFKX2L/edit#gid=1384111717).
+
+`**Important:**` For ITEM links you might see an error that says "Validation failed while trying to call ITEM\Itemproducts\Controller\ProductController->showAction()" you can use the part number to search for the part.
+
 ## Raw Materials
 
 | **Name** | **How Many** | **Buy Link** | **Part Number** | **Supplier** | 
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
-| Groove Plate | 2 | [Link](https://product.item24.ch/de/produktdetails/products/neuheiten-2017ii-herbst-1001413045/groove-plate-profile-8-400x14-natural-67802/) | Nutplattenprofil 8 400x14 (440mm)  | ITEM |
+| Groove Plate | 2 | [Link](https://product.item24.ch/de/produktdetails/products/neuheiten-2017ii-herbst-1001413045/groove-plate-profile-8-400x14-natural-67801/) | 67801  | ITEM |
 | MDF Plate | 3 | Free of charge | 720x430x5  | From ETH Workshop|
 | Plexiglass Plate | 3 | [Link](https://mecacryl.ch/acrylglas-farbpalette/#close) | WH10 DC (720x430) | Mecacryl GmbH|
 | AL Plate | 2 | From LEE workshop<br>(Dimensions are on drawings) | - | ETH|
@@ -12,52 +16,56 @@ The page contains the tables for a different type of items that in total makes t
 
 ## Mechanical Items
 
-| **Name**  | **How Many** | **Buy Link** | **Description** | **Supplier** |
+| **Name**  | **How Many** | **Buy Link** | **Part No.(Info)** | **Supplier** |
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
-| Bottom & Top Alu Profile  |  4  | [Link](https://product.item24.ch/de/produktdetails/products/konstruktionsprofile-8-1001042794/profil-8-40x40-leicht-natur-2633/)  | Profil 8 40x40 leicht (600mm) | ITEM |
-| Vertical Profiles  | 6  | [Link](https://product.item24.ch/de/produktdetails/products/konstruktionsprofile-8-1001042794/profil-8-40x40-leicht-natur-2633/) |  Profil 8 40x40 leicht (130mm)  | ITEM  |
-| Front Profiles | 2 | [Link](https://product.item24.ch/de/produktdetails/products/konstruktionsprofile-8-1001042794/profil-8-40x40-leicht-natur-2633/)| Profil 8 40x40 leicht (347.3mm) | ITEM |
-| [Corner Pieces](../blob/master/STL/SMB%20-%20ProfileBrackets.stp-19.STL) | 16 | [Link](https://product.item24.ch/de/produktdetails/products/winkel-zn-1001046547/winkel-8-40x40-zn-weissaluminium-aehnlich-ral-9006-41124/) | Winkel 8 40x40 Zn | ITEM |
-| Square Washer | 32 | [Link](https://product.item24.ch/de/produktdetails/products/winkel-zn-1001046547/scheibe-139x139x2-verzinkt-49445/) | Scheibe 13,9x13,9x2  | ITEM |
-| M6 Sliders | 70 | [Link](https://product.item24.ch/de/produktdetails/products/nutensteine-st-1001042830/nutenstein-v-8-st-m6-verzinkt-48050/) | Nutenstein V 8 St M6, verzinkt   | ITEM |
-| M8 Sliders | 32 | [Link](https://product.item24.ch/de/produktdetails/products/nutensteine-st-1001042830/nutenstein-v-8-st-m8-verzinkt-48048/) | Nutenstein V 8 St M8, verzinkt   | ITEM |
-| 90 Degree Connector | 2 | [Link](https://product.item24.de/produkte/produktkatalog/produktdetails/products/direkt-verbindungssatz-90-1001012023/direkt-verbindungssatz-8-90-rostfrei-38867/) | Direkt-Verbindungssatz 8 90°  | ITEM |
+| Bottom & Top Alu Profile  |  4  | [Link](https://product.item24.ch/de/produktdetails/products/konstruktionsprofile-8-1001042794/profil-8-40x40-leicht-natur-2633/)  | 2633 (600mm) | ITEM |
+| Vertical Profiles  | 6  | [Link](https://product.item24.ch/de/produktdetails/products/konstruktionsprofile-8-1001042794/profil-8-40x40-leicht-natur-2633/) |  2633 (130mm)  | ITEM  |
+| Front Profiles | 2 | [Link](https://product.item24.ch/de/produktdetails/products/konstruktionsprofile-8-1001042794/profil-8-40x40-leicht-natur-2633/)| 2633 (347.3mm) | ITEM |
+| [Corner Pieces](../blob/master/STL/SMB%20-%20ProfileBrackets.stp-19.STL) | 16 | [Link](https://product.item24.ch/de/produktdetails/products/winkel-zn-1001046547/winkel-8-40x40-zn-weissaluminium-aehnlich-ral-9006-41124/) | 41124 (Winkel 8 40x40) | ITEM |
+| Square Washer | 32 | [Link](https://product.item24.ch/de/produktdetails/products/winkel-zn-1001046547/scheibe-139x139x2-verzinkt-49445/) | 49445 (Scheibe 13,9x13,9x2)  | ITEM |
+| M6 Sliders | 70 | [Link](https://product.item24.ch/de/produktdetails/products/nutensteine-st-1001042830/nutenstein-v-8-st-m6-verzinkt-48050/) | 48050(Nutenstein V 8 St M6, verzinkt)   | ITEM |
+| M8 Sliders | 32 | [Link](https://product.item24.ch/de/produktdetails/products/nutensteine-st-1001042830/nutenstein-v-8-st-m8-verzinkt-48048/) | 48048(Nutenstein V 8 St M8, verzinkt)   | ITEM |
+| 90 Degree Connector | 2 | [Link](https://product.item24.de/produkte/produktkatalog/produktdetails/products/direkt-verbindungssatz-90-1001012023/direkt-verbindungssatz-8-90-rostfrei-38867/) | 38867(Direkt-Verbindungssatz 8)  | ITEM |
 | [C Bracket type A](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/5x_Bracket_A.STEP) | 5 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|
 | [C Bracket type B](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/1x_Bracket_B.STEP) | 1 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|
 | [C Bracket type C](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/1x_Bracket_C.STEP) | 1 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|
 | [Kinova Arm Mount](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Steel_KinovaGen3_Mount.STEP) | 1 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL(was steel)  | Blexon|
+
+`**Important:**` Ordering a single bracket is expensive. So an alternative to ordering C Bracket type C is : You can order **6** C Bracket type A and post process one of these brackets into a C Bracket type C which requires dilating the far-middle holes and threading them. 
+
+`**Important:**` The [Kinova Arm Mount](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Steel_KinovaGen3_Mount.STEP) needs more iteration/improvement for continuous deployment.
 
 
 ---
 
 ## Electronic Items
 
-| **Name** | **How Many** | **Buy Link** | **Part Number** | **Supplier** | 
-| :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
-| HDMI Plug‎  | 1  | [Link](https://www.digikey.ch/product-detail/en/DCP-HDMIT-F/SC2109-ND/5213107/?itemSeq=309463768)  | SC2109-ND‎ |  DigiKey|
-| LAN Plug‎  | 1  | [Link](https://www.digikey.ch/product-detail/en/DCP-RJ6ST-F/SC1952-ND/3909464/?itemSeq=309463763)  | DCP-RJ6ST-F |  DigiKey|
-| USB 3.1 Plug  | 1  | [Link](https://www.digikey.ch/products/en?keywords=DCP-US3AT-US3C)  | DCP-US3AT-US3C |  DigiKey|
-| USB Plug‎  | 1  | [Link](https://www.digikey.ch/product-detail/en/DCP-USBAB-USBB/SC1584-ND/3719864/?itemSeq=309463762)  | DCP-USBAB-USBB |  DigiKey|
-| Plug Cover | 5  | [Link](https://www.digikey.ch/product-detail/de/D24295-WA/SC2320-ND/6221295/?itemSeq=310597474)  | ‎SC2320-ND‎ |  DigiKey|
-| Velcro | 1  | [Link](https://www.digikey.ch/product-detail/en/1543029/277-4256-ND/2510399/?itemSeq=309463765)  | 1-20-SJ3000-BLK‎ |  DigiKey|
-| Fan | 3  | [Link](https://www.digikey.ch/product-detail/de/08025SS-12N-AT-D0/P122255-ND/7361970/?itemSeq=310822275)  | 08025SS-12N-AT-D0‎ |  DigiKey|
-| Router Antenna Cable| 4  | [Link](https://www.digikey.ch/product-detail/de/CABLE+234+RF-0300-A-1/2072-CABLE234RF-0300-A-1-ND/9859857/?itemSeq=310597473)  | CABLE 234 RF-0300-A-1‎ |  DigiKey|
-| E-Stop Atenna Cable 1| 1  | [Link](https://www.digikey.ch/product-detail/en/1543029/277-4256-ND/2510399/?itemSeq=309463765)  | CCSMX1-FBM-RG178-12 |  DigiKey|
-| 40 mm M3 Spacer | 7  | [Link](https://www.digikey.ch/product-detail/de/971400327/732-13163-ND/9488867/?itemSeq=310598464)  | 971400327 |  DigiKey|
-| 10 mm M3 Spacer | 27  | [Link](https://www.digikey.ch/product-detail/de/970100327/732-13133-ND/9488837/?itemSeq=310598461)  | 970100327 |  DigiKey|
-| 20 mm M3 Spacer | 4 | [Link](https://www.digikey.ch/product-detail/de/971200366/732-12817-ND/9488521/?itemSeq=310598463)  | 971200366 |  DigiKey|
-| 12 mm Through Spacer | 4 | [Link](https://www.digikey.ch/product-detail/de/raf-electronic-hardware/M0541-3-AL/1772-1142-ND/7680553)  | M0541-3-AL|  DigiKey|
-| Battery Switch | 1 | [Link](https://www.digikey.ch/product-detail/de/GTB-2B12/CW202-ND/3190599/?itemSeq=312469597)  | GTB-2B12 |  DigiKey|
-| Battery Switch Cover | 1 | [Link](https://www.digikey.ch/product-detail/de/GT-4R/CWI312-ND/3587645/?itemSeq=312469596)  | GT-4R |  DigiKey|
-| Battery Switch O-Ring | 1 | [Link](https://www.digikey.ch/product-detail/de/AT401P/360-1719-ND/671489/?itemSeq=312470902)  | AT401P |  DigiKey|
-| O-Ring for Lock | 6 | [Link](https://www.digikey.ch/products/de?keywords=AT075-ND%E2%80%8E)  | AT075-ND‎ |  DigiKey|
-| Emergency Stop Button | 1 | [Link](https://www.digikey.ch/product-detail/en/apem-inc/A02ESI3B102IX0/679-3758-ND/6007577)  | A02ESI3B102IX0 |  DigiKey|
+| **Name** | **How Many** | **Buy Link** | **Part Number** | **Manufacturer** | **Supplier** | 
+| :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
+| HDMI Plug‎  | 1  | [Link](https://www.digikey.ch/product-detail/en/DCP-HDMIT-F/SC2109-ND/5213107/?itemSeq=309463768)  | SC2109-ND‎ |  	Conxall/Switchcraft| DigiKey|
+| LAN Plug‎  | 1  | [Link](https://www.digikey.ch/product-detail/en/DCP-RJ6ST-F/SC1952-ND/3909464/?itemSeq=309463763)  | DCP-RJ6ST-F |  	Conxall/Switchcraft|  DigiKey|
+| USB 3.1 Plug  | 1  | [Link](https://www.digikey.ch/products/en?keywords=DCP-US3AT-US3C)  | DCP-US3AT-US3C |  	Conxall/Switchcraft|   DigiKey|
+| USB Plug‎  | 1  | [Link](https://www.digikey.ch/product-detail/en/DCP-USBAB-USBB/SC1584-ND/3719864/?itemSeq=309463762)  | DCP-USBAB-USBB |  	Conxall/Switchcraft| DigiKey|
+| Plug Cover | 5  | [Link](https://www.digikey.ch/product-detail/de/D24295-WA/SC2320-ND/6221295/?itemSeq=310597474)  | ‎SC2320-ND‎ |  	Conxall/Switchcraft| DigiKey|
+| Velcro | 1  | [Link](https://www.digikey.ch/product-detail/fr/3m-tc/1-20-SJ3000-BLK/3M10287-ND/2649832)  | 1-20-SJ3000-BLK‎ | 3M (TC)| DigiKey|
+| Fan | 3  | [Link](https://www.digikey.ch/product-detail/de/08025SS-12N-AT-D0/P122255-ND/7361970/?itemSeq=310822275)  | 08025SS-12N-AT-D0‎ |  NMB|  DigiKey|
+| Router Antenna Cable| 4  | [Link](https://www.digikey.ch/product-detail/de/CABLE+234+RF-0300-A-1/2072-CABLE234RF-0300-A-1-ND/9859857/?itemSeq=310597473)  | CABLE 234 RF-0300-A-1‎ |  	GradConn| DigiKey|
+| E-Stop Atenna Cable 1| 1  | [Link](https://www.digikey.ch/short/4322r3)  | CCSMX1-FBM-RG178-12 |  Crystek | DigiKey|
+| 40 mm M3 Spacer | 7  | [Link](https://www.digikey.ch/product-detail/de/971400327/732-13163-ND/9488867/?itemSeq=310598464)  | 971400327 |  Würth | DigiKey|
+| 10 mm M3 Spacer | 27  | [Link](https://www.digikey.ch/product-detail/de/970100327/732-13133-ND/9488837/?itemSeq=310598461)  | 970100327 |  Würth | DigiKey|
+| 20 mm M3 Spacer | 4 | [Link](https://www.digikey.ch/product-detail/de/971200366/732-12817-ND/9488521/?itemSeq=310598463)  | 971200366 |  Würth | DigiKey|
+| 12 mm Through Spacer | 4 | [Link](https://www.digikey.ch/product-detail/de/raf-electronic-hardware/M0541-3-AL/1772-1142-ND/7680553)  | M0541-3-AL|  	RAF| DigiKey|
+| Battery Switch | 1 | [Link](https://www.digikey.ch/product-detail/de/GTB-2B12/CW202-ND/3190599/?itemSeq=312469597)  | GTB-2B12 |  CW Industries| DigiKey|
+| Battery Switch Cover | 1 | [Link](https://www.digikey.ch/product-detail/de/GT-4R/CWI312-ND/3587645/?itemSeq=312469596)  | GT-4R |  	CW Industries| DigiKey|
+| Battery Switch O-Ring | 1 | [Link](https://www.digikey.ch/product-detail/de/AT401P/360-1719-ND/671489/?itemSeq=312470902)  | AT401P |  NKK Switches| DigiKey|
+| O-Ring for Lock | 6 | [Link](https://www.digikey.ch/products/de?keywords=AT075-ND%E2%80%8E)  | AT075-ND‎ | NKK Switches| DigiKey|
+| Emergency Stop Button | 1 | [Link](https://www.digikey.ch/product-detail/en/apem-inc/A02ESI3B102IX0/679-3758-ND/6007577)  | A02ESI3B102IX0 |  	APEM Inc.|  DigiKey|
 
 --
 
 ## Assembly Items
 
-| **Name** | **How Many** | **Buy Link** | **Part Number** | **Supplier** | 
+| **Name** | **How Many** | **Buy Link** | **Information** | **Supplier** | 
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
 | M8x16 | 40  | [Link](https://www.schraubenking.ch/M8-x-16mm-Zylinderschraube-DIN7984-Stahl-verzinkt-88-P001988)  | Hex Head |  Schraubenking|
 | M6x12 Stud | 2| [Link](https://www.schraubenking.ch/M6-x-10mm-Gewindestift-mit-Spitze-ISK-Edelstahl-A2-P000045)  | Stud |  Schraubenking|
@@ -104,8 +112,8 @@ The page contains the tables for a different type of items that in total makes t
 
 | **Name** | **How Many** | **Buy Link** | **Part Number** | **Supplier** | 
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
-| Cable Sealing Hub  | 2 | [Link](https://www.icotek.com/ch/produktkatalog/kabeleinfuehrung/kel-er-e5/)  | KEL-ER-E5 |  Icotek |
-| Cable Sealing Hub(Small)  | 1 | [Link](https://www.icotek.com/ch/produktkatalog/kabeleinfuehrung/kel-er-e2/)  | KEL-ER-E2 |  Icotek |
+| Cable Sealing Hub  | 2 | [Link](https://www.icotek.com/ch/produktkatalog/kabeleinfuehrung/kel-er-e5/)  | KEL-ER-E5(48250) |  Icotek |
+| Cable Sealing Hub(Small)  | 1 | [Link](https://www.icotek.com/ch/produktkatalog/kabeleinfuehrung/kel-er-e2/)  | KEL-ER-E2(48249) |  Icotek |
 | Sponge 4-5mm Cable  | 5 | [Link](https://www.icotek.com/ch/produktkatalog/kabeleinfuehrung/kabeltuellen/kt-klein-gy/)  | KT 4 gy (41204) |  Icotek |
 | Sponge 5-6mm cable  | 5 | [Link](https://www.icotek.com/ch/produktkatalog/kabeleinfuehrung/kabeltuellen/kt-klein-gy/)  | KT 5 gy (41205) |  Icotek |
 | Sponge 6-7mm cable  | 5 | [Link](https://www.icotek.com/ch/produktkatalog/kabeleinfuehrung/kabeltuellen/kt-klein-gy/)  | KT 6 gy (41206) |  Icotek |

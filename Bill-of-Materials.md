@@ -75,11 +75,11 @@ The page contains the tables for a different type of items that in total makes t
 | M6x30 | 2  | [Link](https://www.schraubenking.ch/M6-x-30mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P000343)  | Hex Head |  Schraubenking|
 | M6x35 | 1  | [Link](https://www.schraubenking.ch/M6-x-35mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P002581)  | Hex Head |  Schraubenking|
 | M4x8 | 23  | [Link](https://www.schraubenking.ch/M4-x-8mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P003953)  | Hex Head |  Schraubenking|
-| M4x20 | 14 | [Link](https://www.schraubenking.ch/M4-x-20mm-Zylinderschraube-DIN-7984-Edelstahl-A2-P006298)  | Hex Head |  Schraubenking|
+| M4x20 | 12 | [Link](https://www.schraubenking.ch/M4-x-20mm-Zylinderschraube-DIN-7984-Edelstahl-A2-P006298)  | Hex Head |  Schraubenking|
 | M4x40 | 12 | [Link](https://www.schraubenking.ch/M4-x-40mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P000342)  | Hex Head |  Schraubenking|
 | M3x6 | 4| [Link](https://www.schraubenking.ch/M3-x-6mm-Senkschrauben-DIN7991-Stahl-verzinkt-FKL-88-P002954)  | **Sunk** Head |  Schraubenking|
 | M3x8 | 35| [Link](https://www.schraubenking.ch/M3-x-8mm-Senkschrauben-DIN7991-Edelstahl-A2-P000332)  | **Sunk** Head |  Schraubenking|
-| M3x8 | 27| [Link](https://www.schraubenking.ch/M3-x-8mm-Zylinderschraube-DIN-7984-Edelstahl-A2-P006286)  | Hex Head |  Schraubenking|
+| M3x8 | 32 | [Link](https://www.schraubenking.ch/M3-x-8mm-Zylinderschraube-DIN-7984-Edelstahl-A2-P006286)  | Hex Head |  Schraubenking|
 | M3x30 | 4| [Link](https://www.schraubenking.ch/M3-x-30mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P000573)  | Hex Head |  Schraubenking|
 | M3x40 | 2 | [Link](https://www.schraubenking.ch/M3-x-40mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P004987)  | Hex Head |  Schraubenking|
 | M2.5x12 | 2 | [Link](https://www.schraubenking.ch/M25-x-12mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P004728)  | Hex Head |  Schraubenking|

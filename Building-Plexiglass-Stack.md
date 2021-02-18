@@ -110,8 +110,9 @@ The final Back wall is shown below:
 | [M6x14](https://www.schraubenking.ch/M6-x-14mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P002580)  | 10  |
 | [M6 Nut](../blob/master/STL/SMB%20-%20M6_SelfLocking_Nut-3.STL)  | 2  |
 | [Front Top Drawer Bracket](../blob/master/STL/SMB%20-%20AL_DrawerFrontTopBracket-1-1.STL)  | 1  |
+| [M4x8](https://www.schraubenking.ch/M4-x-8mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P003953)  | 2|
 
-****`Attention`** :  The M4x8 screws are changed with M6x14 screws in the latest design. The animation is not updated.**
+****`Attention`** :  The M4x8 screws (that connects Drawer bottom wall and bracket) are changed with M6x14 screws in the latest design. The animation is not updated.**
 
 The step is shown below: 
 
@@ -130,6 +131,8 @@ The step is shown from a different angle below:
 <p align="center">
 <b>Fig 8. How To Assembly the Drawer Different Angle</b>
 </p>
+
+****`Important`** : There are 2 M4x8 screws needed to be screwed in between the plexi backwall and the drawer front bottom bracket. These 2 screws are important that the plexi backwall does not bend with the force provided by the drawer.**
 
 </details>
 

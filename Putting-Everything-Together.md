@@ -42,6 +42,8 @@ Here is the helper animation:
 <b>Fig 3. Sidewall Assembly</b>
 </p>
 
+`**Important:**` A suggestion is to put the sidewall diagonally to its place. The reason is that if you apply pressure from the above sealing aligning the true position of the wall vertically is highly easy. Afterwards, you can connect the horizontally constrained screws.
+
 </details>
 
 # Step-14 (Putting the Back wall into the SMB)

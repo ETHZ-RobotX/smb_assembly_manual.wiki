@@ -58,4 +58,7 @@ Additionally, the animation illustrating the procedure is provided below.
 </p>
 </details>
 
+`**Important:**` Using longer than necessary screws will cause batteries to be damaged by the screws. Please use the suggested lengths.
+
+
 ---

@@ -26,7 +26,6 @@ This Wiki is part of the SMB 2.0 project by ETHz RSL-ASL. The project drive fold
 - [Building Plexiglass Stack](Building-Plexiglass-Stack) 
 - [Building Camera System](Building-Camera-System)
 - [Building Tracking Camera System](Building-Tracking-Camera-System)
-- [Building Groove Plate Stack](Building-Groove-Plate-Stack)
 - [Putting Everything Together](Putting-Everything-Together)
 
 ## [TroubleShoot](TroubleShoot)	 

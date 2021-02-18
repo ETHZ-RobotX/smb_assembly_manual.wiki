@@ -66,8 +66,8 @@ There is only 1 back wall stack and it needs the following items:
 | Part Name  | How Many |
 | :-------------: | :-------------: |
 | [USB3.1 Plug](https://www.digikey.ch/products/en?keywords=DCP-US3AT-US3C)  | 1  |
-| [USB2.0 Plug](https://www.digikey.ch/product-detail/en/DCP-USBAB-USBB/SC1584-ND/3719864/?itemSeq=309463762)  | 4  |
-| [HDMI Plug](https://www.digikey.ch/product-detail/en/DCP-HDMIT-F/SC2109-ND/5213107/?itemSeq=309463768)  | 4  |
+| [USB2.0 Plug](https://www.digikey.ch/product-detail/en/DCP-USBAB-USBB/SC1584-ND/3719864/?itemSeq=309463762)  | 1  |
+| [HDMI Plug](https://www.digikey.ch/product-detail/en/DCP-HDMIT-F/SC2109-ND/5213107/?itemSeq=309463768)  | 1  |
 | [Ethernet Plug](https://www.digikey.ch/product-detail/en/DCP-RJ6ST-F/SC1952-ND/3909464/?itemSeq=309463763)  | 1  |
 | [3D Power Plug](../blob/master/STL/SMB%20-%203D_Plug.STL)  | 1  |
 | [DC Switch](https://www.digikey.ch/product-detail/de/GTB-2B12/CW202-ND/3190599/?itemSeq=312469597)  | 1  |

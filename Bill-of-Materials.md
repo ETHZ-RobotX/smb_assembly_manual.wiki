@@ -60,7 +60,7 @@ The page contains the tables for a different type of items that in total makes t
 | O-Ring for Lock | 6 | [Link](https://www.digikey.ch/products/de?keywords=AT075-ND%E2%80%8E)  | AT075-ND‎ | NKK Switches| DigiKey|
 | Emergency Stop Button | 1 | [Link](https://www.digikey.ch/product-detail/en/apem-inc/A02ESI3B102IX0/679-3758-ND/6007577)  | A02ESI3B102IX0 |  	APEM Inc.|  DigiKey|
 
---
+---
 
 ## Assembly Items
 

@@ -95,8 +95,8 @@ The page contains the tables for a different type of items that in total makes t
 
 | **Sealings** | **How Many** | **Buy Link** | **Part Number** | **Supplier** | 
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
-| Sealing Rod D6 | 1  | [Link](https://product.item24.ch/de/produktdetails/products/warenbereitstellung-1001042883/retaining-cord-d6-grey-62212/)  | Dichtschnur D6, grau (2500mm) |  ITEM |
-| Sealing Rod D2.5 | 1  | [Link](https://product.item24.ch/de/produktdetails/products/visuelle-kommunikation-1001042885/dichtschnur-d25-klar-48588/)  | Dichtschnur D2,5, klar (2500mm)  |  ITEM |
+| Sealing Rod D6 | 1  | [Link](https://product.item24.ch/de/produktdetails/products/warenbereitstellung-1001042883/retaining-cord-d6-grey-62212/)  | 62212 (2500mm) |  ITEM |
+| Sealing Rod D3 | 1  | [Link](https://product.item24.ch/de/produktdetails/products/visuelle-kommunikation-1001042885/dichtschnur-d25-klar-48588/)  | 48588 (2500mm)  |  ITEM |
 | Moosgummi-Rundschnur 3mm grau | 1  | [Link](https://shop.maagtechnic.ch/de/moosgummi-rundschnur-3mm-grau-16181102/)  | 16181102  |  Maagtechnic|
 | M8 watertight Washer | 8  | [Link](http://shop.kubo.ch/de-de/Product/Group/ProductModule_2867600100?path=RootCategory%2FFlachdichtungen%20und%20Dichtungsplatten&page=0)  | 3298-073401 |  Kubo|
 | M6 watertight Washer | 36  | [Link](http://shop.kubo.ch/de-de/Product/Group/ProductModule_2867600100?path=RootCategory%2FFlachdichtungen%20und%20Dichtungsplatten&page=0)  | 3298-073400 |  Kubo|

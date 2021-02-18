@@ -41,8 +41,8 @@ For this step you will need the following parts:
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [M4x20](https://www.schraubenking.ch/M4-x-20mm-Zylinderschraube-DIN6912-Stahl-verzinkt-FKL-88-P006095)  | 4  |
 | [M4x8 sunk](https://www.schraubenking.ch/M3-x-8mm-Senkschrauben-DIN7991-Edelstahl-A2-P000332)  | 3  |
+| [M4x8](https://www.schraubenking.ch/M4-x-8mm-Zylinderschrauben-TX-ISO14579-Edelstahl-A2-P007083)  | 4  |
 | [Back Positioner Right](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Back_Positioner_Right-1.STL)  | 1  |
 | [Back Positioner Left](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Back_Positioner_Left-1.STL)  | 1  |
 | [Stopper](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%203D_Stopper-1.STL)  | 1  |

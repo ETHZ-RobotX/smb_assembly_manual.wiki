@@ -10,7 +10,7 @@ For this step you will need the following parts:
 | [Fan](../blob/master/STL/Electric_Fan.STL)  | 1  |
 | [3D Duct](../blob/master/STL/SMB%20-%20Duct.STL)  | 1  |
 
->**`Remainder`** : 2 of the M4 nuts are already put in place of the duct with the pre-processing section.
+>**`Reminder`** : 2 of the M4 nuts are already put in place of the duct in the preprocessing section.
 
 The step is shown below: 
 

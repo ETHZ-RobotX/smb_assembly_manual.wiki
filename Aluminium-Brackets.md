@@ -6,7 +6,7 @@ The Aluminium Brackets used in SMBs are ordered from [Blexon](https://blexon.com
 | [Bracket Type B](../blob/master/STL/SMB%20-%20AL_DrawerFrontBottomCBracket-1-1.STL)  | 1  | [Link](../blob/master/1x_Bracket_B.STEP)  | [Link](../blob/master/Descriptions/AL_DrawerFrontTopBracket.PDF) |
 | [Bracket Type C](../blob/master/STL/SMB%20-%20AL_DrawerBackBracket-1-1.STL)  | 1  | [Link](../blob/master/1x_Bracket_C.STEP)  | [Link](../blob/master/Descriptions/AL_DrawerBackBracket.PDF) |
 
-The brackets require threading. Blexon can be contacted about this, or this process can be done via workshop / by hand.
+The [brackets require threading](Section-2--Aluminium-Brackets(AL-Brackets)). Blexon can be contacted about this, or this process can be done via workshop / by hand.
 
 <details><summary><b>Important Notes</b></summary>
 

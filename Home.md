@@ -1,4 +1,4 @@
-This Wiki is part of the SMB 2.0 project by the RobotX Center of ETH Zurich. Here, the process of the mechanical assembly of the SMBs are explained and some questions are answered.
+This Wiki is part of the SMB 2.0 project by the RobotX Center of ETH Zurich. Here, the process of the mechanical assembly of the SMBs is described and some questions are answered.
 
 A Google drive folder for people affiliated with the project is [here](https://drive.google.com/drive/folders/1jxdnEGQj8H7AXBu7MDWWvCyw7z0ae3Mv). 
 

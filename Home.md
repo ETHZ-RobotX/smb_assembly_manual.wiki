@@ -1,4 +1,6 @@
-This Wiki is part of the SMB 2.0 project by ETHz RSL-ASL. The project drive folder is [here](https://drive.google.com/drive/folders/1jxdnEGQj8H7AXBu7MDWWvCyw7z0ae3Mv). The Assembly processes of SMBs are explained and some questions are answered.
+This Wiki is part of the SMB 2.0 project by the RobotX Center of ETH Zurich. Here, the processes of mechanical assembly of the SMBs are explained and some questions are answered.
+
+A Google drive folder for people affiliated with the project is [here](https://drive.google.com/drive/folders/1jxdnEGQj8H7AXBu7MDWWvCyw7z0ae3Mv). 
 
 ### [Bill of Materials](Bill-of-Materials)
 
@@ -13,7 +15,7 @@ This Wiki is part of the SMB 2.0 project by ETHz RSL-ASL. The project drive fold
 	 
 ### [Pre Processing of Materials and Parts](Pre-Processing-of-Materials-and-Parts)	
 - [Section 1- Aluminium Profiles (AL Profiles)](Section-1--Aluminium-Profiles-(AL-Profiles))
-- [Section 2- Aluminium Brackets(AL Brackets)](Section-2--Aluminium-Brackets(AL-Brackets))
+- [Section 2- Aluminium Brackets (AL Brackets)](Section-2--Aluminium-Brackets(AL-Brackets))
 - [Section 3- MDF Pre Processing](Section-3--MDF-Pre-Processing)
 - [Section 4- Plexiglass Pre Processing](Section-4--Plexiglass-Pre-Processing)
 - [Section 5- 3D Part Pre Processing](Section-5--3D-Part-Pre-Processing)
@@ -28,5 +30,5 @@ This Wiki is part of the SMB 2.0 project by ETHz RSL-ASL. The project drive fold
 - [Building Tracking Camera System](Building-Tracking-Camera-System)
 - [Putting Everything Together](Putting-Everything-Together)
 
-## [TroubleShoot](TroubleShoot)	 
+## [FAQ](FAQ)	 
 

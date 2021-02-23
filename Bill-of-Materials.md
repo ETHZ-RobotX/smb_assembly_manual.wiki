@@ -87,7 +87,10 @@ The page contains the tables for a different type of items that in total makes t
 | M6 Selflocking Nut | 8 | [Link](https://www.schraubenking.ch/M6-Sicherungsmuttern-DIN-985-Edelstahl-A2-P000457)  | If needed regular can be used |  Schraubenking|
 | M4 Selflocking Nut | 26 | [Link](https://www.schraubenking.ch/M4-Sicherungsmuttern-DIN-985-verzinkt-P000462)  |If needed regular can be used  |  Schraubenking|
 
+
 **`Important:`** M3x40  is for Nvidia Xavier GPU to connect to top MDF plate. (Not detailed in this repo.)
+
+
 **`Important:`** Selflocking Nut's are suited for deployment. However, you can use regular nuts for ease of disassembly
 
 ---

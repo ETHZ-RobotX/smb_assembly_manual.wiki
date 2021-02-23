@@ -56,7 +56,7 @@ Before watching the step-2 a quick demonstration of how to put a corner piece to
 <b>Fig 3. Corner Piece Example</b>
 </p>
 
-Also, care to the position of the [Front Top Profile](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20AL_Front_Top_Profile-4.STL) the position is shown in the figure below:
+Also, special attention has to be given to the position of the [Front Top Profile](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%20AL_Front_Top_Profile-4.STL). The position is shown in the figure below.
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/Front_Top_Profile_Position.PNG" width="600" height="600">

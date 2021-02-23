@@ -10,12 +10,12 @@ For this step you will need the following parts:
 | [Fan](../blob/master/STL/Electric_Fan.STL)  | 1  |
 | [3D Duct](../blob/master/STL/SMB%20-%20Duct.STL)  | 1  |
 
->**`Reminder`** : 2 of the M4 nuts are already put in place of the duct in the preprocessing section.
+>**`Reminder`** : The lower 2 of the M4 nuts are already put in place in the 3D printed duct in the [preprocessing section](https://github.com/turcantuna/SMB_Assembly-Manual/wiki/Section-5--3D-Part-Pre-Processing#m4-nut-placement-by-glue).
 
 The step is shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step5.gif" width="800" height="550">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step5.gif" width="800" >
 </p>
 <p align="center">
 <b>Fig 1. How To Add Duct To Assembly</b>

@@ -105,7 +105,7 @@ The page contains the tables for a different type of items that in total makes t
 | M8 watertight Washer | 8  | [Link](http://shop.kubo.ch/de-de/Product/Group/ProductModule_2867600100?path=RootCategory%2FFlachdichtungen%20und%20Dichtungsplatten&page=0)  | 3298-073401 |  Kubo|
 | M6 watertight Washer | 36  | [Link](http://shop.kubo.ch/de-de/Product/Group/ProductModule_2867600100?path=RootCategory%2FFlachdichtungen%20und%20Dichtungsplatten&page=0)  | 3298-073400 |  Kubo|
 | M4 watertight Washer | 14  | [Link](http://shop.kubo.ch/de-de/Product/Group/ProductModule_2867600100?path=RootCategory%2FFlachdichtungen%20und%20Dichtungsplatten&page=0)  | 3298-073391|  Kubo|
-| O-RINGE (NBR) 70 SHORE(27 -3)  | 1  | [Link](https://shop.kubo.ch/de-de/Category/Index/Table_200095?path=ProductModule_200095)  | 0101-001355 |  Kubo|
+| O-RINGE (NBR) 70 SHORE(27 -3)  | 1  | [Link](https://shop.kubo.ch/de-de/Search/PagerSearch?searchString=0101-001355)  | 0101-001355 |  Kubo|
 | Gummidichtung mit Kleber | 2  | [Link](https://shop.mk-dichtungen.ch/de/catalog/product/view/id/2232/s/106691-duschkabinen-dichtung-2500mm/)  | DD0128TR - 2500mm |  mk dichtungs AG|
 | EPDM Moosgummi Rundschnur D5mm  | 2  | [Link](https://shop.mk-dichtungen.ch/de/catalog/product/view/id/2343/s/102494-moosgummi-rundschnur-d5mm/)  | MOB D05G |  mk dichtungs AG|
 

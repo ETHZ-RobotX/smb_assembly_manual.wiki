@@ -1,4 +1,4 @@
-In this section pre-processing of AL Profiles will be illustrated. For this step you will need the following parts: 
+In this section preprocessing of AL Profiles will be illustrated. For this step you will need the following parts: 
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
@@ -36,7 +36,7 @@ These holes consist of 2 levels, the bigger diameter holes near the surface shou
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/BottomProfile.gif" width="850" height="550">
 </p>
 <p align="center">
-<b>Fig 2. Bottom Profile Pre-Processing</b>
+<b>Fig 2. Bottom Profile PreProcessing</b>
 </p>
 </details>
 
@@ -49,7 +49,7 @@ There are in total 2 Back Vertical Profiles. These parts require slider and 3D p
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/BackVerticalProfiles.gif" width="850" height="650">
 </p>
 <p align="center">
-<b>Fig 3. Back Vertical Profiles Pre-Processing</b>
+<b>Fig 3. Back Vertical Profiles Preprocessing</b>
 </p>
 
 `Attention` : The 3D part only fits in one orientation. 
@@ -64,7 +64,7 @@ There are in total 2 Middle Vertical Profiles. These parts require slider and 3D
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/MiddleVerticalProfiles.gif" width="850" height="650">
 </p>
 <p align="center">
-<b>Fig 4. Middle Vertical Profiles Pre-Processing</b>
+<b>Fig 4. Middle Vertical Profiles Preprocessing</b>
 </p>
 
 `Attention` : The 3D part only fits in one orientation. 
@@ -79,20 +79,20 @@ There are in total of 2 Front Vertical Profiles. These parts require slider plac
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/FrontVerticalProfiles.gif" width="850" height="650">
 </p>
 <p align="center">
-<b>Fig 5. Front Vertical Profiles Pre-Processing</b>
+<b>Fig 5. Front Vertical Profiles Preprocessing</b>
 </p>
 </details>
 
 ## Front Bottom Profile 
 <details><summary><b>Instuctions</b></summary>
 
-There are in total only 1 Front Bottom Profile. There is only a slider placement. In total, **Front Side(Outside)** 1x M6, **Top Side** 1x M6 and 2 special [90 Degree Connectors](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%2090_deg_connector.STL) at both ends of the profile. These shouldn't be tightened yet. Below the animation can be found. 
+There is in total only 1 Front Bottom Profile. There is only a slider placement. In total, **Front Side(Outside)** 1x M6, **Top Side** 1x M6 and 2 special [90 Degree Connectors](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB%20-%2090_deg_connector.STL) at both ends of the profile. These shouldn't be tightened yet. Below the animation can be found. 
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/FrontBottomProfiles.gif" width="850" height="650" border="0">
 </p>
 <p align="center">
-<b>Fig 6. Front Bottom Profile Pre-Processing</b>
+<b>Fig 6. Front Bottom Profile Preprocessing</b>
 </p>
 </details>
 

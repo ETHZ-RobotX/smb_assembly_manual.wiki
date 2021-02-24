@@ -1,9 +1,9 @@
-The pre-processing of the brackets ordered from Blexon are explained here.
+The preprocessing of the brackets ordered from Blexon are explained here.
 
 ## Threading
 <details><summary><b>Instructions</b></summary>
 
-In this section pre-processing of AL Brackets will be illustrated. The pre-process to apply to the brackets is only threading holes for **M4 screws except for the far-side holes in the Drawer Back Bracket which are M6 threaded(Not shown explicitly in the gif).** For this step you will need the following parts: 
+In this section preprocessing of AL Brackets will be illustrated. The preprocess to apply to the brackets is only threading holes for **M4 screws except for the far-side holes in the Drawer Back Bracket which are M6 threaded(Not shown explicitly in the gif).** For this step you will need the following parts: 
 
 | **Part Name**  | **How Many** |
 | :-------------: | :-------------: |

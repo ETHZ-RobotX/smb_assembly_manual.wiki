@@ -3,7 +3,7 @@ Aluminum Plates are [Camera System Plate](../blob/master/STL/SMB%20-%20CameraSys
 | **Part Name**  | **How Many** | **Step File** | **Drawing** |
 | :-------------: | :-------------: | :-------------: | :-------------: |
 | [Top Alu Plate](../blob/master/STL/SMB%20-%20AL_Top_Plate-1-1.STL)  | 1 | [Link](../blob/master/Descriptions/Top_Alu_Plate.STEP) | [Link](../blob/master/Descriptions/Top_Alu_Plate.PDF) |
-| [Camera System Plate](../blob/master/STL/SMB%20-%20CameraSystemAl_Plate.STL)  | 1 | [Link](../blob/master/Descriptions/CameraSystemAl_Plate.STEP) | [Link](../blob/master/Descriptions/CameraSystemAl_Plate.PDF) |
+| [Camera System Plate](../blob/master/STL/SMB%20-%20CameraSystemAl_Plate.STL)  | 1 | [Link](../blob/master/Descriptions/CameraSystemAl_Plate.STEP) | [Link](../blob/master/Descriptions/CameraSystemAl_Plate.PDF) and for Chamfer [drawing](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Descriptions/CameraSystemAl_Plate_Chamfer.PDF) |
 | [Small Groove Plate](../blob/master/STL/SMB%20-%20AL_Short_Groove_Plate-1-1.STL)  | 1 | [Link](../blob/master/Descriptions/Groove_Platen_Klein.STEP) | [Link](../blob/master/Descriptions/Groove_Platen_Klein.PDF) |
 | [Big Groove PLate](../blob/master/STL/SMB%20-%20AL_Long_Groove_Plate-1-1.STL)  | 1 | [Link](../blob/master/Descriptions/Groove_Platen_Gross.STEP) | [Link](../blob/master/Descriptions/Groove_Platen_Gross.PDF) |
 

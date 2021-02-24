@@ -28,7 +28,7 @@ There are in total 2 side wall stacks, here we are showing the parts only for 1 
 How to distinguish Side Walls
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/DifferenceBetweenSideWalls.PNG" width="600" height="600">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/DifferenceBetweenSideWalls.PNG" width="800" height="600">
 </p>
 <p align="center">
 <b>Fig 1. Distinguish Side Walls</b>
@@ -48,7 +48,7 @@ How to distinguish 3D Fan Covers
 The step is shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step6.gif" width="800" height="600">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step6.gif" width="850" height="600">
 </p>
 <p align="center">
 <b>Fig 3. How To Assembly Side Walls</b>
@@ -76,21 +76,21 @@ There is only 1 back wall stack and it needs the following items:
 The final Back wall is shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/BackWallStack.PNG" width="850" height="500">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/BackWallStack.PNG" width="900" height="500">
 </p>
 <p align="center">
 <b>Fig 4. How To Assemby Backwall</b>
 </p>
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/BackWallStack.jpg" width="850" height="600">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/BackWallStack.jpg" width="900" height="550">
 </p>
 <p align="center">
 <b>Fig 5. How To Assemby Backwall-2</b>
 </p>
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/BackWallStack_inside.jpg" width="850" height="600">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/BackWallStack_inside.jpg" width="900" height="550">
 </p>
 <p align="center">
 <b>Fig 6. How To Assemby Backwall-3</b>
@@ -117,7 +117,7 @@ The final Back wall is shown below:
 The step is shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step7.gif" width="850" height="500">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step7.gif" width="900" height="450">
 </p>
 <p align="center">
 <b>Fig 7. How To Assembly the Drawer</b>
@@ -126,7 +126,7 @@ The step is shown below:
 The step is shown from a different angle below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step7_anotherAngle.gif" width="850" height="500">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step7_anotherAngle.gif" width="900" height="450">
 </p>
 <p align="center">
 <b>Fig 8. How To Assembly the Drawer Different Angle</b>
@@ -151,7 +151,7 @@ The step is shown from a different angle below:
 The step is shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step8.gif" width="850" height="500">
+<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step8.gif" width="900" height="450">
 </p>
 <p align="center">
 <b>Fig 9. How To Assembly Front Wall</b>

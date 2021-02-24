@@ -1,4 +1,4 @@
-The produced 3D parts need different kinds of pre-processing such as Coating, seal placement, offset placement, nut placement and threading. Each process is described in it's own section.
+The produced 3D parts need different kinds of preprocessing such as Coating, seal placement, offset placement, nut placement and threading. Each process is described in it's own section.
 </details>
 
 ## Water Resisting Coating
@@ -111,7 +111,7 @@ The 6mm sealing positions are shown for the different parts below.
 <b>Fig 10. 6mm Sealing for Camera System</b>
 </p>
 
-Also, it should be noted that the Side Fans are the intake fans for the SMB and these fans require a [Fine Filter](https://www.distrelec.ch/en/filter-mat-85-85mm-polyolefin-fibre-fandis-m08fpfk/p/15421400) added to the standard [Mesh Filter](https://www.amazon.com/Maxmoral-Filter-Dustproof-Computer-Cooler/dp/B07MSBDZKK) each. A completely pre-processed side cover is shown below.
+Also, it should be noted that the Side Fans are the intake fans for the SMB and these fans require a [Fine Filter](https://www.distrelec.ch/en/filter-mat-85-85mm-polyolefin-fibre-fandis-m08fpfk/p/15421400) added to the standard [Mesh Filter](https://www.amazon.com/Maxmoral-Filter-Dustproof-Computer-Cooler/dp/B07MSBDZKK) each. A completely preprocessed side cover is shown below.
 
 <p align="center">
 <img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/OptimalFilterPlacementFanCover.PNG" width="450" height="480">

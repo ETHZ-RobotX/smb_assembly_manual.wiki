@@ -13,12 +13,12 @@ A Google drive folder for people affiliated with the project is [here](https://d
 - [Section 6- 3D Parts](3D-Parts)
 
 	 
-### [Pre Processing of Materials and Parts](Pre-Processing-of-Materials-and-Parts)	
+### [Preprocessing of Materials and Parts](Preprocessing-of-Materials-and-Parts)	
 - [Section 1- Aluminium Profiles (AL Profiles)](Section-1--Aluminium-Profiles-(AL-Profiles))
 - [Section 2- Aluminium Brackets (AL Brackets)](Section-2--Aluminium-Brackets(AL-Brackets))
-- [Section 3- MDF Pre Processing](Section-3--MDF-Pre-Processing)
-- [Section 4- Plexiglass Pre Processing](Section-4--Plexiglass-Pre-Processing)
-- [Section 5- 3D Part Pre Processing](Section-5--3D-Part-Pre-Processing)
+- [Section 3- MDF Preprocessing](Section-3--MDF-Preprocessing)
+- [Section 4- Plexiglass Preprocessing](Section-4--Plexiglass-Preprocessing)
+- [Section 5- 3D Part Preprocessing](Section-5--3D-Part-Preprocessing)
 - [Section 6- Groove Plate Stack](Section6--Groove-Plate-Stack)
 
 ### [Assembly](Assembly)	 

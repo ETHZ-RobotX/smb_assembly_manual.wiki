@@ -11,7 +11,7 @@ For this step you will need the following parts:
 | [T265 Tracking Camera](../blob/master/STL/SMB%20-%20Tracking_Camera_T265.STL)  | 1  |
 | [M6x30](https://www.schraubenking.ch/M6-x-30mm-Zylinderschraube-DIN7984-Stahl-verzinkt-88-P005950)  | 2  |
 
-The threading for the M6x30 screw is supposed to be done in the pre-processing section. The sealing should already be placed.
+The threading for the M6x30 screw is supposed to be done in the preprocessing section. The sealing should already be placed.
 
 While not shown here, the watertight cable hub has its own sealing that needs to be put onto the system before putting the hub itself. Just like in the long cable hubs used on the side walls. 
 

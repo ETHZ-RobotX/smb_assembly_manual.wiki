@@ -1,4 +1,4 @@
-Some of the plexiglass parts only require gluing as a pre-process and some require a sealing solution to be applied. The glue is on [the drawer](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB_drawer.STL) and [the Lidar Box](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB_lidarbox.STL). 
+Some of the plexiglass parts only require gluing as a preprocess and some require a sealing solution to be applied. The glue is on [the drawer](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB_drawer.STL) and [the Lidar Box](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/SMB_lidarbox.STL). 
 
 **`Attention`** : Plexiglass glue is different than standard glue. The glue we used is shown below:
 
@@ -24,7 +24,7 @@ For this step you will need the following parts:
 
 **`Reminder`** : Apply glue to the in contact inside corners as well. 
 
-**`Attention`** : This process is not straight forward, because this is an interlocking box all parts have to go together. Which is not possible without connecting short and long walls together. Thus, things could get messy.
+**`Attention`** : This process is not straightforward, because this is an interlocking box all parts have to go together. Which is not possible without connecting short and long walls together. Thus, things could get messy.
 
 **`Suggestion`** : First apply a very small amount of glue to the short-long walls but without waiting for glue to dry of put all the parts together and then apply glue to all interlocking sections. 
 

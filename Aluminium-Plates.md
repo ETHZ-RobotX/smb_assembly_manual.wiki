@@ -5,7 +5,7 @@ Aluminum Plates are [Camera System Plate](../blob/master/STL/SMB%20-%20CameraSys
 | [Top Alu Plate](../blob/master/STL/SMB%20-%20AL_Top_Plate-1-1.STL)  | 1 | [Link](../blob/master/Descriptions/Top_Alu_Plate.STEP) | [Link](../blob/master/Descriptions/Top_Alu_Plate.PDF) |
 | [Camera System Plate](../blob/master/STL/SMB%20-%20CameraSystemAl_Plate.STL)  | 1 | [Link](../blob/master/Descriptions/CameraSystemAl_Plate.STEP) | [Link](../blob/master/Descriptions/CameraSystemAl_Plate.PDF) |
 | [Small Groove Plate](../blob/master/STL/SMB%20-%20AL_Short_Groove_Plate-1-1.STL)  | 1 | [Link](../blob/master/Descriptions/Groove_Platen_Klein.STEP) | [Link](../blob/master/Descriptions/Groove_Platen_Klein.PDF) |
-| [Big Grove PLate](../blob/master/STL/SMB%20-%20AL_Long_Groove_Plate-1-1.STL)  | 1 | [Link](../blob/master/Descriptions/Groove_Platen_Gross.STEP) | [Link](../blob/master/Descriptions/Groove_Platen_Gross.PDF) |
+| [Big Groove PLate](../blob/master/STL/SMB%20-%20AL_Long_Groove_Plate-1-1.STL)  | 1 | [Link](../blob/master/Descriptions/Groove_Platen_Gross.STEP) | [Link](../blob/master/Descriptions/Groove_Platen_Gross.PDF) |
 
 The groove plates have been bought from ITEM [this is the link](https://product.item24.ch/de/produktdetails/products/neuheiten-2017ii-herbst-1001413045/groove-plate-profile-8-400x14-natural-67802/). The length to order is **440mm**. In total, you will order 2 items. For other plates, the raw materials are ordered from the workshop.
 

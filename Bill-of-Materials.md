@@ -31,7 +31,7 @@ The page contains the tables for a different type of items that in total makes t
 | [C Bracket type C](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/1x_Bracket_C.STEP) | 1 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|
 | [Kinova Arm Mount](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Steel_KinovaGen3_Mount.STEP) | 1 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL(was steel)  | Blexon|
 
-**`Important:`** Ordering a single bracket is expensive. So an alternative to ordering C Bracket type C is : You can order **6** C Bracket type A and post process one of these brackets into a C Bracket type C which requires dilating the far-middle holes and threading them. 
+**`Important:`** Ordering a single bracket is expensive. So an alternative to ordering C Bracket type C is : You can order **6** C Bracket type A and post-process one of these brackets into a C Bracket type C which requires dilating the far-middle holes and threading them. 
 
 **`Important:`** The [Kinova Arm Mount](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Steel_KinovaGen3_Mount.STEP) needs more iteration/improvement for continuous deployment.
 

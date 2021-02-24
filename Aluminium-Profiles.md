@@ -19,7 +19,7 @@ Some of the aluminum profiles have end threads as shown in the technical drawing
 
 * **Important note -2** : The [Front Top Profiles](../blob/master/STL/SMB%20-%20AL_Front_Top_Profile-4.STL) need to be M8 threaded from both ends just like side profiles.
 
-* **Important note -3** : The drawing of vertical profiles are the same for front middle and back. Thus, in the drawings it says **6x** but in fact it just 2x from each and in total 6 identical vertical profile.
+* **Important note -3** : The drawing of vertical profiles is the same for the front middle and back. Thus, in the drawings, it says **6x** but in fact, it just 2x from each and in total 6 identical vertical profiles.
 
 </details>
 

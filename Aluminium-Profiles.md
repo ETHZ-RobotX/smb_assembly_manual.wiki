@@ -1,6 +1,6 @@
 The [40x40 Aluminium Profiles](https://product.item24.ch/de/produktdetails/products/konstruktionsprofile-8-1001042794/profil-8-40x40-leicht-natur-45280/) are ordered from ITEM. (Profil-8-40x40-leicht-natur)
 
-| Part Name  | How Many | Length to Order(mm) |  Are ends threaded(M8) ? | Drawing |
+| Part Name  | How Many | Length to Order(mm) |  Are ends threaded(M8x16) ? | Drawing |
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
 | [Top Side Profiles](../blob/master/STL/SMB%20-%20AL_Top_Side_Profile-1.STL)  | 2  | 600 | :heavy_check_mark: | [Link](../blob/master/Descriptions/TopProfileSide.PDF) |
 | [Bottom Side Profiles](../blob/master/STL/SMB%20-%20AL_BottomProfile-1.STL)  | 2  | 600 | :heavy_check_mark: | [Link](../blob/master/Descriptions/Bottom_Side_Profile.PDF) |

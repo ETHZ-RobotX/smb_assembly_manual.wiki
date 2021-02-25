@@ -7,7 +7,7 @@ The page contains the tables for a different type of items that in total makes t
 | **Name** | **How Many** | **Buy Link** | **Part No.(Info)** | **Supplier** | 
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
 | Groove Plate | 2 | [Link](https://product.item24.ch/de/directlink/pro/67801) | 67801 (400x440mm)  | ITEM |
-| MDF Plate | 3 | Free of charge | 720x430x5  | From ETH Workshop|
+| MDF Plate | 2 | Free of charge | 720x430x5  | From ETH Workshop|
 | Plexiglass Plate | 3 | [Link](https://mecacryl.ch/acrylglas-farbpalette/#close) | WH10 DC (720x430) | Mecacryl GmbH|
 | AL Plate | 2 | From LEE workshop<br>(Dimensions are on drawings) | - | ETH|
 ---

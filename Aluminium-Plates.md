@@ -7,7 +7,7 @@ Aluminum Plates are [Camera System Plate](../blob/master/STL/SMB%20-%20CameraSys
 | [Small Groove Plate](../blob/master/STL/SMB%20-%20AL_Short_Groove_Plate-1-1.STL)  | 1 | [Link](../blob/master/Descriptions/Groove_Platen_Klein.STEP) | [Link](../blob/master/Descriptions/Groove_Platen_Klein.PDF) |
 | [Big Groove PLate](../blob/master/STL/SMB%20-%20AL_Long_Groove_Plate-1-1.STL)  | 1 | [Link](../blob/master/Descriptions/Groove_Platen_Gross.STEP) | [Link](../blob/master/Descriptions/Groove_Platen_Gross.PDF) |
 
-The groove plates have been bought from ITEM [this is the link](https://product.item24.ch/de/produktdetails/products/neuheiten-2017ii-herbst-1001413045/groove-plate-profile-8-400x14-natural-67802/). The length to order is **440mm**. In total, you will order 2 items. For other plates, the raw materials are ordered from the workshop. (**Top Plate: 4mm Thick AL plate** , **Camera System plate: 3mm Thick AL plate**)
+The groove plates have been bought from ITEM [this is the link](https://product.item24.ch/de/produktdetails/products/neuheiten-2017ii-herbst-1001413045/groove-plate-profile-8-400x14-natural-67802/). The length to order is **440mm**. In total, you will order 2 items. For other plates, the raw materials are ordered from the workshop. (**Top Plate: 4mm Thick AL plate (min 630x450)** , **Camera System plate: 3mm Thick AL plate (min 130x50)**)
 
 <details><summary><b>Important Notes</b></summary>
 

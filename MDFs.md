@@ -1,4 +1,4 @@
-The raw material size is **430 x 720 x 5** you will need 3 plates of this size. The required PDFs for laser cutting are here [PDF-1](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Descriptions/PDF_1_MDF.pdf) , [PDF-2](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Descriptions/PDF_2_MDF.pdf). Alternatively, you can create your own PDFs by using CAD files.
+The raw material size is **430 x 720 x 5** you will need 2 plates of this size. The required PDFs for laser cutting are here [PDF-1](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Descriptions/PDF_1_MDF.pdf) , [PDF-2](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Descriptions/PDF_2_MDF.pdf). Alternatively, you can create your own PDFs by using CAD files.
 
 ***
 <details><summary><b>ETH Specific Information</b></summary>

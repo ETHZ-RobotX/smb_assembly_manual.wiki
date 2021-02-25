@@ -2,6 +2,8 @@ This Wiki is part of the SMB 2.0 project by the RobotX Center of ETH Zurich. Her
 
 A Google drive folder for people affiliated with the project is [here](https://drive.google.com/drive/folders/1jxdnEGQj8H7AXBu7MDWWvCyw7z0ae3Mv). 
 
+**Disclaimer**: The drawings provided in this Wiki are not correct in the technical sense. These drawings are provided to aid the production of the parts, both informatively and visually.
+
 ### [Bill of Materials](Bill-of-Materials)
 
 ### [Ordering All The Parts](Ordering-All-The-Parts)

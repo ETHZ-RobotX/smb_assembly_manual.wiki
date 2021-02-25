@@ -2,8 +2,6 @@ The page contains the tables for a different type of items that in total makes t
 
 **`Important:`** For cabling information refer to the [SMB 2.0 drive sheet](https://docs.google.com/spreadsheets/d/1ce8KYK9gGPMjpCK6niB6ATMR5qBFKX2L/edit#gid=1384111717).
 
-**`Important:`** For ITEM links you might see an error that says "Validation failed while trying to call ITEM\Itemproducts\Controller\ProductController->showAction()" you can use the part number to search for the part.
-
 ## Raw Materials
 
 | **Name** | **How Many** | **Buy Link** | **Part No.(Info)** | **Supplier** | 
@@ -21,11 +19,11 @@ The page contains the tables for a different type of items that in total makes t
 | Bottom & Top Alu Profile  |  4  | [Link](https://product.item24.ch/de/produktdetails/products/konstruktionsprofile-8-1001042794/profil-8-40x40-leicht-natur-2633/)  | 2633 (600mm) | ITEM |
 | Vertical Profiles  | 6  | [Link](https://product.item24.ch/de/produktdetails/products/konstruktionsprofile-8-1001042794/profil-8-40x40-leicht-natur-2633/) |  2633 (130mm)  | ITEM  |
 | Front Profiles | 2 | [Link](https://product.item24.ch/de/produktdetails/products/konstruktionsprofile-8-1001042794/profil-8-40x40-leicht-natur-2633/)| 2633 (347.3mm) | ITEM |
-| [Corner Pieces](../blob/master/STL/SMB%20-%20ProfileBrackets.stp-19.STL) | 16 | [Link](https://product.item24.ch/de/produktdetails/products/winkel-zn-1001046547/winkel-8-40x40-zn-weissaluminium-aehnlich-ral-9006-41124/) | 41124 (Winkel 8 40x40) | ITEM |
-| Square Washer | 32 | [Link](https://product.item24.ch/de/produktdetails/products/winkel-zn-1001046547/scheibe-139x139x2-verzinkt-49445/) | 49445 (Scheibe 13,9x13,9x2)  | ITEM |
-| M6 Sliders | 70 | [Link](https://product.item24.ch/de/produktdetails/products/nutensteine-st-1001042830/nutenstein-v-8-st-m6-verzinkt-48050/) | 48050(Nutenstein V 8 St M6, verzinkt)   | ITEM |
-| M8 Sliders | 32 | [Link](https://product.item24.ch/de/produktdetails/products/nutensteine-st-1001042830/nutenstein-v-8-st-m8-verzinkt-48048/) | 48048(Nutenstein V 8 St M8, verzinkt)   | ITEM |
-| 90 Degree Connector | 2 | [Link](https://product.item24.de/produkte/produktkatalog/produktdetails/products/direkt-verbindungssatz-90-1001012023/direkt-verbindungssatz-8-90-rostfrei-38867/) | 38867(Direkt-Verbindungssatz 8)  | ITEM |
+| [Corner Pieces](../blob/master/STL/SMB%20-%20ProfileBrackets.stp-19.STL) | 16 | [Link](https://product.item24.ch/de/directlink/pro/41124) | 41124 (Winkel 8 40x40) | ITEM |
+| Square Washer | 32 | [Link](https://product.item24.ch/de/directlink/pro/49445) | 49445 (Scheibe 13,9x13,9x2)  | ITEM |
+| M6 Sliders | 70 | [Link](https://product.item24.ch/de/directlink/pro/48050) | 48050(Nutenstein V 8 St M6, verzinkt)   | ITEM |
+| M8 Sliders | 32 | [Link](https://product.item24.ch/de/directlink/pro/48048) | 48048(Nutenstein V 8 St M8, verzinkt)   | ITEM |
+| 90 Degree Connector | 2 | [Link](https://product.item24.de/directlink/de/pro/38867) | 38867(Direkt-Verbindungssatz 8)  | ITEM |
 | [C Bracket type A](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/5x_Bracket_A.STEP) | 5 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|
 | [C Bracket type B](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/1x_Bracket_B.STEP) | 1 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|
 | [C Bracket type C](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/1x_Bracket_C.STEP) | 1 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|
@@ -99,8 +97,8 @@ The page contains the tables for a different type of items that in total makes t
 
 | **Sealings** | **How Many** | **Buy Link** | **Part Number** | **Supplier** | 
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
-| Sealing Rod D6 | 1  | [Link](https://product.item24.ch/de/produktdetails/products/warenbereitstellung-1001042883/retaining-cord-d6-grey-62212/)  | 62212 (2500mm) |  ITEM |
-| Sealing Rod D3 | 1  | [Link](https://product.item24.ch/de/produktdetails/products/visuelle-kommunikation-1001042885/dichtschnur-d25-klar-48588/)  | 48588 (2500mm)  |  ITEM |
+| Sealing Rod D6 | 1  | [Link](https://product.item24.ch/de/directlink/pro/62212)  | 62212 (2500mm) |  ITEM |
+| Sealing Rod D3 | 1  | [Link](https://product.item24.ch/de/directlink/pro/48588)  | 48588 (2500mm)  |  ITEM |
 | Moosgummi-Rundschnur 3mm grau | 1  | [Link](https://shop.maagtechnic.ch/de/moosgummi-rundschnur-3mm-grau-16181102/)  | 16181102  |  Maagtechnic|
 | M8 watertight Washer | 8  | [Link](http://shop.kubo.ch/de-de/Product/Group/ProductModule_2867600100?path=RootCategory%2FFlachdichtungen%20und%20Dichtungsplatten&page=0)  | 3298-073401 |  Kubo|
 | M6 watertight Washer | 36  | [Link](http://shop.kubo.ch/de-de/Product/Group/ProductModule_2867600100?path=RootCategory%2FFlachdichtungen%20und%20Dichtungsplatten&page=0)  | 3298-073400 |  Kubo|

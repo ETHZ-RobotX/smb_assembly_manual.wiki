@@ -5,9 +5,9 @@ For this step you will need the following parts:
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [Base Plate](../raw/master/STL/SMB2%20-%20MDF_BasePlate-3.STL)  | 1  |
-| [Bottom Profiles](../raw/master/STL/SMB%20-%20AL_BottomProfile-1.STL)  | 2  |
-| [Bottom C Bracket](../raw/master/STL/SMB%20-%20AL_BottomCBracket-1-1.STL)  | 4  |
+| [Base Plate](../blob/master/STL/SMB2%20-%20MDF_BasePlate-3.STL)  | 1  |
+| [Bottom Profiles](../blob/master/STL/SMB%20-%20AL_BottomProfile-1.STL)  | 2  |
+| [Bottom C Bracket](../blob/master/STL/SMB%20-%20AL_BottomCBracket-1-1.STL)  | 4  |
 | [M4x8 Screw](https://www.schraubenking.ch/M4-x-8mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P003953)  | 12  |
 | M6x12 or [M6x14](https://www.schraubenking.ch/M6-x-14mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P002580)  | 8  |
 
@@ -37,15 +37,15 @@ For this step you will need the following parts:
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [Back Vertical Profile](../raw/master/STL/SMB%20-%20AL_Back_Vertical_Profile-1.STL)  | 2  |
-| [Middle Vertical Profile](../raw/master/STL/SMB%20-%20AL_Middle_Vertical_Profile-1.STL)  | 2  |
-| [Front Vertical Profile](../raw/master/STL/SMB%20-%20AL_Front_Vertical_Profile-1.STL)  | 2  |
-| [Top Profiles](../raw/master/STL/SMB%20-%20AL_Top_Side_Profile-1.STL)  | 2  |
-| [Front Top Profile](../raw/master/STL/SMB%20-%20AL_Front_Top_Profile-4.STL)  | 1  |
-| [Front Bottom Profile](../raw/master/STL/SMB%20-%20AL_Front_Bottom_Profile-3.STL)  | 1  |
-| [Corner Piece](../raw/master/STL/SMB%20-%20ProfileBrackets.stp-19.STL)  | 16  |
+| [Back Vertical Profile](../blob/master/STL/SMB%20-%20AL_Back_Vertical_Profile-1.STL)  | 2  |
+| [Middle Vertical Profile](../blob/master/STL/SMB%20-%20AL_Middle_Vertical_Profile-1.STL)  | 2  |
+| [Front Vertical Profile](../blob/master/STL/SMB%20-%20AL_Front_Vertical_Profile-1.STL)  | 2  |
+| [Top Profiles](../blob/master/STL/SMB%20-%20AL_Top_Side_Profile-1.STL)  | 2  |
+| [Front Top Profile](../blob/master/STL/SMB%20-%20AL_Front_Top_Profile-4.STL)  | 1  |
+| [Front Bottom Profile](../blob/master/STL/SMB%20-%20AL_Front_Bottom_Profile-3.STL)  | 1  |
+| [Corner Piece](../blob/master/STL/SMB%20-%20ProfileBrackets.stp-19.STL)  | 16  |
 | [M8x16 Screw](https://www.schraubenking.ch/M8-x-16mm-Zylinderschraube-DIN7984-Stahl-verzinkt-88-P001988)  | 32  |
-| [Square Washer](../raw/master/STL/SMB%20-%20SquareWasher-40.STL)  | 32  |
+| [Square Washer](../blob/master/STL/SMB%20-%20SquareWasher-40.STL)  | 32  |
 
 Before watching the step-2 a quick demonstration of how to put a corner piece together(You will need to do this 16 times) is shown below:
 
@@ -56,7 +56,7 @@ Before watching the step-2 a quick demonstration of how to put a corner piece to
 <b>Fig 3. Corner Piece Example</b>
 </p>
 
-Also, special attention has to be given to the position of the [Front Top Profile](../raw/master/STL/SMB%20-%20AL_Front_Top_Profile-4.STL). The position is shown in the figure below.
+Also, special attention has to be given to the position of the [Front Top Profile](../blob/master/STL/SMB%20-%20AL_Front_Top_Profile-4.STL). The position is shown in the figure below.
 
 <p align="center">
 <img src="../raw/master/Images/Front_Top_Profile_Position.PNG" width="512" height="449">
@@ -105,7 +105,7 @@ For this step you will need the following parts:
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [Front Aligner](../raw/master/STL/SMB%20-%203D_front_aligner.STL)  | 2  |
+| [Front Aligner](../blob/master/STL/SMB%20-%203D_front_aligner.STL)  | 2  |
 | M6x12 or [M6x14](https://www.schraubenking.ch/M6-x-14mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P002580)  | 4  |
 
 The step is shown below: 
@@ -125,8 +125,8 @@ For this step you will need the following parts:
 
 | Part Name  | How Many |
 | :-------------: | :-------------: |
-| [Drawer Back Bracket](../raw/master/STL/SMB%20-%20AL_DrawerBackBracket-1-1.STL)  | 1  |
-| [Drawer Front Bottom Bracket](../raw/master/STL/SMB%20-%20AL_DrawerFrontBottomCBracket-1-1.STL)  | 1  |
+| [Drawer Back Bracket](../blob/master/STL/SMB%20-%20AL_DrawerBackBracket-1-1.STL)  | 1  |
+| [Drawer Front Bottom Bracket](../blob/master/STL/SMB%20-%20AL_DrawerFrontBottomCBracket-1-1.STL)  | 1  |
 | M6x12 or [M6x14](https://www.schraubenking.ch/M6-x-14mm-Zylinderschrauben-DIN-912-Edelstahl-A2-P002580)  | 4  |
 
 <p align="center">

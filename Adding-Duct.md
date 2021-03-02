@@ -15,7 +15,7 @@ For this step you will need the following parts:
 The step is shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Assembly_Step5.gif" width="800" >
+<img src="../raw/master/Gifs/Assembly_Step5.gif" width="800" >
 </p>
 <p align="center">
 <b>Fig 1. How To Add Duct To Assembly</b>

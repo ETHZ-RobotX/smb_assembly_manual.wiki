@@ -18,7 +18,7 @@ While not shown here, the watertight cable hub has its own sealing that needs to
 The step is shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/TrackingSystem.gif" width="800" height="500">
+<img src="../raw/master/Gifs/TrackingSystem.gif" width="800" height="500">
 </p>
 <p align="center">
 <b>Fig 1. Tracking Camera System</b>

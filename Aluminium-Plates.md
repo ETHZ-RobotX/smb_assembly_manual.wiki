@@ -3,7 +3,7 @@ Aluminum Plates are [Camera System Plate](../blob/master/STL/SMB%20-%20CameraSys
 | **Part Name**  | **How Many** | **Step File** | **Drawing** |
 | :-------------: | :-------------: | :-------------: | :-------------: |
 | [Top Alu Plate](../blob/master/STL/SMB%20-%20AL_Top_Plate-1-1.STL)  | 1 | [Link](../blob/master/Descriptions/Top_Alu_Plate.STEP) | [Link](../blob/master/Descriptions/Top_Alu_Plate.PDF) |
-| [Camera System Plate](../blob/master/STL/SMB%20-%20CameraSystemAl_Plate.STL)  | 1 | [Link](../blob/master/Descriptions/CameraSystemAl_Plate.STEP) | [Link](../blob/master/Descriptions/CameraSystemAl_Plate.PDF) and for Chamfer [drawing](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Descriptions/CameraSystemAl_Plate_Chamfer.PDF) |
+| [Camera System Plate](../blob/master/STL/SMB%20-%20CameraSystemAl_Plate.STL)  | 1 | [Link](../blob/master/Descriptions/CameraSystemAl_Plate.STEP) | [Link](../blob/master/Descriptions/CameraSystemAl_Plate.PDF) and for Chamfer [drawing](../raw/master/Descriptions/CameraSystemAl_Plate_Chamfer.PDF) |
 | [Small Groove Plate](../blob/master/STL/SMB%20-%20AL_Short_Groove_Plate-1-1.STL)  | 1 | [Link](../blob/master/Descriptions/Groove_Platen_Klein.STEP) | [Link](../blob/master/Descriptions/Groove_Platen_Klein.PDF) |
 | [Big Groove PLate](../blob/master/STL/SMB%20-%20AL_Long_Groove_Plate-1-1.STL)  | 1 | [Link](../blob/master/Descriptions/Groove_Platen_Gross.STEP) | [Link](../blob/master/Descriptions/Groove_Platen_Gross.PDF) |
 
@@ -13,7 +13,7 @@ The groove plates have been bought from ITEM [this is the link](https://product.
 
 * **Important note -1** : Regarding the **[Camera System Plate](../blob/master/STL/SMB%20-%20CameraSystemAl_Plate.STL)**: Additional processing is needed : to allow the screws that connects the camera and the plate to be hidden, those holes need to be countersunk. So the head of the M3x6 sunk screws won't interfere. This can either be added to the workshop order or can be done in the lab.
 
-* **Important note -2** : The Chamfer process needed that mentioned in note-1 can be seen [here](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/STL/CameraSystemAl_Plate_Champher.STL) also the drawing is [here](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Descriptions/CameraSystemAl_Plate_Chamfer.PDF).
+* **Important note -2** : The Chamfer process needed that mentioned in note-1 can be seen [here](../blob/master/STL/CameraSystemAl_Plate_Champher.STL) also the drawing is [here](../raw/master/Descriptions/CameraSystemAl_Plate_Chamfer.PDF).
 
 </details>
 

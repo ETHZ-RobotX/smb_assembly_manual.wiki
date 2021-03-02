@@ -24,14 +24,14 @@ The page contains the tables for a different type of items that in total makes t
 | M6 Sliders | 70 | [Link](https://product.item24.ch/de/directlink/pro/48050) | 48050(Nutenstein V 8 St M6, verzinkt)   | ITEM |
 | M8 Sliders | 32 | [Link](https://product.item24.ch/de/directlink/pro/48048) | 48048(Nutenstein V 8 St M8, verzinkt)   | ITEM |
 | 90 Degree Connector | 2 | [Link](https://product.item24.de/directlink/de/pro/38867) | 38867(Direkt-Verbindungssatz 8)  | ITEM |
-| [C Bracket type A](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/5x_Bracket_A.STEP) | 5 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|
-| [C Bracket type B](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/1x_Bracket_B.STEP) | 1 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|
-| [C Bracket type C](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/1x_Bracket_C.STEP) | 1 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|
-| [Kinova Arm Mount](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Steel_KinovaGen3_Mount.STEP) | 1 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL(was steel)  | Blexon|
+| [C Bracket type A](../raw/master/5x_Bracket_A.STEP) | 5 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|
+| [C Bracket type B](../raw/master/1x_Bracket_B.STEP) | 1 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|
+| [C Bracket type C](../raw/master/1x_Bracket_C.STEP) | 1 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL  | Blexon|
+| [Kinova Arm Mount](../raw/master/Steel_KinovaGen3_Mount.STEP) | 1 | [Link(Need to upload STEP)](https://blexon.com/) | Material: AL(was steel)  | Blexon|
 
 **`Important:`** Ordering a single bracket is expensive. So an alternative to ordering C Bracket type C is : You can order **6** C Bracket type A and post-process one of these brackets into a C Bracket type C which requires dilating the far-middle holes and threading them. 
 
-**`Important:`** The [Kinova Arm Mount](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Steel_KinovaGen3_Mount.STEP) needs more iteration/improvement for continuous deployment.
+**`Important:`** The [Kinova Arm Mount](../raw/master/Steel_KinovaGen3_Mount.STEP) needs more iteration/improvement for continuous deployment.
 
 ---
 

@@ -13,7 +13,7 @@ The positions of the systems are arbitrary. And for the camera system:
 | [M8 Washer](../blob/master/STL/SMB%20-%20M8_Washer.STL)  | 4|
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/FrontPanel_and_CameraSystem.gif" width="900">
+<img src="../raw/master/Gifs/FrontPanel_and_CameraSystem.gif" width="900">
 </p>
 <p align="center">
 <b>Fig 2. Camera System and Front Wall</b>
@@ -36,7 +36,7 @@ Regarding putting the Sidewalls to the AL frame. Because we did the plexiglass p
 Here is the helper animation: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Sidewalls.gif" width="900">
+<img src="../raw/master/Gifs/Sidewalls.gif" width="900">
 </p>
 <p align="center">
 <b>Fig 3. Sidewall Assembly</b>
@@ -59,7 +59,7 @@ Regarding putting the backwall to the AL frame only corner screws are necessary.
  Show below:
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Backwall_assembly.gif" width="900">
+<img src="../raw/master/Gifs/Backwall_assembly.gif" width="900">
 </p>
 <p align="center">
 <b>Fig 4. Backwall Assembly</b>
@@ -81,7 +81,7 @@ The Groove Plate Stack is the roof of the SMB, carries external sensors and peri
 The building process can be seen below
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/GroovePlateAssembly.gif" width="850" height="450">
+<img src="../raw/master/Gifs/GroovePlateAssembly.gif" width="850" height="450">
 </p>
 <p align="center">
 <b>Fig 1. Illustration</b>
@@ -90,7 +90,7 @@ The building process can be seen below
 Pay attention that the front and back aligners are there to ensure that the groove plate is actually always positioned in a certain way. The screw heads at the bottom allow this to happen.
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Images/PositionersInPlace.jpg" width="750" height="400">
+<img src="../raw/master/Images/PositionersInPlace.jpg" width="750" height="400">
 </p>
 <p align="center">
 <b>Fig 2. Aligners In Action</b>
@@ -118,7 +118,7 @@ The Peripherals are the tracking camera system and the 3D-Lidar box. For this st
 The building process can be seen below:
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/Periphrals.gif" width="900" height="450">
+<img src="../raw/master/Gifs/Periphrals.gif" width="900" height="450">
 </p>
 <p align="center">
 <b>Fig 1. Lidar Box and Tracking Camera</b>

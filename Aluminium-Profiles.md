@@ -10,7 +10,7 @@ The [40x40 Aluminium Profiles](https://product.item24.ch/de/produktdetails/produ
 | [Middle Vertical Profiles](../blob/master/STL/SMB%20-%20AL_Middle_Vertical_Profile-1.STL)  | 2  | 130 |  :x: | [Link](../blob/master/Descriptions/VerticalProfile.PDF) |
 | [Back Vertical Profiles](../blob/master/STL/SMB%20-%20AL_Back_Vertical_Profile-1.STL)  | 2  | 130 |  :x: | [Link](../blob/master/Descriptions/VerticalProfile.PDF) |
 
-Some of the aluminum profiles have end threads as shown in the technical drawings. The profiles can be ordered directly from ITEM with end threads. Alternatively, the end threads can be processed either with a hand drill or in the workshop. (The ETH workshop in LEO will require the drawings as well as the .STEP files located [here](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Descriptions/SMB_files_for_Workshop.zip).)
+Some of the aluminum profiles have end threads as shown in the technical drawings. The profiles can be ordered directly from ITEM with end threads. Alternatively, the end threads can be processed either with a hand drill or in the workshop. (The ETH workshop in LEO will require the drawings as well as the .STEP files located [here](../raw/master/Descriptions/SMB_files_for_Workshop.zip).)
 
 
 <details><summary><b>Important Notes</b></summary>

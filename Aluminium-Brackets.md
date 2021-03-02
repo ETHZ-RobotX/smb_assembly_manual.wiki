@@ -10,5 +10,5 @@ The [brackets require threading](Section-2--Aluminium-Brackets(AL-Brackets)). Bl
 
 <details><summary><b>Important Notes</b></summary>
 
-* **Important note -1** : The prototype [Kinova Gen 3 Arm Mount](https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Steel_KinovaGen3_Mount.STEP) is a bent piece and ordered from Blexon as well.
+* **Important note -1** : The prototype [Kinova Gen 3 Arm Mount](../raw/master/Steel_KinovaGen3_Mount.STEP) is a bent piece and ordered from Blexon as well.
 </details>

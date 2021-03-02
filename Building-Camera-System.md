@@ -25,14 +25,14 @@ The trigger board is connected to the [M3x10mm spacers](../blob/master/STL/SMB%2
 The step is shown below: 
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/CameraSystemFromFront_Ready.gif" width="850" height="500">
+<img src="../raw/master/Gifs/CameraSystemFromFront_Ready.gif" width="850" height="500">
 </p>
 <p align="center">
 <b>Fig 1. Camera System</b>
 </p>
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/CameraSystemFromBack.gif" width="850" height="500">
+<img src="../raw/master/Gifs/CameraSystemFromBack.gif" width="850" height="500">
 </p>
 <p align="center">
 <b>Fig 2. Camera System From Different Angle</b>

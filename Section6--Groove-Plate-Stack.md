@@ -12,7 +12,7 @@ The required parts for this step is given below:
 The building process can be seen below
 
 <p align="center">
-<img src="https://github.com/turcantuna/SMB_Assembly-Manual/blob/master/Gifs/GroovePlatePreProcess.gif" width="900" height="500">
+<img src="../raw/master/Gifs/GroovePlatePreProcess.gif" width="900" height="500">
 </p>
 <p align="center">
 <b>Fig 1. Illustration</b>
